@@ -31,4 +31,4 @@ PDF-të e dizajnit te `C:\Users\Krris\Downloads\` (Homepage Design, Faqja kryeso
 - 2026-12-09 — Marka: emri, logoja dhe ngjyrat/fontet ende pa u konfirmuar (kllapat e promptit të parë bosh); ngjyrat/fontet supozohen nga template-i.
 
 ## Gjendja
-Faza 0: SSH funksionon (lexim i sitit të vjetër OK: WP 7.2, PHP 8.2, Yoast 29, 22 ture, 25 faqe, 60 poste, 1041 foto, uploads 3.0 GB). Pret: nën-domeni te konsoleH, DB, SSL, Password protection, DNS.
+Faza 0: staging gati — WP 7.2 i pastër (tema default Ipsum), admin lori_admin, Basic Auth + noindex + robots Disallow, DISABLE_WP_CRON, permalinks /%category%/%postname%/ si te i vjetri. Radha: inventari i sitit të vjetër + lista e URL-ve.
