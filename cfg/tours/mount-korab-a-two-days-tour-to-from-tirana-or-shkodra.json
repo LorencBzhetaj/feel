@@ -1,0 +1,168 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 8763 (burimi/tour-8763.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 8763,
+  "slug": "mount-korab-a-two-days-tour-to-from-tirana-or-shkodra",
+  "seo": {
+    "title": "Mount Korab, a two days tour from Tirana or Shkodra - Feel Albania",
+    "desc": "Feel Albania from its highest point of the country, Mount Korab 2764 mt, enjoy the view from its rooftop and explore the natural park..."
+  },
+  "feel": "mountains",
+  "feel_label": "Feel the mountains",
+  "feel_all": [
+    "mountains"
+  ],
+  "title": "Mount Korab, a two days tour from Tirana or Shkodra",
+  "lead": "Mount Korab, is part of the ancient road Via Dinarica and separates Albania from North Macedonia. After Albanian alps, this is the most requested mountain destination in the last year 2025. It is a must to see. Mount Korab Tour offers the possibility to don’t miss it even if you have a few days available.",
+  "card": {
+    "title": "Mount Korab, a two days tour from Tirana or Shkodra",
+    "meta": "2 days · Tirana or Shkodra"
+  },
+  "duration_days": 2,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "2 days"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Tirana or Shkodra"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Korabi Mountain"
+    },
+    {
+      "k": "Minimum age",
+      "v": "16+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-8763/2020_02_MOUNT-KORAB-Rep.jpg",
+      "alt": "A hiker with a backpack on the slope of Mount Korab",
+      "cap": "On the way up",
+      "_file": "2020/02/MOUNT-KORAB-Rep.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-8763/2020_02_Mist-mountains-Korab-Albania.jpg",
+        "alt": "Clouds rising over the ridge of Mount Korab",
+        "cap": "Clouds on Korab",
+        "_file": "2020/02/Mist-mountains-Korab-Albania.jpg"
+      },
+      {
+        "src": "burimi/img-8763/2020_02_Hiking-Korab-Mountain-.jpg",
+        "alt": "Hikers between the rocks on Mount Korab",
+        "cap": "Hiking on Korab",
+        "_file": "2020/02/Hiking-Korab-Mountain-.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-8763/2020_02_Korabi-Mountanin-Hiking.jpg",
+      "alt": "A wide green valley below Mount Korab",
+      "cap": "The pastures of Korab",
+      "_file": "2020/02/Korabi-Mountanin-Hiking.jpg"
+    },
+    {
+      "src": "burimi/img-8763/2020_02_Korabi-Diber.jpg",
+      "alt": "A hiker looking at a line of horses on Mount Korab",
+      "cap": "Korab",
+      "_file": "2020/02/Korabi-Diber.jpg"
+    },
+    {
+      "src": "burimi/img-8763/2020_02_Korabi-Mountain.jpg",
+      "alt": "Snowy peaks above a green valley on Mount Korab",
+      "cap": "Mount Korab",
+      "_file": "2020/02/Korabi-Mountain.jpg"
+    },
+    {
+      "src": "burimi/img-8763/2020_02_Albania-Alps.jpg",
+      "alt": "Sheep grazing on a mountain pasture",
+      "cap": "Sheep on the pastures",
+      "_file": "2020/02/Albania-Alps.jpg"
+    },
+    {
+      "src": "burimi/img-8763/2020_02_Korabi-Tent.jpg",
+      "alt": "Tents on the grass below Mount Korab",
+      "cap": "Camping on Korab",
+      "_file": "2020/02/Korabi-Tent.jpg"
+    },
+    {
+      "src": "burimi/img-8763/2020_02_Mountains-Korab.jpg",
+      "alt": "A flock of sheep below Mount Korab",
+      "cap": "Sheep on Korab",
+      "_file": "2020/02/Mountains-Korab.jpg"
+    }
+  ],
+  "gallery_extra": [],
+  "about_html": "<p>Feel Albania from its highest point of the country!</p><h3>A two days tour to Mount Korab, 2764 mt above the sea.</h3><p>Enjoy the view from its rooftop and explore the natural park, the pastures, and the shepherd. Experience the local welcoming, the traditions, and the local cuisine. <strong>Mount Korab</strong>, is part of the ancient road Via Dinarica and separates Albania from North Macedonia.</p><p>After <a href=\"https://feel-albania.com/blog/top-things-to-do-in-theth-albania-alps/\">Albanian Alps</a>, this is the most requested mountain destination in the last year 2019. It is a must to see. This tour offers the possibility to don’t miss it even if you have a few days available.</p>",
+  "days_title": "Your 2 days",
+  "days": [
+    {
+      "title": "Radomire, Radomire, Diber County",
+      "badge": "Day",
+      "summary": "The trip will take up to 3.5 hours drive toward Radomira village in Northwest Albania, part of the region of Peshkopi.",
+      "html": "<p style=\"text-align: justify;\">The trip will take up to 3.5 hours drive toward Radomira village in Northwest Albania, part of the region of Peshkopi.<br />Just 187 km from Tirana, Radomira is the closest village to the trail of this destination, Mount Korab peak. Eventual stop for a coffee break.<br />The accommodation will be arranged in small guesthouses that local people have adapted for tourism purposes. Rooms with bathroom included and shared spaces where you can experience a local and traditional welcoming.<br />In the afternoon, after lunch, you will have the possibility to explore the area under the guidance of our guide, which will try to show you how these people use to live and spend their days. Or, walk to any of the close attractions like the Black Lake.<br />Dinner at the guesthouse.</p><p>Duration: 4 hours<br />Meals included: Dinner<br />Accommodation included: The accommodation included for this day.<br />At Korabi Guesthouse in Radomir.<br />Twin room base with bathroom included.</p>"
+    },
+    {
+      "title": "Mount Korab",
+      "badge": "Day",
+      "summary": "After an early breakfast in the guesthouse, we will hike toward Mount Korab, which is one of the four highest peaks of the Balkans.",
+      "html": "<p style=\"text-align: justify;\">After an early breakfast in the guesthouse, we will hike toward Mount Korab, which is one of the four highest peaks of the Balkans. The trail is 16.5 km on a round trip base that usually requires approximately 8 hours of hiking through the woods and pastures. Elevation around 1500 m.<br />During this hike, you will explore another world. You will explore a world of fairy-tales, a world of shepherds who stay on the up valleys for more than four months with their livestock, refresh on natural springs, and get amazed by the stunning sceneries.<br />You may visit shepherd's cottages, try home-made cheese, and anything else they must offer. You can consume your lunch box at this point called Fusha e Korabit.<br />On the return from the hiking, after reaching Radomira in Mount Korab, we will drive back to Tirana in around 3.5 hours drive.</p><p>After arriving in Tirana it is the end of our service.<br />Duration: 12 hours</p><p>Meals included:<br />• Breakfast<br />• Lunch: Lunch box<br />No accommodation included on this day.</p>"
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=1yt2hNkMD22yyFoP_LtPUaW_0qdq1-4e5",
+  "included": [],
+  "excluded": [],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<p>Tirane (<a href=\"https://www.google.com/maps/place/Tiran%C3%AB,+Shqip%C3%ABria/@41.3309769,19.7828039,13z/data=!3m1!4b1!4m5!3m4!1s0x1350310470fac5db:0x40092af10653720!8m2!3d41.3275197!4d19.8187351\" target=\"_blank\" rel=\"noopener\">Google Map</a>)<br />Shkoder (<a href=\"https://www.google.com/maps/place/Shkod%C3%ABr,+Shqip%C3%ABria/@42.0644782,19.4237848,13z/data=!3m1!4b1!4m5!3m4!1s0x134e005bf998212f:0x7c0d3fbd64d1804e!8m2!3d42.0692985!4d19.5032559\" target=\"_blank\" rel=\"noopener\">Google Map</a>)</p>"
+    },
+    {
+      "q": "Cancellation Policy",
+      "html": "<p>For a full refund, cancel at least 24 hours in advance of the start date of the experience. </p><ul><li>Confirmation will be received at time of booking</li><li>Not wheelchair accessible</li><li>Infants must sit on laps</li><li>Not recommended for travelers with back problems</li><li>Not recommended for pregnant travelers</li><li>No heart problems or other serious medical conditions</li><li>Travelers should have a strong physical fitness level</li><li>This experience requires good weather. If it’s canceled due to poor weather, you’ll be offered a different date or a full refund</li><li>This is a private tour/activity. Only your group will participate</li></ul>"
+    }
+  ],
+  "price_from": 95,
+  "price_note": "-10%, 7+ People",
+  "start_options": [
+    "Tirana",
+    "Shkodra"
+  ],
+  "related_title": "Feel the mountains in another way",
+  "related": [
+    {
+      "slug": "2-days-tour-to-komani-lake-and-shala-river",
+      "title": "Komani Lake and Shala River, a 2 days tour to paradise",
+      "meta": "2 days · from €160",
+      "img": "burimi/img-6138/2019_07_Shala-River-and-Koman-Lake.jpg",
+      "alt": "The Shala River between steep green mountains",
+      "_file": "2019/07/Shala-River-and-Koman-Lake.jpg",
+      "_id": 6138
+    },
+    {
+      "slug": "3-days-tour-exploring-the-best-of-thethi-national-park",
+      "title": "3-day Tour Exploring the Best of Thethi National Park",
+      "meta": "3 days · from €130",
+      "img": "burimi/img-5565/2019_07_Grunasi-Waterfall-Theth.jpg",
+      "alt": "Grunasi Waterfall falling down a rock wall in Theth",
+      "_file": "2019/07/Grunasi-Waterfall-Theth.jpg",
+      "_id": 5565
+    },
+    {
+      "slug": "private-4wd-day-tour-to-thethi-national-park",
+      "title": "Theth by 4WD, a day in the Alps",
+      "meta": "1 day · from €45",
+      "img": "burimi/img-6130/2019_07_Private-4WD-Day-Tour.jpg",
+      "alt": "Travellers with a 4WD car beside the church of Theth",
+      "_file": "2019/07/Private-4WD-Day-Tour.jpg",
+      "_id": 6130
+    }
+  ],
+  "full_details": false
+}

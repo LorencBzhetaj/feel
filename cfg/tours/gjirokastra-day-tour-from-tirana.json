@@ -1,0 +1,205 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 9114 (burimi/tour-9114.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 9114,
+  "slug": "gjirokastra-day-tour-from-tirana",
+  "seo": {
+    "title": "Gjirokastra Day Tour from Tirana - Feel Albania",
+    "desc": "A day tour on the stone city of Gjirokastra, an UNESCO site from 2005. Don't miss the historical castle, the traditional houses and the bazaar"
+  },
+  "feel": "history",
+  "feel_label": "Feel the history",
+  "feel_all": [
+    "history"
+  ],
+  "title": "Gjirokastra Day Tour from Tirana",
+  "lead": "Declared as a Museum City in 1963, Gjirokastra is a World Cultural Heritage (UNESCO site) since the year 2005. Today has become one of the most visited cultural attractions in Albania together with Berat and the ancient city of Butrint. All of them UNESCO sites.",
+  "card": {
+    "title": "Gjirokastra Day Tour from Tirana",
+    "meta": "1 day · Tirana or Gjirokaster"
+  },
+  "duration_days": 1,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "1 day"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Tirana or Gjirokaster"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Gjirokastra"
+    },
+    {
+      "k": "Group",
+      "v": "Up to 20 people"
+    },
+    {
+      "k": "Minimum age",
+      "v": "4+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-9114/2020_11_Albania-Uneso-City.jpg",
+      "alt": "Stone houses at the crossroads of the Old Bazaar in Gjirokastra",
+      "cap": "The Old Bazaar",
+      "_file": "2020/11/Albania-Uneso-City.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-9114/2020_11_Gjirkastra-Ston-City.jpg",
+        "alt": "An old wooden gate in a stone wall in Gjirokastra",
+        "cap": "An old gate",
+        "_file": "2020/11/Gjirkastra-Ston-City.jpg"
+      },
+      {
+        "src": "burimi/img-9114/2020_11_Gjirkastra-Ston-City-uneso.jpg",
+        "alt": "The rooftops of Gjirokastra",
+        "cap": "Gjirokastra",
+        "_file": "2020/11/Gjirkastra-Ston-City-uneso.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-9114/2020_11_Gjirokaster.jpg",
+      "alt": "Carpets and souvenirs along a street of the Old Bazaar in Gjirokastra",
+      "cap": "The Old Bazaar",
+      "_file": "2020/11/Gjirokaster.jpg"
+    },
+    {
+      "src": "burimi/img-9114/2020_11_Gjirokaster-Catel.jpg",
+      "alt": "Old cannons in the vaulted gallery of Gjirokastra Castle",
+      "cap": "Inside the castle",
+      "_file": "2020/11/Gjirokaster-Catel.jpg"
+    },
+    {
+      "src": "burimi/img-9114/2020_11_Gjirokaster-city-UNESCO-site.jpg",
+      "alt": "Visitors in the Old Bazaar of Gjirokastra",
+      "cap": "The Old Bazaar",
+      "_file": "2020/11/Gjirokaster-city-UNESCO-site.jpg"
+    },
+    {
+      "src": "burimi/img-9114/2020_11_Gjirokaster-City.jpg",
+      "alt": "Traditional stone houses in Gjirokastra",
+      "cap": "Traditional houses",
+      "_file": "2020/11/Gjirokaster-City.jpg"
+    },
+    {
+      "src": "burimi/img-9114/2020_11_Gjirokastra-old-town-UNESCO-site.jpg",
+      "alt": "The stone roofs of the old town of Gjirokastra from above",
+      "cap": "The stone roofs",
+      "_file": "2020/11/Gjirokastra-old-town-UNESCO-site.jpg"
+    },
+    {
+      "src": "burimi/img-9114/2020_11_Tirana-City.jpg",
+      "alt": "The Skanderbeg monument and the National History Museum in Tirana",
+      "cap": "Skanderbeg Square",
+      "_file": "2020/11/Tirana-City.jpg"
+    }
+  ],
+  "gallery_extra": [
+    {
+      "src": "burimi/img-9114/2020_11_Vjosa.jpg",
+      "alt": "Poppies beside the wide bed of the Vjosa River",
+      "cap": "The Vjosa River",
+      "_file": "2020/11/Vjosa.jpg"
+    }
+  ],
+  "about_html": "<p>Declared as a Museum City in 1963, Gjirokastra is a World Cultural Heritage (UNESCO site) since the year 2005. Today has become one of the most visited cultural attractions in Albania together with Berat and the ancient city of Butrint. All of them UNESCO sites. In every alley stone, bridge, house, neighborhood, infrastructural work, is preserved the identity and values of the Albanian culture, where Gjirokastra has a very valuable contribution.</p><h3 style=\"text-align: justify;\">The visit to the stone city of Gjirokastra is the perfect day-tour to learn about a mix of Albanian history, culture, and traditions.</h3><p>The day tour of Gjirokastra is the recommendation to those people who want to use their last day in Albania visiting one of our most impressive cities. Gjirokastra, also called the ‘stone city’ with its stone house roof-tops, with a high influence of ottoman style buildings and architecture. This uniqueness of architectural style listed it among the world cultural heritage sites under UNESCO from 2005.</p><p>Gjirokastra has a lot to offer; a list of 'must' that you should visit and see. Within this day tour in Gjirokastra, we recommend you the main attractions not to miss, such the Argjiro castle, an walk on the cobblestones of the Old Bazaar and the visit of one of the traditional museum houses which will dive you in the past, imaging how these people use to live in the past.</p>",
+  "days_title": "Your day, stop by stop",
+  "days": [
+    {
+      "title": "Visit of the Old Bazaar",
+      "badge": "Stop",
+      "summary": "The tour of the city starts around 10.30 a.m from Cerciz Topulli square in Gjirokastra.",
+      "html": "<p>The tour of the city starts around 10.30 a.m from Cerciz Topulli square in Gjirokastra. A walk through the cobblestone streets of the Old Bazaar which leads us to the Castle of Argjiro on the top of the hill and the best panoramic view of the hole city and Drino's river valley. Here you will have the chance to see from close the main arts and crafts that this city uses to preserve still nowadays. </p><p>On the way back you can buy some souvenirs to take home with you. </p><p>The duration of the tour around the city must last up to 4 hours. </p>"
+    },
+    {
+      "title": "Stop at the Obelisk",
+      "badge": "Stop",
+      "summary": "During the walk on the Old Bazaar, we will take a corner of a few stairs more to reach the Obelisk point.",
+      "html": "<ul><li>Stop at the Obelisk and enjoy the panoramic view of the new and old city;</li></ul><p>During the walk on the Old Bazaar, we will take a corner of a few stairs more to reach the Obelisk point. The view from here will allow you a close look at the traditional stone houses, at the old and new quarters of this big city on the roots of Mali i Gjere (Large Mountain). </p>"
+    },
+    {
+      "title": "Castle of Gjirokastra",
+      "badge": "Stop",
+      "summary": "The castle, which dates between VI-XII centuries, has served as the nucleus of this ancient city from III AD century.",
+      "html": "<p><strong>Visit of the Castle of Gjirokastra;</strong></p><p>The castle, which dates between VI-XII centuries, has served as the nucleus of this ancient city from III AD century. It is distinguished for its significant architectural, historical, cultural values, but also as a reference point for events such as folklore festivals, wedding ceremonies, photography enthusiasts, etc.</p><p>It serves as a dominant point not only for the city but also for the surrounding landscape.</p>"
+    },
+    {
+      "title": "Visit of a Traditional house/ Ethnographic museum",
+      "badge": "Stop",
+      "summary": "After the castle, on the way down we will on a round walk on the street of the ‘mads’, “Sokaku i te marrve” which connects the main important houses of the old part of the city.",
+      "html": "<p><strong>Visit of the traditional houses</strong></p><p>After the castle, on the way down we will on a round walk on the street of the ‘mads’, “Sokaku i te marrve” which connects the main important houses of the old part of the city. Here we can find the Dictator’s house; Ismail Kadare (our big Albanian writer) house; Skenduli or Zekateve house. </p><p>On our suggestions and your most interest, we will choose to visit one of them to learn the history, look from close the lifestyle of the 18 century in Albania or hear some local experiences from the owners or other people. </p>"
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=1XElCJgSOGRiJPekIf2hHAj0CItkVIoAx",
+  "included": [
+    "Transportation",
+    "Hotel Pick-up and Drop-off",
+    "Private Guide/Driver",
+    "Entrance fee at one of the traditional houses",
+    "Entrance fee at the Castle"
+  ],
+  "excluded": [
+    "Meals",
+    "Drinks",
+    "Gratuities"
+  ],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<p>Hotel door pick up/ drop off</p><p><strong>Departure Point</strong></p><p>Please provide us your hotel name for the pick-u</p><div> </div><div class=\"departure-times-container\"><div class=\"show-more-component\"><div class=\"full-desc\"><div><strong>Return Details</strong></div></div></div></div><div class=\"mt-4 return-details-container\"><div class=\"show-more-component\">Returns to original departure point</div></div>"
+    },
+    {
+      "q": "Starting Time",
+      "html": "<div class=\"mt-4\"><div><strong>Departure Time </strong></div><div> </div></div><div>07.00 - 07.30 AM</div><div> </div><div><strong>Duration</strong>: 10 hours</div><div class=\"mt-4\"><div class=\"vcs-departure-times\"><div class=\"departure-comments-container\"><div class=\"show-more-component\"><div> </div></div></div></div></div><div class=\"mt-4 return-details-container\"><div class=\"show-more-component\"><div class=\"full-desc\"> </div></div></div>"
+    },
+    {
+      "q": "Additional Info",
+      "html": "<ul><li style=\"text-align: justify;\">The fine print Confirmation will be received at time of booking</li><li style=\"text-align: justify;\">Not wheelchair accessible</li><li>Near public transportation</li><li style=\"text-align: justify;\">Most travelers can participate</li><li style=\"text-align: justify;\">This experience requires good weather. If it’s canceled due to poor weather, you’ll be offered a different date or a full refund</li><li style=\"text-align: justify;\">This tour/activity will have a maximum of 20 travelers</li><li>Flexible to customize on your request. </li><li style=\"text-align: justify;\">Cancellation Policy For a full refund, cancel at least 24 hours in advance of the start date of the experience.<br /><br /><br /></li></ul>"
+    }
+  ],
+  "price_from": 66,
+  "price_note": "",
+  "start_options": [
+    "Tirana",
+    "Gjirokaster"
+  ],
+  "related_title": "Feel the history in another way",
+  "related": [
+    {
+      "slug": "berat-thousand-one-windows-city-a-unique-experience-of-your-lifetime",
+      "title": "Berat, the town of a thousand windows",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-6517/2019_08_berat-albania.jpg",
+      "alt": "The houses of Berat along the river from above",
+      "_file": "2019/08/berat-albania.jpg",
+      "_id": 6517
+    },
+    {
+      "slug": "explore-shkodra-a-city-of-culture-in-a-day-tour-starting-from-tirana",
+      "title": "Explore Shkodra, a city of culture, in a day-tour starting from Tirana",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-7502/2019_07_Shkodra-city-by-night-Pedonale.jpg",
+      "alt": "People walking on the pedestrian street of Shkodra in the evening",
+      "_file": "2019/07/Shkodra-city-by-night-Pedonale.jpg",
+      "_id": 7502
+    },
+    {
+      "slug": "history-and-artisan-tour-in-kruja-castle",
+      "title": "Kruja Castle, History and Artisan Tour",
+      "meta": "1 day · from €30",
+      "img": "burimi/img-7683/2019_10_Kruja-Castle.jpg",
+      "alt": "Kruja Castle below a rocky mountain",
+      "_file": "2019/10/Kruja-Castle.jpg",
+      "_id": 7683
+    }
+  ],
+  "full_details": false
+}

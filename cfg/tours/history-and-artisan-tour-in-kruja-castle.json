@@ -1,0 +1,184 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 7683 (burimi/tour-7683.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 7683,
+  "slug": "history-and-artisan-tour-in-kruja-castle",
+  "seo": {
+    "title": "Kruja Castle, History and Artisan Tour - Feel Albania",
+    "desc": "Kruja Castle is the perfect day tour to learn about a mix of the Albanian history, culture and traditions. Kruja is home to the museum of our national hero."
+  },
+  "feel": "history",
+  "feel_label": "Feel the history",
+  "feel_all": [
+    "history"
+  ],
+  "title": "Kruja Castle, History and Artisan Tour",
+  "lead": "This is the perfect day-tour to learn about a mix of Albanian history, culture, and traditions. Kruja is home to the museum of our national hero Skanderbeg, placed within his castle and it is the perfect place in Albania to learn about our national hero Gjergj Kastrioti Skanderbeg and Albanian history.",
+  "card": {
+    "title": "Kruja Castle, History and Artisan Tour",
+    "meta": "1 day · Tirana"
+  },
+  "duration_days": 1,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "1 day"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Tirana"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Kruja City"
+    },
+    {
+      "k": "Group",
+      "v": "Up to 20 people"
+    },
+    {
+      "k": "Minimum age",
+      "v": "5+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-7683/2019_10_Kruja-Castle.jpg",
+      "alt": "Kruja Castle below a rocky mountain",
+      "cap": "Kruja Castle",
+      "_file": "2019/10/Kruja-Castle.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-7683/2019_07_shutterstock_1294639279.jpg",
+        "alt": "Handmade slippers and rugs for sale in Kruja",
+        "cap": "Handmade shoes and rugs",
+        "_file": "2019/07/shutterstock_1294639279.jpg"
+      },
+      {
+        "src": "burimi/img-7683/2019_07_shutterstock_1294639228.jpg",
+        "alt": "White felt slippers on a market stall in Kruja",
+        "cap": "Felt slippers",
+        "_file": "2019/07/shutterstock_1294639228.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-7683/2019_07_shutterstock_527383453.jpg",
+      "alt": "Traditional clothes on a stall in the bazaar of Kruja",
+      "cap": "The bazaar of Kruja",
+      "_file": "2019/07/shutterstock_527383453.jpg"
+    },
+    {
+      "src": "burimi/img-7683/2019_10_Kruuja-Bazaar.jpg",
+      "alt": "Handwoven rugs hanging in the bazaar of Kruja",
+      "cap": "Handwoven rugs",
+      "_file": "2019/10/Kruuja-Bazaar.jpg"
+    },
+    {
+      "src": "burimi/img-7683/2019_10_Kruja-Castele.jpg",
+      "alt": "Kruja Castle and its houses from above",
+      "cap": "Kruja from above",
+      "_file": "2019/10/Kruja-Castele.jpg"
+    },
+    {
+      "src": "burimi/img-7683/2019_10_Kruja-Bazaar.jpg",
+      "alt": "Two children at a souvenir shop in the bazaar of Kruja",
+      "cap": "The bazaar of Kruja",
+      "_file": "2019/10/Kruja-Bazaar.jpg"
+    }
+  ],
+  "gallery_extra": [],
+  "about_html": "<h2 style=\"text-align: justify;\">Kruja Castle is the perfect day-tour to learn about a mix of Albanian history, culture, and traditions.</h2><p style=\"text-align: justify;\"><a href=\"https://en.wikipedia.org/wiki/Castle_of_Kruj%C3%AB\" target=\"_blank\" rel=\"noopener\">Kruja</a> is home to the museum of our national hero Skanderbeg, placed within his castle, and it is the perfect place in Albania to learn about our national hero Gjergj Kastrioti Skanderbeg and Albanian history.</p><p style=\"text-align: justify;\">The tour will proceed with the visit to the <strong>Ethnographic Museum</strong>, an <strong>old Persian style house</strong>, home of the Kaplan Pashe Toptani, where you will learn about the customs, traditions, and lifestyle of Albanian people at those time.</p><p style=\"text-align: justify;\">The thread of these traditions, primarily implemented on their artisanal productions, will be shown during the visit to the <strong>Kruja Old Bazaar</strong>. You will see there the most traditional techniques still alive and performed by the artisans; distinguish the masterpieces in the various workshops and merge with the daily life on an artisan. The handicraft production class during this visit will allow you to join into the local life and get a real experience of our arts and crafts</p>",
+  "days_title": "Your day, stop by stop",
+  "days": [
+    {
+      "title": "Kruja Castle",
+      "badge": "Stop",
+      "summary": "The tour starts at 09.00 a.m from your hotel in Tirana. It will take just 1 hour to reach Kruja, a city located on the mountain of ‘Skanderbeg Mountain Chain.’",
+      "html": "<p><strong>Kruja Castle</strong></p>The tour starts at 09.00 a.m from your hotel in Tirana. It will take just 1 hour to reach Kruja, a city located on the mountain of ‘Skanderbeg Mountain Chain.’ Its fortress, under the leadership of our national hero Gjergj Kastrioti - Scanderbeg, has protected for 25 years the Ottoman army and three sultans. He was considered from the Pope as an Athleta Cristi because he had halted the westward expansion of the Ottoman Empire. Visit of the Castle, of the panoramic view and landscape, and imagine how did they fight with the ottomans for 25 years protecting their castle and city. \n\nDuration: 30 minutes"
+    },
+    {
+      "title": "Museumi Gjergj Kastrioti (Skenderbeu), Kruje",
+      "badge": "Stop",
+      "summary": "The museum is dedicated to our Albanian national hero Gjergj Kastrioti Skanderbeg.",
+      "html": "The museum is dedicated to our Albanian national hero Gjergj Kastrioti Skanderbeg. This is an impressive museum, both in terms of architectural merit & views. The museum has the character of a memorial, architecturally inspired by traditional Albanian stone towers and medieval Romanesque architecture. It has art, documents, murals, weapons, and other items about Skanderbeg. The museum is located on a mountain and has a lovely balcony from which you can see the region, even the capital city of Tirana, in the distance. \n\nDuration: 1 hour"
+    },
+    {
+      "title": "Ethnographic Museum of Kruja,",
+      "badge": "Stop",
+      "summary": "The ethnographic museum it's one of the most important places that you can find within the walls of the castle of Kruja.",
+      "html": "The ethnographic museum it's one of the most important places that you can find within the walls of the castle of Kruja. The museum is an ottoman style house from 1700, home of on important person of Kruja for the period, Kapllan Pasha. During this visit to the museum, you will learn about: ancient customs, ottoman influence, clothing, furniture, and handicrafts. It is like a place a family has just left. \n\nDuration: 30 minutes"
+    },
+    {
+      "title": "Old Bazaar (Pazari i Vjeter), Rruga Albanopolis, Kruje",
+      "badge": "Stop",
+      "summary": "You will take a nice walk in this old bazaar from the 15-16 century to explore a world of arts and crafts in the various shops, where you can find the perfect gift or souvenir to take back home.",
+      "html": "You will take a nice walk in this old bazaar from the 15-16 century to explore a world of arts and crafts in the various shops, where you can find the perfect gift or souvenir to take back home. We will stop in one of the artisan workshops of felt production items to do a felt-production working class so that you can merge yourself with the locals, with the traditions, with the artisans. Understand the hard work and the passion they feel each time they produce a new item. \n\nDuration: 1 hour"
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=1mIkkXoawmSJkrZoEeNKRrwAv7v4jVZy_",
+  "included": [
+    "Transportation",
+    "Hotel Pick-up and Drop-off",
+    "Private Guide",
+    "Entrance fee in Onufri Museum"
+  ],
+  "excluded": [
+    "Meals",
+    "Drinks",
+    "Gratuities"
+  ],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<p><strong>Departure Point</strong></p><p>Please provide us your hotel name for the pick-u</p><div> </div><div class=\"departure-times-container\"><div class=\"show-more-component\"><div class=\"full-desc\"><div><strong>Return Details</strong></div></div></div></div><div class=\"mt-4 return-details-container\"><div class=\"show-more-component\">Returns to original departure point</div></div>"
+    },
+    {
+      "q": "Starting Time",
+      "html": "<div class=\"mt-4\"><div>Departure Time Suppliers and travelers coordinate start times within the given time periods.</div><div> </div><div><strong>05/10/2019  -  10/12/2021</strong></div><div> </div><div><strong>Monday:</strong>             07:30 AM - 03:00 PM</div><div><strong>Tuesday:</strong>            07:30 AM - 03:30 PM</div><div><strong>Wednesday:</strong>     07:30 AM - 03:30 PM</div><div><strong>Thursday:</strong>          07:30 AM - 03:30 PM</div><div><strong>Friday:</strong>                07:30 AM - 03:30 PM</div><div><strong>Saturday:</strong>           07:30 AM - 03:30 PM</div><div><strong>Sunday:</strong>              07:30 AM - 03:00 PM</div><div class=\"vcs-departure-times\"><div class=\"departure-comments-container\"><div class=\"show-more-component\"><div> </div><div class=\"full-desc\"><strong>Return Details</strong></div></div></div></div></div><div class=\"mt-4 return-details-container\"><div class=\"show-more-component\"><div class=\"full-desc\">Returns to original departure point</div></div></div>"
+    },
+    {
+      "q": "Additional Info",
+      "html": "<ul><li style=\"text-align: justify;\">The fine print Confirmation will be received at time of booking</li><li style=\"text-align: justify;\">Not wheelchair accessible</li><li>Near public transportation</li><li style=\"text-align: justify;\">Most travelers can participate</li><li style=\"text-align: justify;\">This experience requires good weather. If it’s canceled due to poor weather, you’ll be offered a different date or a full refund</li><li style=\"text-align: justify;\">This tour/activity will have a maximum of 20 travelers</li></ul><p> </p><ul><li style=\"text-align: justify;\">Cancellation Policy For a full refund, cancel at least 24 hours in advance of the start date of the experience.<br /><br /><br /></li></ul>"
+    }
+  ],
+  "price_from": 30,
+  "price_note": "",
+  "start_options": [
+    "Tirana"
+  ],
+  "related_title": "Feel the history in another way",
+  "related": [
+    {
+      "slug": "berat-thousand-one-windows-city-a-unique-experience-of-your-lifetime",
+      "title": "Berat, the town of a thousand windows",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-6517/2019_08_berat-albania.jpg",
+      "alt": "The houses of Berat along the river from above",
+      "_file": "2019/08/berat-albania.jpg",
+      "_id": 6517
+    },
+    {
+      "slug": "explore-shkodra-a-city-of-culture-in-a-day-tour-starting-from-tirana",
+      "title": "Explore Shkodra, a city of culture, in a day-tour starting from Tirana",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-7502/2019_07_Shkodra-city-by-night-Pedonale.jpg",
+      "alt": "People walking on the pedestrian street of Shkodra in the evening",
+      "_file": "2019/07/Shkodra-city-by-night-Pedonale.jpg",
+      "_id": 7502
+    },
+    {
+      "slug": "explore-and-feel-tirana-in-a-walking-tour",
+      "title": "Explore and Feel Tirana in a Walking Tour",
+      "meta": "1 day · from €9",
+      "img": "burimi/img-7896/2019_10_BunkArt-2.jpg",
+      "alt": "The dome of Bunk’Art 2 and the clock tower in Tirana",
+      "_file": "2019/10/BunkArt-2.jpg",
+      "_id": 7896
+    }
+  ],
+  "full_details": false
+}

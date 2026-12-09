@@ -1,0 +1,216 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 8356 (burimi/tour-8356.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 8356,
+  "slug": "kruja-preza-durres-three-castles-in-a-day-tour",
+  "seo": {
+    "title": "Kruja - Preza - Durres - Three Castles in a Day-Tour - Feel Albania",
+    "desc": "This is a full-day tour that aims to show you the history of our country, the cultural heritage, the customs and tradition through the visit of three important…"
+  },
+  "feel": "history",
+  "feel_label": "Feel the history",
+  "feel_all": [
+    "history"
+  ],
+  "title": "Kruja - Preza - Durres - Three Castles in a Day-Tour",
+  "lead": "This is a full-day tour that aims to show you the history of our country, the cultural heritage, the customs and tradition through the visit of three important castles, Kruja - Preza - Durres.",
+  "card": {
+    "title": "Kruja - Preza - Durres - Three Castles in a Day-Tour",
+    "meta": "1 day · Tirana"
+  },
+  "duration_days": 1,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "1 day"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Tirana"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Kruja City"
+    },
+    {
+      "k": "Group",
+      "v": "Up to 15 people"
+    },
+    {
+      "k": "Minimum age",
+      "v": "4+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-8356/2019_11_Preza-Castele.jpg",
+      "alt": "The tower and walls of Preza Castle",
+      "cap": "Preza Castle",
+      "_file": "2019/11/Preza-Castele.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-8356/2019_11_Kruja-Castele.jpg",
+        "alt": "Kruja Castle and its houses from above",
+        "cap": "Kruja from above",
+        "_file": "2019/11/Kruja-Castele.jpg"
+      },
+      {
+        "src": "burimi/img-8356/2019_11_the-Preza-Castele.jpg",
+        "alt": "People resting on the grass inside Preza Castle",
+        "cap": "Preza Castle",
+        "_file": "2019/11/the-Preza-Castele.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-8356/2019_07_shutterstock_656128786.jpg",
+      "alt": "Visitors looking at the Roman amphitheatre of Durrës",
+      "cap": "The amphitheatre of Durrës",
+      "_file": "2019/07/shutterstock_656128786.jpg"
+    },
+    {
+      "src": "burimi/img-8356/2019_07_Archaeological-museum-of-Durres-1.jpg",
+      "alt": "The building of the Archaeological Museum of Durrës",
+      "cap": "Archaeological Museum of Durrës",
+      "_file": "2019/07/Archaeological-museum-of-Durres-1.jpg"
+    },
+    {
+      "src": "burimi/img-8356/2019_11_old-bazaar-in-kruja.jpg",
+      "alt": "Traditional costumes and antiques in the bazaar of Kruja",
+      "cap": "The bazaar of Kruja",
+      "_file": "2019/11/old-bazaar-in-kruja.jpg"
+    },
+    {
+      "src": "burimi/img-8356/2019_11_Museum-in-Albania.jpg",
+      "alt": "Ancient vases in a glass case in the Archaeological Museum of Durrës",
+      "cap": "Ancient pottery",
+      "_file": "2019/11/Museum-in-Albania.jpg"
+    },
+    {
+      "src": "burimi/img-8356/2019_11_Museume.jpg",
+      "alt": "Painted ancient vases in the Archaeological Museum of Durrës",
+      "cap": "Ancient pottery",
+      "_file": "2019/11/Museume.jpg"
+    },
+    {
+      "src": "burimi/img-8356/2019_11_Kruuja-Bazaar.jpg",
+      "alt": "Handwoven rugs hanging in the bazaar of Kruja",
+      "cap": "Handwoven rugs",
+      "_file": "2019/11/Kruuja-Bazaar.jpg"
+    }
+  ],
+  "gallery_extra": [
+    {
+      "src": "burimi/img-8356/2019_11_Via-Egnatia.jpg",
+      "alt": "Map of the Via Egnatia in the museum of Durrës",
+      "cap": "Map of the Via Egnatia",
+      "_file": "2019/11/Via-Egnatia.jpg"
+    }
+  ],
+  "about_html": "<p>This is a full-day tour that aims to show you the history of our country, the cultural heritage, the customs and tradition through the visit of three important castles, Kruja - Preza - Durres. Stories that begin from the 5 century AD to the modern times; the history of our national hero Skanderbeg; learn about the strategic position and influences in our country; enjoy the Albanian hospitality and the flavored traditional food.</p><p style=\"text-align: justify;\">This is a full-day tour that aims to show you the history of our country, the cultural heritage, the customs and tradition through the visit of three famous castles, Kruja - Preza - Durres. Stories that begin from the five-century AD to the modern times; the history of our national hero Skanderbeg; learn about the strategic position and influences in our country; enjoy the Albanian hospitality and the traditional flavored food.<br /><br /></p>",
+  "days_title": "Your day, stop by stop",
+  "days": [
+    {
+      "title": "Kruja Castle",
+      "badge": "Stop",
+      "summary": "The tour starts around 08.00 a.m. From your hotel in Tirana. It will take just 1 hour to reach Kruja, a city located on the mountain of ‘Skanderbeg Mountain Chain.’",
+      "html": "The tour starts around 08.00 a.m. From your hotel in Tirana. It will take just 1 hour to reach Kruja, a city located on the mountain of ‘Skanderbeg Mountain Chain.’ Its fortress, under the leadership of our national hero Gjergj Kastrioti - Scanderbeg, has protected for 25 years the Ottoman army and three sultans. He was considered from the Pope as an Athleta Cristi because he had halted the westward expansion of the Ottoman Empire. Visit of the Castle, of the panoramic view and landscape, and imagining how did they fight with the ottomans for 25 years protecting their castle and city. Within this time in Kruja, you will visit the museum, sightseeing the ethnographic house within the castle, or take a short walk in the close old bazaar with artisan shops. \n\nDuration: 1 hour\n"
+    },
+    {
+      "title": "Museumi Gjergj Kastrioti (Skenderbeu)",
+      "badge": "Stop",
+      "summary": "The museum is dedicated to our Albanian national hero Gjergj Kastrioti Skanderbeg.",
+      "html": "The museum is dedicated to our Albanian national hero Gjergj Kastrioti Skanderbeg. This is an impressive museum, both in terms of architectural merit & views. The museum has the character of a memorial, architecturally inspired by traditional Albanian stone towers and medieval Romanesque architecture. It has art, documents, murals, weapons, and other items about Skanderbeg. The museum is located on a mountain and has a nice balcony from which you can see the region and even the capital city of Tirana in the distance. \n\nDuration: 1 hour"
+    },
+    {
+      "title": "Preza Castle",
+      "badge": "Stop",
+      "summary": "Preza Castle is a construction built at the beginning of the Middle Ages first from Justiniani I in the sixth century AD and reconstructed during the 14-15 century.",
+      "html": "Preza Castle is a construction built at the beginning of the Middle Ages first from Justiniani I in the sixth century AD and reconstructed during the 14-15 century. It is a small castle owned by Topiaj feudal family but gains its importance during the rule of Skanderbeg and his resistance again to the Ottomans. For its position, it was one of the core strongholds for the Skanderbeg army. It is known for its beautiful location on a hilltop, overlooking Tirana plain, just a few minutes from the International Airport of Tirana. You can enjoy a traditional meal (optional lunch) in an enclosed restaurant in the Castle. \n\nDuration: 1 hour 30 minutes"
+    },
+    {
+      "title": "Durres Castle, Durres Albania",
+      "badge": "Stop",
+      "summary": "The visit includes a walk around the castle walls and an overview from the rooftop point of one of the towers.",
+      "html": "The visit includes a walk around the castle walls and an overview from the rooftop point of one of the towers. This castle is a city fortress build from an Albanian origin Byzantine Emperor Anastasius in the late 5th century. The castle was reinforced with several guard towers by the Republic of Venice, and during the period of rule in Albania by the Ottoman Empire, the wall was reinforced. \n\nDuration: 30 minutes"
+    },
+    {
+      "title": "Durres Amphitheatre, Durres Albania",
+      "badge": "Stop",
+      "summary": "Durres Amphitheater was built in the early 2nd century AD during the reign of Emperor Trajan and proclaimed a Cultural Monument in 1973.",
+      "html": "Durres Amphitheater was built in the early 2nd century AD during the reign of Emperor Trajan and proclaimed a Cultural Monument in 1973. This Amphitheater, located within the castle walls, has an elliptical Roman architecture, 350 m from the sea. Its capacity of 15.000 spectators is the only one of its kind in Albania, but also one of the largest in the ancient world. So far, only half of the monument, composed of the staircase, galleries, and two menus, was uncovered and visitable. Visiting the Amphitheater, we will see the Chapel, built in the first half of the 5th century. Also, on the walls of the Chapel, we will have the opportunity to get acquainted with the only parietal mosaic preserved in Albania. On the south panel, we are in front of the royal figure of St. Mary, surrounded by divine characters: angels and other servants. In the meantime, we observe the stairs (kava), which go on beam paths to the arena and serve to facilitate viewer movement. Behind this is a small shrine or mortuary Chapel, and two tombs (columbarium) are built, occupying the first two galleries of the gallery. \n\nDuration: 40 minutes"
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=1q-OYSzBEVG4Frqk6jn4HlC-EjUOdCbKa",
+  "included": [
+    "Entry / Admission Kruja Castle",
+    "Entry / Admission National Historical Museum in Kruja",
+    "Entry / Admission Preza Castle",
+    "Entry / Admission Durres Castle",
+    "Entry / Admission Durres Amphitheatre",
+    "Transfer on a round trip from Tirana",
+    "Tirana Airport pickup / drop off",
+    "Tour guide"
+  ],
+  "excluded": [
+    "Lunch / Coffee/ Drinks",
+    "Gratuities"
+  ],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<p>Traveler pickup is offered<br />Please provide us your hotel name for the pick-up.</p><p><b>Airports</b><br />Rinas Airport, Tirana Albania</p>"
+    },
+    {
+      "q": "Departure Time",
+      "html": "<p>8:00 AM</p>"
+    },
+    {
+      "q": "Cancellation Policy",
+      "html": "<ul><li>For a full refund, cancel at least 24 hours in advance of the start date of the experience.</li><li>This experience requires good weather. If it’s canceled due to poor weather, you’ll be offered a different date or a full refund</li><li>Learn more about cancellations.</li></ul>"
+    },
+    {
+      "q": "Hotel Pickup",
+      "html": "<p>Hotel pick-up is offered for this tour. Note: if you are booking within 24 hours of the tour/activity departure time, we cannot guarantee hotel pick-up. Once your purchase is complete, we will send you complete contact information (phone number, email address, etc.) for our local operator to organize pick-up arrangements.</p><h2> </h2><h2 class=\"font-weight-medium mb-0\"><span style=\"font-size: 14pt;\">Additional Info</span></h2><ul><li>Confirmation will be received at time of booking</li><li>Not wheelchair accessible</li><li>Most travelers can participate</li><li>This tour/activity will have a maximum of 15 travelers</li></ul>"
+    }
+  ],
+  "price_from": 35,
+  "price_note": "-10%, 4+ People",
+  "start_options": [
+    "Tirana"
+  ],
+  "related_title": "Feel the history in another way",
+  "related": [
+    {
+      "slug": "berat-thousand-one-windows-city-a-unique-experience-of-your-lifetime",
+      "title": "Berat, the town of a thousand windows",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-6517/2019_08_berat-albania.jpg",
+      "alt": "The houses of Berat along the river from above",
+      "_file": "2019/08/berat-albania.jpg",
+      "_id": 6517
+    },
+    {
+      "slug": "explore-shkodra-a-city-of-culture-in-a-day-tour-starting-from-tirana",
+      "title": "Explore Shkodra, a city of culture, in a day-tour starting from Tirana",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-7502/2019_07_Shkodra-city-by-night-Pedonale.jpg",
+      "alt": "People walking on the pedestrian street of Shkodra in the evening",
+      "_file": "2019/07/Shkodra-city-by-night-Pedonale.jpg",
+      "_id": 7502
+    },
+    {
+      "slug": "history-and-artisan-tour-in-kruja-castle",
+      "title": "Kruja Castle, History and Artisan Tour",
+      "meta": "1 day · from €30",
+      "img": "burimi/img-7683/2019_10_Kruja-Castle.jpg",
+      "alt": "Kruja Castle below a rocky mountain",
+      "_file": "2019/10/Kruja-Castle.jpg",
+      "_id": 7683
+    }
+  ],
+  "full_details": false
+}

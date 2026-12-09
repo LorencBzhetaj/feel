@@ -1,0 +1,197 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 6130 (burimi/tour-6130.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 6130,
+  "slug": "private-4wd-day-tour-to-thethi-national-park",
+  "seo": {
+    "title": "Private 4WD Day-Tour to Thethi National Park | Feel Albania",
+    "desc": "Tour to Thethi National Park, this tour was thought and offered by local people of Theth, who will not provide you just a guide but you will dive"
+  },
+  "feel": "mountains",
+  "feel_label": "Feel the mountains",
+  "feel_all": [
+    "mountains"
+  ],
+  "title": "Theth by 4WD, a day in the Alps",
+  "lead": "This tour was thought and offered by local people of Thethi, who will not provide you just a guide but you will dive into this local lifestyle and have a unique experience from this remote wild area of the Albanian alp, part of Thethi National Park.",
+  "card": {
+    "title": "Theth by 4WD, a day in the Alps",
+    "meta": "1 day · Shkodra"
+  },
+  "duration_days": 1,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "1 day"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Shkodra"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Theth National Park"
+    },
+    {
+      "k": "Minimum age",
+      "v": "5+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-6130/2019_07_Private-4WD-Day-Tour.jpg",
+      "alt": "Travellers with a 4WD car beside the church of Theth",
+      "cap": "Theth by 4WD",
+      "_file": "2019/07/Private-4WD-Day-Tour.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-6130/2019_07_Theth-National-Park-is-positioned-within-Shkodër-County-Albania.jpg",
+        "alt": "Horses grazing beside the church of Theth",
+        "cap": "The church of Theth",
+        "_file": "2019/07/Theth-National-Park-is-positioned-within-Shkodër-County-Albania.jpg"
+      },
+      {
+        "src": "burimi/img-6130/2019_07_IMG_8536-1.jpg",
+        "alt": "A 4WD car between snow banks on the Terthore Pass",
+        "cap": "The Terthore Pass",
+        "_file": "2019/07/IMG_8536-1.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-6130/2019_07_20190707_130307.jpg",
+      "alt": "A traveller sitting on a fence and looking at the mountains near Theth",
+      "cap": "The road to Theth",
+      "_file": "2019/07/20190707_130307.jpg"
+    },
+    {
+      "src": "burimi/img-6130/2019_07_shutterstock_1092215639-1.jpg",
+      "alt": "The turquoise pool of the Blue Eye of Theth",
+      "cap": "The Blue Eye of Theth",
+      "_file": "2019/07/shutterstock_1092215639-1.jpg"
+    },
+    {
+      "src": "burimi/img-6130/2019_07_shutterstock_1151026268.jpg",
+      "alt": "Clear green water in the stone groves near Theth",
+      "cap": "The stone groves of Theth",
+      "_file": "2019/07/shutterstock_1151026268.jpg"
+    },
+    {
+      "src": "burimi/img-6130/2019_07_Grunasi-Waterfall-Theth.jpg",
+      "alt": "Grunasi Waterfall falling down a rock wall in Theth",
+      "cap": "Grunasi Waterfall",
+      "_file": "2019/07/Grunasi-Waterfall-Theth.jpg"
+    },
+    {
+      "src": "burimi/img-6130/2019_07_DSCN6723.jpg",
+      "alt": "An orange mountain lily on a rocky slope",
+      "cap": "Mountain flower",
+      "_file": "2019/07/DSCN6723.jpg"
+    },
+    {
+      "src": "burimi/img-6130/2019_10_Villa-Gjecaj-Albania-Alps.jpg",
+      "alt": "Red roses in a garden facing the mountains of Theth",
+      "cap": "A garden in Theth",
+      "_file": "2019/10/Villa-Gjecaj-Albania-Alps.jpg"
+    }
+  ],
+  "gallery_extra": [
+    {
+      "src": "burimi/img-6130/2019_10_Gjecaj-Waterfal-Theth.jpg",
+      "alt": "A waterfall between green rocks in Theth",
+      "cap": "A waterfall in Theth",
+      "_file": "2019/10/Gjecaj-Waterfal-Theth.jpg"
+    }
+  ],
+  "about_html": "<h2>Tour to Thethi National Park</h2><p>This tour is the response to all those adventurous people who would like not to miss this unique destination during their short stay in Albania. Theth is a gem placed in the heart of the Albanian alps with a few amazing attractions like the waterfall, the canyon, the Lock In Tower, the Church and all the crown of peaks around this valley, most of them can be seen within a day. Suitable for small groups, families or even just two people. We offer the possibility to customize it on your needs for families with children or senior people.</p><p><strong>During these day-tour in Thethi you will visit these attractions:</strong></p><p>- pass by the fields of sage and lavender in Koplik;</p><p>- short photo break at the view glass balcony at Boga valley;</p><p>- Peak of Qafe e Thores,</p><p>- Edit Durham lapide;</p><p>- Thethi's church;       </p><p>- Lock in Tower;</p><p>- Grunasi waterfall;</p><p>- Grunasi canyon;</p><p>- Taste the traditional cousin with local organic products (optional, not included). </p>",
+  "days_title": "Your day, stop by stop",
+  "days": [
+    {
+      "title": "Thethi National Park",
+      "badge": "Stop",
+      "summary": "The way toward Thethi National Park goes through the fields of sage and lavender in the Koplik area, proceeding then with the winding road in Boge valley and have a short break for photos at the panoramic glass balcony at Boga valley.",
+      "html": "The way toward Thethi National Park goes through the fields of sage and lavender in the Koplik area, proceeding then with the winding road in Boge valley and have a short break for photos at the panoramic glass balcony at Boga valley.  \n- The peak of Thore is the highest point of the road to Thethi. Here there is a complex of coffee & restaurant where you might have a stop (optional) for a coffee break enjoying the panoramic view of the peaks in the surroundings. \n- Edit Durham lapide is another attraction on the way down to the valley, which is dedicated to the English writer who visited this valley in the 19 century and got amazed and wrote books about the traditions of these mountain people, which are described as welcoming people and faithful. "
+    },
+    {
+      "title": "Grunasi Waterfall & Canyon",
+      "badge": "Stop",
+      "summary": "The first stop of this day tour will be close to the canyon and start the hiking toward the canyon and to the waterfall of 1.5 hours in a round way.",
+      "html": "The first stop of this day tour will be close to the canyon and start the hiking toward the canyon and to the waterfall of 1.5 hours in a round way. After this first hiking part, the tour will proceed by driving to Nderlysa village for 20 min toward Nderlysa village. Here finish the car road, and at first, you will be amazed by the stone groves of Nderlysa and the art-works of nature. From here, you will start hiking for 50 min to Blue Eye of Theth in Kaprre village in the middle of the woods. "
+    },
+    {
+      "title": "Blue Eye of Theth",
+      "badge": "Stop",
+      "summary": "Blue eye hole, or natural pool, is a water attraction placed in the middle of the woods, and it's a fantastic surprise when you reach this place.",
+      "html": "Blue eye hole, or natural pool, is a water attraction placed in the middle of the woods, and it's a fantastic surprise when you reach this place. It's one of the most recommended places not to miss if you decide to visit Thethi. The water is very blue and cold; just a few people decide to swim here. Anyway, the atmosphere around, the fresh air and the sounds of the water gives you an inside peace and relax. For the more courageous ones who would like to swim in the cold waters of the blue eye, this is a fantastic opportunity for more extreme sports and adrenaline."
+    },
+    {
+      "title": "The Church and the Lock-In Tower",
+      "badge": "Stop",
+      "summary": "After the hiking part of the tour and the visit of the leading natural attraction, we will return to the center of Thethi valley and have a lunch break (not included) in one of the restaurants of the valley.",
+      "html": "After the hiking part of the tour and the visit of the leading natural attraction, we will return to the center of Thethi valley and have a lunch break (not included) in one of the restaurants of the valley. After the rest and before departing again toward the city, we will visit in the down valley the Church and the Lock-In tower. "
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=1hCchEtw_BrsBR5rUqnabFREYnbuAmhTf",
+  "included": [
+    "Local Guide for Thethi attractions",
+    "Guide/Driver",
+    "Entry/Admission - Theth National Park"
+  ],
+  "excluded": [
+    "Drinks or coffee breaks",
+    "Lunch"
+  ],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<p>Departures: <strong>Hotel Pickup Hotel pick-up is offered for this tour in 3 km around the city center.</strong></p><p>Returns:  To original departure point, or in the city center around 17.30 - 18.30 pm.</p>"
+    },
+    {
+      "q": "Starting Time",
+      "html": "<p>06.30 - 08.30 AM - Shkodra, Hotel Pick-up is offered.</p>"
+    },
+    {
+      "q": "Additional Info",
+      "html": "<ul><li>Confirmation will be received at time of booking</li><li>Not wheelchair accessible</li><li>Not recommended for pregnant travelers</li><li>Travelers should have a moderate physical fitness level</li><li>This experience requires a minimum number of travelers. If it’s canceled because the minimum isn’t met, you’ll be offered a different date/experience or a full refund</li><li>This is a private tour/activity. Only your group will participate</li></ul>"
+    }
+  ],
+  "price_from": 45,
+  "price_note": "-10%, 4 Persons",
+  "start_options": [
+    "Shkodra"
+  ],
+  "related_title": "Feel the mountains in another way",
+  "related": [
+    {
+      "slug": "explore-shala-river-komani-lake-within-a-day-starting-from-shkoder",
+      "title": "Explore Shala River & Komani Lake - daytour from Shkodra",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-6132/2019_07_IMG_6951.jpg",
+      "alt": "Turquoise water between cliffs on the Shala River",
+      "_file": "2019/07/IMG_6951.jpg",
+      "_id": 6132
+    },
+    {
+      "slug": "2-days-tour-to-komani-lake-and-shala-river",
+      "title": "Komani Lake and Shala River, a 2 days tour to paradise",
+      "meta": "2 days · from €160",
+      "img": "burimi/img-6138/2019_07_Shala-River-and-Koman-Lake.jpg",
+      "alt": "The Shala River between steep green mountains",
+      "_file": "2019/07/Shala-River-and-Koman-Lake.jpg",
+      "_id": 6138
+    },
+    {
+      "slug": "mount-korab-a-two-days-tour-to-from-tirana-or-shkodra",
+      "title": "Mount Korab, a two days tour from Tirana or Shkodra",
+      "meta": "2 days · from €95",
+      "img": "burimi/img-8763/2020_02_MOUNT-KORAB-Rep.jpg",
+      "alt": "A hiker with a backpack on the slope of Mount Korab",
+      "_file": "2020/02/MOUNT-KORAB-Rep.jpg",
+      "_id": 8763
+    }
+  ],
+  "full_details": false
+}

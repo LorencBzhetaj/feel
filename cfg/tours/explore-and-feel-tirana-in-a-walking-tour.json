@@ -1,0 +1,248 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 7896 (burimi/tour-7896.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 7896,
+  "slug": "explore-and-feel-tirana-in-a-walking-tour",
+  "seo": {
+    "title": "Explore and Feel Tirana in a Walking Tour - Feel Albania",
+    "desc": "Explore and Feel Tirana in a Walking Tour, Historical sites, monuments, sightseeing, cultural - heritage, regime museum and more"
+  },
+  "feel": "history",
+  "feel_label": "Feel the history",
+  "feel_all": [
+    "history"
+  ],
+  "title": "Explore and Feel Tirana in a Walking Tour",
+  "lead": "Historical sites, monuments, sightseeing, cultural - heritage, regime museum and moreover from what listed in this tour description. We are open to adapt it to your request and available time you might have. We would like to show you the other Albania, which stands after these attractions.",
+  "card": {
+    "title": "Explore and Feel Tirana in a Walking Tour",
+    "meta": "1 day · Tirana"
+  },
+  "duration_days": 1,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "1 day"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Tirana"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Tirana"
+    },
+    {
+      "k": "Group",
+      "v": "Up to 15 people"
+    },
+    {
+      "k": "Minimum age",
+      "v": "5+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-7896/2019_10_BunkArt-2.jpg",
+      "alt": "The dome of Bunk’Art 2 and the clock tower in Tirana",
+      "cap": "Bunk’Art 2",
+      "_file": "2019/10/BunkArt-2.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-7896/2019_07_tirana_tullumbace.jpg",
+        "alt": "A woman with balloons on Skanderbeg Square in Tirana",
+        "cap": "Skanderbeg Square",
+        "_file": "2019/07/tirana_tullumbace.jpg"
+      },
+      {
+        "src": "burimi/img-7896/2019_07_shutterstock_1106153306.jpg",
+        "alt": "Portraits on the ceiling of the Bunk’Art dome in Tirana",
+        "cap": "Inside Bunk’Art",
+        "_file": "2019/07/shutterstock_1106153306.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-7896/2019_10_Church-Katholik-in-Tirana.jpg",
+      "alt": "The Catholic cathedral of Tirana",
+      "cap": "The Catholic Cathedral",
+      "_file": "2019/10/Church-Katholik-in-Tirana.jpg"
+    },
+    {
+      "src": "burimi/img-7896/2016_11_concert-in-Tirana.jpg",
+      "alt": "An open-air concert in Tirana at night",
+      "cap": "An evening in Tirana",
+      "_file": "2016/11/concert-in-Tirana.jpg"
+    },
+    {
+      "src": "burimi/img-7896/2019_07_shutterstock_768496426.jpg",
+      "alt": "The New Bazaar of Tirana in the evening",
+      "cap": "The New Bazaar",
+      "_file": "2019/07/shutterstock_768496426.jpg"
+    },
+    {
+      "src": "burimi/img-7896/2019_07_shutterstock_1274917105.jpg",
+      "alt": "Fruit and vegetable stalls in a covered market",
+      "cap": "At the market",
+      "_file": "2019/07/shutterstock_1274917105.jpg"
+    },
+    {
+      "src": "burimi/img-7896/2019_07_shutterstock_752233582.jpg",
+      "alt": "Baked beans in a clay dish",
+      "cap": "Traditional food",
+      "_file": "2019/07/shutterstock_752233582.jpg"
+    },
+    {
+      "src": "burimi/img-7896/2019_07_New-Bazzar-Triana-1.jpg",
+      "alt": "The glass roofs of the New Bazaar in Tirana",
+      "cap": "The New Bazaar",
+      "_file": "2019/07/New-Bazzar-Triana-1.jpg"
+    }
+  ],
+  "gallery_extra": [
+    {
+      "src": "burimi/img-7896/2019_07_Clock-Towr-Tirana.jpg",
+      "alt": "The clock tower of Tirana and the red ministry building",
+      "cap": "The Clock Tower",
+      "_file": "2019/07/Clock-Towr-Tirana.jpg"
+    },
+    {
+      "src": "burimi/img-7896/2019_10_Postbllok-Checkpoint-Monument.jpg",
+      "alt": "The bunker at the Postbllok checkpoint monument in Tirana",
+      "cap": "Postbllok",
+      "_file": "2019/10/Postbllok-Checkpoint-Monument.jpg"
+    }
+  ],
+  "about_html": "<h2 class=\"tourmaster-single-header-title\">Explore and Feel Tirana in a Walking Tour</h2><p style=\"text-align: justify;\">This guided tour aims to show you the highlights of Tirana, the capital of Albania, the most controversial city you have ever visited. A city where nowadays use to live one-third of the population, a mix of culture between north and south Albania. A city with ottoman, Italian, and Albanian Communism regime influences. A modern city, similar to a European one and very different from all the other towns around Albania.</p><p style=\"text-align: justify;\">Our tour offers the most completed and long list of attractions to provide for you a local experience and make you feel this city in every step.</p><p style=\"text-align: justify;\">It includes historic sites, monuments, sightseeing, cultural - heritage, a museum on the regime period, as described in the tour details. We want to show you the other Albania, which stands after these attractions.<br /><br /></p>",
+  "days_title": "Your day, stop by stop",
+  "days": [
+    {
+      "title": "National Museum, Skenderbej Square",
+      "badge": "Stop",
+      "summary": "This tour will start with the visit to our National History Museum to have a short presentation with the origin of Albanians and their history.",
+      "html": "This tour will start with the visit to our National History Museum to have a short presentation with the origin of Albanians and their history. The National History Museum is the largest and most famous museum in Albania because it holds the historical facts and cultural heritage of the Albanians of the fourth millennium BC until the second half of the 20th century. It was opened to the public on 28 October 1981 in Skanderbeg Square. About 5000 exhibited objects in a 18000m2 space provide curious visitors the past assets and evidence of our country.  Divided into eight pavilions, the museum has the Pavillion of Antiquity, the Pavillion of the Middle Ages, The Renaissance Pavilion, The Pavilion of Independence, the Albanian Iconography, the Anti-Fascist, The Pavilion of the Communist Terror and Mother Teresa. \n\nDuration: 1 hour"
+    },
+    {
+      "title": "The clock Tower, in the center of Tirana",
+      "badge": "Stop",
+      "summary": "The Clock Tower of Tirana, built-in 1822, is a monument of culture of the first category, approved on 24 May 1948.",
+      "html": "The Clock Tower of Tirana, built-in 1822, is a monument of culture of the first category, approved on 24 May 1948. The clock tower, located in the center of Tirana, is the emblem's symbol of the Tirana Municipality. You can enjoy a panoramic view of the city center from its top. \n\nDuration: 20 minutes"
+    },
+    {
+      "title": "Et`hem Bey Mosque, Sheshi Skenderbej, Tirana",
+      "badge": "Stop",
+      "summary": "The Mosque of Et'hem Bey has been a first-category cultural monument since 1948.",
+      "html": "The Mosque of Et'hem Bey has been a first-category cultural monument since 1948. Architecture is the oriental Islamic one, with the only difference being that the frescoes reflect the view of the quiet nature, which is not the case in Islamic murals. At the end of the cube are written the 99 names of Allah. The mosque contains 18 windows. There is a large wooden nimble in which women pray. Luckily this is one of the few religious monuments which remained unharmed from the Communism regime.  On January 18, 1991, around 10000 people entered the mosque and dared to re-establish religious beliefs. \n\nDuration: 10 minutes"
+    },
+    {
+      "title": "BunkArt 2, Rruga Abdi Toptani, Tirana",
+      "badge": "Stop",
+      "summary": "Bunk-art 2 is the second anti-atomic bunker museum opened in November 2016 in the center of Tirana.",
+      "html": "Bunk-art 2 is the second anti-atomic bunker museum opened in November 2016 in the center of Tirana. This is an exciting place to see and understand the local context, communist history, and its consequences. Bunk-art 2 reconstructs the history of the Albanian Ministry of Internal Affairs from 1912 to 1991 and reveals the secrets of “Sigurimi,” the political police that was the harsh persecution weapon used by the regime of Enver Hoxha in which thousands of the files of persecutions were hidden. \n\nDuration: 1 hour"
+    },
+    {
+      "title": "House of Leaves, Rruga Ibrahim Rugova Face A La Cathedrale Orthodoxe",
+      "badge": "Stop",
+      "summary": "The building was known as the \"House of Leaves\" (so-called because of the clambering plant covering its facade) opened on 23rd of May 2017 is the most intriguing one that tries to narrate to young people and foreigners, one of the darkest periods of the country's history.",
+      "html": "The building was known as the \"House of Leaves\" (so-called because of the clambering plant covering its facade) opened on 23rd of May 2017 is the most intriguing one that tries to narrate to young people and foreigners, one of the darkest periods of the country's history. This monument was built in 1931, and The House of Leaves was a maternity hospital at the beginning. It was covered for a long time with all sorts of legends, and it comprised the unknown a mystery. Whispers of people and rustling of leaves. During the early postwar years, the House of Leaves was used as an investigation center, thus also as a place where tortures were made. The practice of pains and other terror forms was accepted even by the official communist propaganda. Now it has returned to the Museum of Secret Surveillance. Inside it, there are 31 grouped rooms in 9 different functioning sections. The Ministry of Tourism and Environment the House of Leaves a cultural monument of the 2nd category called \"Laboratory of Criminology.\""
+    },
+    {
+      "title": "Blloku, Tirana",
+      "badge": "Stop",
+      "summary": "Ish-Blloku (English: Ex-Block), commonly Blloku (English: Block), is an upmarket area in Tirana, Albania.",
+      "html": "Ish-Blloku (English: Ex-Block), commonly Blloku (English: Block), is an upmarket area in Tirana, Albania. It is widely known as an entertainment destination with its boutiques, shops, restaurants, trendy bars, pubs, and cafes. It became beautiful after the fall of Communism in Albania because, during the communist period, it was a restricted residential area for the members of the Albanian politburo, ordinary Albanians would not be allowed in. In Blloku, you can still find the residence of Albania's communist leader Enver Hoxha, in which we will going to have a look inside. After this short walk in Bllok area, on the way toward Tanner's Bridge, we may stop for a short break (optional) at a unique coffee - bar and museum called \"Komiteti - Kafe Muzeum\", which will give you a feel of what Albania was around 40 years ago. You can have a Turkish coffee, a wide variety of flavored brandy, or a piece of cake. \n\nDuration: 30 minutes"
+    },
+    {
+      "title": "Postbllok - Checkpoint Monument, Bulevardi Deshmoret e Kombit, Tirana",
+      "badge": "Stop",
+      "summary": "In our walk to the next attraction, we will pass by a corner with three bunkers, a part of the Berlin Wall, and some concrete from a communist camp.",
+      "html": "In our walk to the next attraction, we will pass by a corner with three bunkers, a part of the Berlin Wall, and some concrete from a communist camp. All these placed in a well designed and kept the garden close to the central government buildings."
+    },
+    {
+      "title": "Peace Bell, Blv. Deshmoret e Kombit, Tirana",
+      "badge": "Stop",
+      "summary": "The Peace Bell is located in Boulevard Bajram Curri, near Piramida, since 01.01.2000.",
+      "html": "The Peace Bell is located in Boulevard Bajram Curri, near Piramida, since 01.01.2000. It is a monument to martyrs lost in 1997 when Albania lost control of the state and was subjected to the terror of the gangs that took possession of the weapons and the money of the Albanians through pyramid schemes. It was made from about 20,000 shell casings collected by the children of the Zadrimes Catholic Community. The idea for the realization of this monument was of Don Antonio Sciara, with the support of former President Rexhep Mejdani and former Minister of Culture Edi Rama."
+    },
+    {
+      "title": "Tanners' Bridge, Blv. Zhan d'Ark, Tirana",
+      "badge": "Stop",
+      "summary": "Tanners’ Bridge is a monument that evidences the development of architecture, commerce, craftsmanship, and the importance that inhabitants gave to the communication between the various areas within the city in the eighteenth century.",
+      "html": "Tanners’ Bridge is a monument that evidences the development of architecture, commerce, craftsmanship, and the importance that inhabitants gave to the communication between the various areas within the city in the eighteenth century. The road connected Tirana with the eastern mountains and was mainly used by farming caravans to bring produce and livestock into the city. The Bridge was in use across the Lanë stream to the other until the 1930s, but later, it was diverted from its previous course where it fell into disrepair till the 1990s when the Bridge was fully restored. It has the shape of a 2.5m width and an 8m length stone arch."
+    },
+    {
+      "title": "Fortress of Justinian, Rr. Murat Toptani, next to Parliament, Tirana",
+      "badge": "Stop",
+      "summary": "Fortress of Justinian or known as Tirana Castle, is a castle in Tirana, Albania.",
+      "html": "Fortress of Justinian or known as Tirana Castle, is a castle in Tirana, Albania. Its history dates back before 1300 and is a remnant from the Byzantine-era. The fortress is the place where the main east-west and north-south roads crossed and formed the heart of Tirana. Inside the fortified walls of the former fortress, many buildings can be visited, including restaurants, hotels, and cultural institutions.[1] About all that is left of the fortress above ground is a 6-meter (20 ft) high Ottoman-era wall covered in vines. The recently uncovered wall foundations were incorporated into the pedestrianized Murat Toptani Street, while a mosaic commemorating the 100th Anniversary of Albania's Independence was unveiled near the Albanian Parliament.[2] The Castle of Tirana was declared a monument of culture of the first category on 10 June 1973, and the new tracks of walls of Tirana Castle were declared a cultural monument on 15 May 2008. \n\nDuration: 10 minutes"
+    },
+    {
+      "title": "Pazari i Ri, Shenasi Dishnica, Tirana",
+      "badge": "Stop",
+      "summary": "The New Bazaar was established in 1939, and through the following years, it kept on prospering and developing.",
+      "html": "The New Bazaar was established in 1939, and through the following years, it kept on prospering and developing. Its establishment came as a necessity due to the continuous increase of the trade activity, which could not be afforded any longer by the only Old Bazaar. After the demolition of the old Bazaar in 1959, the new Bazaar remained for a long time the only trading center of meat, fish, vegetables, and fruits in Tirana. The New Bazaar is located in one of the oldest areas of the city. Even today, it continues to be one of the largest markets for meat, fish, vegetables, and fruit trade in the town. It's a space that operates 24 hours, with the most significant focus on product trade in the morning hours and on culinary issues in the afternoon for the restaurants around and the development of artistic and cultural activities such as festivals, fairs, etc. Here will be the end of our tour. You can profit from having your lunch or dinner in one of the restaurants in the area. \n\nDuration: 10 minutes"
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=15-TyX4gCA6OUqA8TK5zRvE-w4HI7iD9o",
+  "included": [
+    "Private Guide"
+  ],
+  "excluded": [
+    "Meals",
+    "Drinks",
+    "Gratuities"
+  ],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<p><strong>Departure Point</strong></p><p>Please provide us your hotel name for the pick-u</p><div> </div><div class=\"departure-times-container\"><div class=\"show-more-component\"><div class=\"full-desc\"><div><strong>Return Details</strong></div></div></div></div><div class=\"mt-4 return-details-container\"><div class=\"show-more-component\">Returns to original departure point</div></div>"
+    },
+    {
+      "q": "Starting Time",
+      "html": "<div class=\"mt-4\"><div>Departure Time Suppliers and travelers coordinate start times within the given time periods.</div><div> </div><div><strong>05/10/2019  -  10/12/2021</strong></div><div> </div><div><strong>Monday:</strong>             09:30 AM - 05:00 PM</div><div><strong>Tuesday:</strong>            09:30 AM - 05:30 PM</div><div><strong>Wednesday:</strong>     09:30 AM - 05:30 PM</div><div><strong>Thursday:</strong>          09:30 AM - 05:30 PM</div><div><strong>Friday:</strong>                09:30 AM - 05:30 PM</div><div><strong>Saturday:</strong>           09:30 AM - 05:30 PM</div><div><strong>Sunday:</strong>              09:30 AM - 05:00 PM</div><div class=\"vcs-departure-times\"><div class=\"departure-comments-container\"><div class=\"show-more-component\"><div> </div><div class=\"full-desc\"><strong>Return Details</strong></div></div></div></div></div><div class=\"mt-4 return-details-container\"><div class=\"show-more-component\"><div class=\"full-desc\">Returns to original departure point</div></div></div>"
+    },
+    {
+      "q": "Additional Info",
+      "html": "<ul><li style=\"text-align: justify;\">Confirmation will be received at time of booking</li><li style=\"text-align: justify;\">Wheelchair accessible</li><li style=\"text-align: justify;\">Near public transportation</li><li style=\"text-align: justify;\">Most travelers can participate</li><li style=\"text-align: justify;\">This experience requires good weather. If it’s canceled due to poor weather, you’ll be offered a different date or a full refund</li><li style=\"text-align: justify;\">This tour/activity will have a maximum of 15 travelers<br /><br /></li><li style=\"text-align: justify;\">Cancellation Policy For a full refund, cancel at least 24 hours in advance of the start date of the experience.<br /><br /><br /></li></ul>"
+    }
+  ],
+  "price_from": 9,
+  "price_note": "",
+  "start_options": [
+    "Tirana"
+  ],
+  "related_title": "Feel the history in another way",
+  "related": [
+    {
+      "slug": "berat-thousand-one-windows-city-a-unique-experience-of-your-lifetime",
+      "title": "Berat, the town of a thousand windows",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-6517/2019_08_berat-albania.jpg",
+      "alt": "The houses of Berat along the river from above",
+      "_file": "2019/08/berat-albania.jpg",
+      "_id": 6517
+    },
+    {
+      "slug": "explore-shkodra-a-city-of-culture-in-a-day-tour-starting-from-tirana",
+      "title": "Explore Shkodra, a city of culture, in a day-tour starting from Tirana",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-7502/2019_07_Shkodra-city-by-night-Pedonale.jpg",
+      "alt": "People walking on the pedestrian street of Shkodra in the evening",
+      "_file": "2019/07/Shkodra-city-by-night-Pedonale.jpg",
+      "_id": 7502
+    },
+    {
+      "slug": "history-and-artisan-tour-in-kruja-castle",
+      "title": "Kruja Castle, History and Artisan Tour",
+      "meta": "1 day · from €30",
+      "img": "burimi/img-7683/2019_10_Kruja-Castle.jpg",
+      "alt": "Kruja Castle below a rocky mountain",
+      "_file": "2019/10/Kruja-Castle.jpg",
+      "_id": 7683
+    }
+  ],
+  "full_details": false
+}

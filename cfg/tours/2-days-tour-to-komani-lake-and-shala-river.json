@@ -1,0 +1,182 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 6138 (burimi/tour-6138.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 6138,
+  "slug": "2-days-tour-to-komani-lake-and-shala-river",
+  "seo": {
+    "title": "Komani Lake and Shala River, a 2 days tour to paradise - Feel Albania",
+    "desc": "Komani Lake and Shala River, this destination is a unique and isolated place, a small paradise hidden in a corner of Komani lake called from visitors as ..."
+  },
+  "feel": "water",
+  "feel_label": "Feel the water",
+  "feel_all": [
+    "water",
+    "mountains"
+  ],
+  "title": "Komani Lake and Shala River, a 2 days tour to paradise",
+  "lead": "This destination is a unique and isolated place, a small paradise hidden in the corner of Komani lake called from foreign people as Albanian Tayland.",
+  "card": {
+    "title": "Komani Lake and Shala River, a 2 days tour to paradise",
+    "meta": "2 days · Shkodra or Tirana"
+  },
+  "duration_days": 2,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "2 days"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Shkodra or Tirana"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Shala River"
+    },
+    {
+      "k": "Minimum age",
+      "v": "5+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-6138/2019_07_Shala-River-and-Koman-Lake.jpg",
+      "alt": "The Shala River between steep green mountains",
+      "cap": "The Shala River",
+      "_file": "2019/07/Shala-River-and-Koman-Lake.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-6138/2019_07_beatiful-shala-river.jpg",
+        "alt": "White pebble beach on a bend of the Shala River",
+        "cap": "The Shala River",
+        "_file": "2019/07/beatiful-shala-river.jpg"
+      },
+      {
+        "src": "burimi/img-6138/2019_07_flower-shala-river.jpg",
+        "alt": "An orange mountain lily on a rocky slope",
+        "cap": "Mountain flower",
+        "_file": "2019/07/flower-shala-river.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-6138/2019_07_Komani-Lake-Albania.jpg",
+      "alt": "Steep rocky shores of Komani Lake",
+      "cap": "Komani Lake",
+      "_file": "2019/07/Komani-Lake-Albania.jpg"
+    },
+    {
+      "src": "burimi/img-6138/2019_07_komani-lake.jpg",
+      "alt": "Komani Lake between two green mountain slopes",
+      "cap": "Komani Lake",
+      "_file": "2019/07/komani-lake.jpg"
+    },
+    {
+      "src": "burimi/img-6138/2019_07_Shala-River-Albania-Alps-1.jpg",
+      "alt": "The pale water of the Shala River seen through trees",
+      "cap": "The Shala River",
+      "_file": "2019/07/Shala-River-Albania-Alps-1.jpg"
+    },
+    {
+      "src": "burimi/img-6138/2019_07_Shala-River-Alps.jpg",
+      "alt": "Sunshades on a pebble beach by the Shala River",
+      "cap": "A beach on the Shala River",
+      "_file": "2019/07/Shala-River-Alps.jpg"
+    },
+    {
+      "src": "burimi/img-6138/2019_07_transport-to-shala-river.jpg",
+      "alt": "A traveller looking at the ferry on Komani Lake",
+      "cap": "The Komani ferry",
+      "_file": "2019/07/transport-to-shala-river.jpg"
+    },
+    {
+      "src": "burimi/img-6138/2019_07_Shala-River-Koman.jpg",
+      "alt": "The Shala River winding through dark green hills",
+      "cap": "The Shala River from above",
+      "_file": "2019/07/Shala-River-Koman.jpg"
+    }
+  ],
+  "gallery_extra": [],
+  "about_html": "<p>This destination is a unique and isolated place, a small paradise hidden in the corner of Komani lake called from foreign people as Albanian Tayland. You can enjoy time swimming, relaxing on the sun deck or even having short walks close to the river or up-valley visiting the farm and enjoy the river from an altitude. This is the last discovery, the hidden gem of the Albanian Alps, where there is no loose waves or internet connection. The perfect place to get lost and relax.</p><h2>Komani Lake and Shala River</h2><p style=\"text-align: justify;\">This destination is a unique and isolated place; a small paradise is hidden in the corner of Komani Lake called from foreign people as Albanian Thailand. You can enjoy time swimming, relaxing on the sun deck, or even having short walks close to the river or up-valley visiting the farm and enjoy the river from an altitude.</p><p style=\"text-align: justify;\">This is the last discovery, the hidden gem of the Albanian Alps, where there is no loose waves or internet connection. The perfect place to get lost and relax. </p><p style=\"text-align: justify;\"><br />In just two days, you will enjoy the trip by boat in the <strong>Komani Lake and Shala River</strong> destination, relaxing in a guesthouse next to the river and walking in the surroundings. </p><p style=\"text-align: justify;\"><br />The accommodation is in one of the three guesthouses in this area. All meals are arranged in the hotel at a fixed menu with fish or meat base.</p>",
+  "days_title": "Your 2 days",
+  "days": [
+    {
+      "title": "Tirane, Komani Lake, Shala River",
+      "badge": "Day",
+      "summary": "The starting point of this tour is from the hotel door, from early morning at around 04.40 am; The transport is with minivans from Tirana to Komani ferry stop, (4x4car depending on guest request on extra charge).",
+      "html": "Pass By: Tirana (or Shkoder as an option)\n\nThe starting point of this tour is from the hotel door, from early morning at around 04.40 am; The transport is with minivans from Tirana to Komani ferry stop, (4x4car depending on guest request on extra charge). During the transfer to Komani ferry stop usually get a coffee stop on the way to Komani. \n\nStop At: Komani Lake, Shkoder County\n\nDuring the two hours of ferry trip, you can fully enjoy the view of the lake, the landscapes of the rocky slopes, the reflections of the nature on the water, amazing views to remember. In the ferry, you can enjoy even a drink or a coffee at the Bar or your lunch box. \nAfter two hours of ferry trips, we will reach the Fierza stop. Here will be another minivan waiting to bring you toward Valbona valley, and drop off at the Guesthouse door. \n\nStop at: Valbona Valley, Kukes Country\n\nAccommodation around 13.00 am, and dinner around 19.30 am at the guesthouse; free time in the afternoon to have a walk around the valley before dinner time. \n"
+    },
+    {
+      "title": "Shala River and Tirane City",
+      "badge": "Day",
+      "summary": "After an early breakfast, the day will start hiking toward Thethi valley for around 6-7 hours.",
+      "html": "Pass By: Theth National Park, Shkoder County \n\nAfter an early breakfast, the day will start hiking toward Thethi valley for around 6-7 hours. During this hike, we will go through Rragam village to the golf of Valbona at 1750 mt to proceed then in the Thethi National Park area between the woods and pastures. Usually, it takes 3 hours up and 3 hours down for a dis-level of 1000 mt. A mule/horse with a guide will be provided to carry your luggage and to show you the way to guesthouse door in Thethi. \nDuring this hiking day, you will meet two wood cabins providing refreshments drinks; one on Valbona side and one on Thethi’s side and you can stop at one of these places to consume your lunch box. \nDuration: 6 hours \n\nStop at: Theth, Shkoder County\n\nAfter 6-7 hours of hiking, in the afternoon, you will reach the guesthouse in Thethi and get accommodated in the guesthouse in the late afternoon. Dinner around 19.30 am. \n\nAccommodation included: in Guesthouse. \n"
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=1HCFNa9GrJvayXVyFuSZ1HhruR5j_XsZJ",
+  "included": [
+    "Dinner x 1 times",
+    "Accommodation with Breakfast x 1 times",
+    "Transport by minivan and ferry trip"
+  ],
+  "excluded": [
+    "Private transportation",
+    "Drinks or coffee breaks",
+    "Lunch on the first and third day",
+    "Excluded an all time guide for the group"
+  ],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<p>Departures</p><div class=\"attractions-product-details-ImportantInformation__subsection--X1l6f\"><div>Traveler pickup is offered<br />Tirana - The starting point is from Zogu i Zi area close to Gazheli Diesel Distributor. <br />Drop off for all travelers at this starting point.</div></div><div class=\"attractions-product-details-ImportantInformation__subsection--X1l6f\"><div class=\"attractions-product-details-ImportantInformation__subsectionHeader--20UVh\">Departure Time</div><div>5:00 AM</div></div><div> </div><div>Shkoder - The starting point is from Hoteli</div><div><div class=\"attractions-product-details-ImportantInformation__subsection--X1l6f\"><div>Drop off for all travelers at this starting point.</div></div><div class=\"attractions-product-details-ImportantInformation__subsection--X1l6f\"><div class=\"attractions-product-details-ImportantInformation__subsectionHeader--20UVh\">Departure Time</div><div>7:00 AM</div></div></div>"
+    },
+    {
+      "q": "Starting Time",
+      "html": "<p>07.30 AM - Shkodra</p>"
+    },
+    {
+      "q": "Additional Info",
+      "html": "<ul><li>Confirmation will be received at the time of booking</li><li>Not wheelchair accessible</li><li>Not recommended for travelers with back problems</li><li>Not recommended for pregnant travelers</li><li>No heart problems or other severe medical conditions</li><li>Travelers should have a healthy physical fitness level</li><li>This experience requires good weather. If it’s canceled due to poor weather, you’ll be offered a different date or a full refund.</li><li>This experience requires a minimum number of travelers. If it’s canceled because the minimum isn’t met, you’ll be offered a different date/experience or a full refund.</li><li>This tour/activity has no limit on travelers.</li></ul><p>Note: For tour customizations, please write, us and we will be glad to do that for you according to your needs.</p>"
+    }
+  ],
+  "price_from": 160,
+  "price_note": "",
+  "start_options": [
+    "Shkodra",
+    "Tirana"
+  ],
+  "related_title": "Feel the water in another way",
+  "related": [
+    {
+      "slug": "mount-korab-a-two-days-tour-to-from-tirana-or-shkodra",
+      "title": "Mount Korab, a two days tour from Tirana or Shkodra",
+      "meta": "2 days · from €95",
+      "img": "burimi/img-8763/2020_02_MOUNT-KORAB-Rep.jpg",
+      "alt": "A hiker with a backpack on the slope of Mount Korab",
+      "_file": "2020/02/MOUNT-KORAB-Rep.jpg",
+      "_id": 8763
+    },
+    {
+      "slug": "3-days-tour-exploring-the-best-of-thethi-national-park",
+      "title": "3-day Tour Exploring the Best of Thethi National Park",
+      "meta": "3 days · from €130",
+      "img": "burimi/img-5565/2019_07_Grunasi-Waterfall-Theth.jpg",
+      "alt": "Grunasi Waterfall falling down a rock wall in Theth",
+      "_file": "2019/07/Grunasi-Waterfall-Theth.jpg",
+      "_id": 5565
+    },
+    {
+      "slug": "private-4wd-day-tour-to-thethi-national-park",
+      "title": "Theth by 4WD, a day in the Alps",
+      "meta": "1 day · from €45",
+      "img": "burimi/img-6130/2019_07_Private-4WD-Day-Tour.jpg",
+      "alt": "Travellers with a 4WD car beside the church of Theth",
+      "_file": "2019/07/Private-4WD-Day-Tour.jpg",
+      "_id": 6130
+    }
+  ],
+  "full_details": false
+}

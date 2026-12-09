@@ -37,4 +37,5 @@ Të matura nga pikselët e PDF-ve: bg #ffffff · kartat #f6f6f4 · vend-mbajtës
 - 2026-12-09 — Redaktimi i tureve: me JSON nga sesioni (përdoruesi s'kërkoi editim te wp-admin; shtohet më vonë nëse kërkohet).
 
 ## Gjendja
-Faza 3: piloti 1 gati në staging (tour 6457 + header/footer + tg-request) — pret miratimin, shih PILOTI-1-TURI.md. Deploy: bash tools/deploy-blocks.sh; QA lokale: bash tools/render-local.sh <url> + preview-staging-render.
+Faza 3: piloti 1 (tour 6457) u miratua 2026-12-09; të 22 turet janë në staging (postet ID 5, 7–27). Pyetjet për klientin: TURET-PER-KLIENTIN.md + PILOTI-1-TURI.md. Hapi tjetër: piloti 2 = destinacioni Theth.
+Rrjedha e tureve: tools/inv/tour-cfg.js (cfg nga burimi/tours-all.json; alt-et te cfg/foto-alt.json) → tools/gen-tours.js → tools/tours-check.js → bash tools/deploy-blocks.sh. QA lokale: bash tools/render-local.sh <url...> + preview-staging-render (një lidhje SSH; shumë lidhje radhazi bllokojnë portin 222).

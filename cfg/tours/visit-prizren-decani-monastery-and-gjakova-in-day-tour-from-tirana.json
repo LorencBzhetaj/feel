@@ -1,0 +1,235 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 8837 (burimi/tour-8837.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 8837,
+  "slug": "visit-prizren-decani-monastery-and-gjakova-in-day-tour-from-tirana",
+  "seo": {
+    "title": "Prizren, Gjakova, and Monastery of Decan from Tirana, Feel Albania, Tours",
+    "desc": "Prizren, Gjakova, and Monastery of Decan from Tirana, Albania %%sitename%% %%title%% %%sep%%"
+  },
+  "feel": "history",
+  "feel_label": "Feel the history",
+  "feel_all": [
+    "history"
+  ],
+  "title": "Visit Prizren, Deçani Monastery and Gjakova in Day-Tour from Tirana",
+  "lead": "Private Day tour of Prizren, Gjakova, and Monastery of Decan from Tirana is one of the trips you should book this year. This tour will be an experience of peace and exploration. The first stop will be to Decani Monastery. The monastery is set near the village of Pec in southern Kosovo.",
+  "card": {
+    "title": "Visit Prizren, Deçani Monastery and Gjakova in Day-Tour from Tirana",
+    "meta": "1 day · Tirana"
+  },
+  "duration_days": 1,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "1 day"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Tirana"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Prizren and Monastery of Decan"
+    },
+    {
+      "k": "Minimum age",
+      "v": "3+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-8837/2020_03_Best-Monastery-Decan-KosovA.jpg",
+      "alt": "The church of Visoki Dečani Monastery",
+      "cap": "Deçan Monastery",
+      "_file": "2020/03/Best-Monastery-Decan-KosovA.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-8837/2020_03_City-Prizren-From-The-Castelee.jpg",
+        "alt": "The city of Prizren seen from the castle",
+        "cap": "Prizren from the castle",
+        "_file": "2020/03/City-Prizren-From-The-Castelee.jpg"
+      },
+      {
+        "src": "burimi/img-8837/2020_03_Monastery-Decan-Kosovoo.jpg",
+        "alt": "The church of Visoki Dečani Monastery",
+        "cap": "Deçan Monastery",
+        "_file": "2020/03/Monastery-Decan-Kosovoo.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-8837/2020_03_Prizrem-City-and-Castle-Best.jpg",
+      "alt": "A stone bridge and the castle hill in Prizren",
+      "cap": "Prizren",
+      "_file": "2020/03/Prizrem-City-and-Castle-Best.jpg"
+    },
+    {
+      "src": "burimi/img-8837/2020_03_Antient-potery-Prizren-castle.jpg",
+      "alt": "Ancient pottery in the museum at Prizren castle",
+      "cap": "Ancient pottery",
+      "_file": "2020/03/Antient-potery-Prizren-castle.jpg"
+    },
+    {
+      "src": "burimi/img-8837/2020_03_Best-Prizren.jpg",
+      "alt": "Children by the fountain in the centre of Prizren",
+      "cap": "The centre of Prizren",
+      "_file": "2020/03/Best-Prizren.jpg"
+    },
+    {
+      "src": "burimi/img-8837/2020_03_City-Prizren.jpg",
+      "alt": "Silver filigree brooches in Prizren",
+      "cap": "Silver filigree",
+      "_file": "2020/03/City-Prizren.jpg"
+    },
+    {
+      "src": "burimi/img-8837/2020_03_City-Prizren-From-Castele.jpg",
+      "alt": "An old cannon on the castle of Prizren above the city",
+      "cap": "The castle of Prizren",
+      "_file": "2020/03/City-Prizren-From-Castele.jpg"
+    },
+    {
+      "src": "burimi/img-8837/2020_03_Icon-for-the-Monastiry-Decan.jpg",
+      "alt": "Wall paintings inside the church of Visoki Dečani Monastery",
+      "cap": "Inside Deçan Monastery",
+      "_file": "2020/03/Icon-for-the-Monastiry-Decan.jpg"
+    }
+  ],
+  "gallery_extra": [
+    {
+      "src": "burimi/img-8837/2020_03_Prizrem-City-and-Castle.jpg",
+      "alt": "Houses along the river in Prizren",
+      "cap": "Along the river",
+      "_file": "2020/03/Prizrem-City-and-Castle.jpg"
+    },
+    {
+      "src": "burimi/img-8837/2020_03_Mosque-Prizren-Kosovo.jpg",
+      "alt": "People in front of the mosque in Prizren",
+      "cap": "The mosque of Prizren",
+      "_file": "2020/03/Mosque-Prizren-Kosovo.jpg"
+    },
+    {
+      "src": "burimi/img-8837/2020_03_Mosque-Prizren-Kosova.jpg",
+      "alt": "Children inside the mosque in Prizren",
+      "cap": "Inside the mosque",
+      "_file": "2020/03/Mosque-Prizren-Kosova.jpg"
+    },
+    {
+      "src": "burimi/img-8837/2020_03_Gjakovë_Etnografic_Museum.jpg",
+      "alt": "A traditional guest room in the Ethnographic Museum of Gjakova",
+      "cap": "Ethnographic Museum of Gjakova",
+      "_file": "2020/03/Gjakovë_Etnografic_Museum.jpg"
+    },
+    {
+      "src": "burimi/img-8837/2020_03_Pazari-Prizren.jpg",
+      "alt": "People walking on a bazaar street in Prizren",
+      "cap": "The bazaar street",
+      "_file": "2020/03/Pazari-Prizren.jpg"
+    },
+    {
+      "src": "burimi/img-8837/2020_03_Hamam-In-Prizren-City.jpg",
+      "alt": "The old Turkish bath of Prizren",
+      "cap": "The old hamam",
+      "_file": "2020/03/Hamam-In-Prizren-City.jpg"
+    },
+    {
+      "src": "burimi/img-8837/2020_03_Mosque-Prizren.jpg",
+      "alt": "The painted dome of the mosque in Prizren",
+      "cap": "The painted dome",
+      "_file": "2020/03/Mosque-Prizren.jpg"
+    },
+    {
+      "src": "burimi/img-8837/2020_03_River-Prizrem-Castle.jpg",
+      "alt": "The river and the mosque of Prizren",
+      "cap": "The river in Prizren",
+      "_file": "2020/03/River-Prizrem-Castle.jpg"
+    }
+  ],
+  "about_html": "<p style=\"text-align: justify;\">Private Day tour of Prizren, Gjakova, and Monastery of Decan from Tirana is one of the trips you should book this year. This tour will be an experience of peace and exploration.</p><p style=\"text-align: justify;\">The first stop will be to Decani Monastery. The monastery is set near the village of Pec in southern Kosovo. Furthermore, the monastery is a UNESCO protected site because it is a human-made marvel. While this monastery is magnificent, so it is the small city of Prizren where you are going to find all the beauties you are looking for in Kosovo.</p><p style=\"text-align: justify;\">After the visit to the Monastery, we will proceed with a short break for lunch in Gjakova, where you will visit one of the biggest Bazaar in Balkans. Furthermore, the old ottoman style bazaar of Gjakova is a full street with all the kind of goods and needs. There you can find everything that you are looking for.</p><p style=\"text-align: justify;\">You will have a tour of Prizren. Also, You will visit the famous mosque in Prizren. But also, you will visit the old bazaar which Prizren is renowned for. Book this unforgettable special day tour of Prizren, Gjakova, and the monastery of Decan from Tirana.</p>",
+  "days_title": "Your day, stop by stop",
+  "days": [
+    {
+      "title": "Visoki Deçani Monastery",
+      "badge": "Stop",
+      "summary": "The tour starts at 08.00 AM from Tirana. We will drive for almost four hours to Decan Monastery.",
+      "html": "The tour starts at 08.00 AM from Tirana. We will drive for almost four hours to Decan Monastery. A journey that starts with a drive from Tirana to Morina Pass border, doing optional stop for a coffee break and personal necessities. At around 12.00 AM we will reach our first destination. Visit of this world heritage, UNESCO site, old Monastery of Decan, under the guidance of the local guide of this holy place. This is a save-guarded place from military forces. The rules during this visit are restricted. No photos allowed. But what's more important is that you will feel the peaceful mood you will gain during this time. \n\nDuration: 1-hour \nAdmission Ticket Included\n"
+    },
+    {
+      "title": "Gjakova City",
+      "badge": "Stop",
+      "summary": "We will reach Gjakova at around 13.30 AM, after 30min drive back from Decan.",
+      "html": "We will reach Gjakova at around 13.30 AM, after 30min drive back from Decan. Lunch break and free time to explore around the old Bazaar of Gjakova, its tight streets with a lot of shops and ottoman style construction. You can take the chance to buy souvenirs or other items. \n\nDuration: 1 hour 30 minutes \nAdmission Ticket Fre"
+    },
+    {
+      "title": "Prizren Historic City",
+      "badge": "Stop",
+      "summary": "After the visit to Monastery of Decan and Gjakova's old bazaar, we will reach Prizren at around 16.00 AM in the afternoon.",
+      "html": "After the visit to Monastery of Decan and Gjakova's old bazaar, we will reach Prizren at around 16.00 AM in the afternoon. You will have a guided walking tour showing you the most impressive attractions who better describe this city, from the Mosques, Ottoman Hamam, Old Bazaar, to the Byzantine churches. \n\nDuration: 2 hours  \nAdmission Ticket Free"
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=1jVHUu5-fOmotDhU2E40JMw9aLsVSXG7z",
+  "included": [
+    "Road tax and fuel surcharges",
+    "Tour Guide",
+    "Entrance Fees",
+    "Private transportation round trip"
+  ],
+  "excluded": [
+    "Gratuities",
+    "Lunch/Dinner",
+    "Any Private Expenses"
+  ],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<p>Departure and Return location: Hotel Pick-up and Drop off</p>"
+    },
+    {
+      "q": "Departure Time",
+      "html": "<p>Departure - 08.00 AM </p><p>Return - 09.00 PM</p>"
+    },
+    {
+      "q": "Hotel Pickup",
+      "html": "<p>This experience is eligible for hotel pickup. Once your purchase is complete, you’ll be able to coordinate pickup details directly with your operator.</p><p> </p><h5 class=\"font-weight-medium mb-0\" style=\"text-align: left;\"><em>Additional Info</em></h5><ul><li>Confirmation will be received at time of booking</li><li>Not wheelchair accessible</li><li>Most travelers can participate</li><li>This is a private tour/activity. Only your group will participate</li></ul>"
+    }
+  ],
+  "price_from": 60,
+  "price_note": "-10%, 7+ People",
+  "start_options": [
+    "Tirana"
+  ],
+  "related_title": "Feel the history in another way",
+  "related": [
+    {
+      "slug": "berat-thousand-one-windows-city-a-unique-experience-of-your-lifetime",
+      "title": "Berat, the town of a thousand windows",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-6517/2019_08_berat-albania.jpg",
+      "alt": "The houses of Berat along the river from above",
+      "_file": "2019/08/berat-albania.jpg",
+      "_id": 6517
+    },
+    {
+      "slug": "explore-shkodra-a-city-of-culture-in-a-day-tour-starting-from-tirana",
+      "title": "Explore Shkodra, a city of culture, in a day-tour starting from Tirana",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-7502/2019_07_Shkodra-city-by-night-Pedonale.jpg",
+      "alt": "People walking on the pedestrian street of Shkodra in the evening",
+      "_file": "2019/07/Shkodra-city-by-night-Pedonale.jpg",
+      "_id": 7502
+    },
+    {
+      "slug": "history-and-artisan-tour-in-kruja-castle",
+      "title": "Kruja Castle, History and Artisan Tour",
+      "meta": "1 day · from €30",
+      "img": "burimi/img-7683/2019_10_Kruja-Castle.jpg",
+      "alt": "Kruja Castle below a rocky mountain",
+      "_file": "2019/10/Kruja-Castle.jpg",
+      "_id": 7683
+    }
+  ],
+  "full_details": false
+}

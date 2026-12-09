@@ -47,7 +47,8 @@ async function img(oldId, src, widths, sizes, alt, cls, eager) {
 
 async function build(file) {
   const t = JSON.parse(fs.readFileSync(file, 'utf8'));
-  const raw = JSON.parse(fs.readFileSync(path.join(ROOT, `burimi/tour-${t.old_id}-raw.json`), 'utf8'));
+  const rawF = path.join(ROOT, `burimi/tour-${t.old_id}-raw.json`);
+  const raw = !t._auto && fs.existsSync(rawF) ? JSON.parse(fs.readFileSync(rawF, 'utf8')) : { days: [] };
   const id = t.old_id, url = `/tour/${t.slug}/`;
   const hero = await img(id, t.images.hero.src, [480, 800, 1200, 1600], '(max-width: 900px) 100vw, 60vw', t.images.hero.alt, 'tg-tour__g-main tg-tour__hero', 'high');
   const side = [];
@@ -64,20 +65,22 @@ async function build(file) {
   for (const r of t.related) rel.push(`<a class="tg-tour__rel" href="/tour/${esc(r.slug)}/">${r.img ? await img(id, r.img, [480, 800], '(max-width: 900px) 100vw, 380px', r.alt || '', 'tg-tour__rel-img', false) : ''}<span class="tg-tour__rel-b"><strong>${esc(r.title)}</strong><span>${esc(r.meta)}</span></span></a>`);
   const dayColors = ['cyan', 'lime', 'orange', 'yellow'];
   const days = t.days.map((d, i) => {
-    const o = raw.days[d.old];
+    const o = d.html ? null : raw.days[d.old];
+    const badge = d.badge || 'Day', more = badge === 'Day' ? `Full details of day ${i + 1}` : 'Full details';
     return `<li class="tg-tour__day">
-        <div class="tg-tour__day-n tg-tour__day-n--${dayColors[i % 4]}" aria-hidden="true"><small>Day</small>${i + 1}</div>
+        <div class="tg-tour__day-n tg-tour__day-n--${dayColors[i % 4]}" aria-hidden="true"><small>${badge}</small>${i + 1}</div>
         <div class="tg-tour__day-b">
-          <h3><span class="fa-vh">Day ${i + 1}: </span>${esc(d.title)}</h3>
-          <p>${esc(d.summary)}</p>
-          <p class="tg-tour__night"><span aria-hidden="true">☾</span> ${esc(d.night)}</p>
-          ${o ? `<details class="tg-tour__more"><summary>Full details of day ${i + 1}</summary><div class="tg-tour__more-b"><p><strong>${esc(o.head.trim())}: ${esc(o.title.trim())}</strong></p>${cleanOld(o.content)}</div></details>` : ''}
+          <h3><span class="fa-vh">${badge} ${i + 1}: </span>${esc(d.title)}</h3>
+          ${d.summary ? `<p>${esc(d.summary)}</p>` : ''}
+          ${d.night ? `<p class="tg-tour__night"><span aria-hidden="true">☾</span> ${esc(d.night)}</p>` : ''}
+          ${o ? `<details class="tg-tour__more"><summary>${more}</summary><div class="tg-tour__more-b"><p><strong>${esc(o.head.trim())}: ${esc(o.title.trim())}</strong></p>${cleanOld(o.content)}</div></details>` : ''}
+          ${d.html ? `<details class="tg-tour__more"${d.summary ? '' : ' open'}><summary>${more}</summary><div class="tg-tour__more-b">${cleanOld(d.html)}</div></details>` : ''}
         </div>
       </li>`;
   }).join('\n      ');
   const li = a => a.map(x => `<li>${esc(x)}</li>`).join('');
   const facts = t.facts.map((f, i) => `<div class="tg-tour__fact tg-tour__fact--${['lime', 'cyan', 'orange', 'yellow', 'ink'][i % 5]}"><span>${esc(f.k)}</span><strong>${esc(f.v)}</strong></div>`).join('');
-  const good = t.good.map((g, i) => `<details class="tg-tour__q"${i === 0 ? ' open' : ''}><summary><h3>${esc(g.q)}</h3></summary><p>${esc(g.a)}</p></details>`).join('');
+  const good = t.good.map((g, i) => `<details class="tg-tour__q"${i === 0 ? ' open' : ''}><summary><h3>${esc(g.q)}</h3></summary>${g.html ? `<div class="tg-tour__q-b">${cleanOld(g.html)}</div>` : `<p>${esc(g.a)}</p>`}</details>`).join('');
     const opts = t.start_options.map(o => `<option>${esc(o)}</option>`).join('');
   const full = t.full_details ? `
     <section class="tg-tour__sec" aria-labelledby="tg-tour-full">
@@ -111,42 +114,46 @@ async function build(file) {
       <div class="tg-tour__lb-list">${all.join('')}</div>
     </dialog>
     <div class="tg-tour__facts">${facts}</div>
-    <p class="tg-tour__note">${esc(t.facts_note)}</p>
+    ${t.facts_note ? `<p class="tg-tour__note">${esc(t.facts_note)}</p>` : ''}
 
     <div class="tg-tour__grid">
       <div class="tg-tour__main">
-        <section class="tg-tour__sec" aria-labelledby="tg-tour-for">
+${t.about_html ? `        <section class="tg-tour__sec" aria-labelledby="tg-tour-about">
+          <h2 id="tg-tour-about">About this tour</h2>
+          <div class="tg-tour__about">${cleanOld(t.about_html)}</div>
+        </section>
+` : ''}${t.for_you ? `        <section class="tg-tour__sec" aria-labelledby="tg-tour-for">
           <h2 id="tg-tour-for">Is this tour for you?</h2>
           <div class="tg-tour__fit">
             <div class="tg-tour__fit-yes"><h3>Yes, if you</h3><ul>${li(t.for_you.yes)}</ul></div>
             <div class="tg-tour__fit-no"><h3>Not this one, if you</h3><ul>${li(t.for_you.no)}</ul></div>
           </div>
-        </section>
+        </section>` : ''}
 
         <section class="tg-tour__sec" aria-labelledby="tg-tour-days">
-          <h2 id="tg-tour-days">Your ${t.days.length} days</h2>
+          <div class="tg-tour__sec-head"><h2 id="tg-tour-days">${esc(t.days_title || `Your ${t.days.length} days`)}</h2>${t.map ? `<a class="tg-tour__map" href="${esc(t.map)}" rel="noopener" target="_blank">Route map</a>` : ''}</div>
           <ol class="tg-tour__days">
       ${days}
           </ol>
         </section>
 
-        <section class="tg-tour__sec" aria-labelledby="tg-tour-along">
+${along.length ? `        <section class="tg-tour__sec" aria-labelledby="tg-tour-along">
           <div class="tg-tour__sec-head"><h2 id="tg-tour-along">Along the way</h2><span class="tg-tour__nav"><button type="button" class="tg-tour__prev" aria-label="Previous photos">‹</button><button type="button" class="tg-tour__next" aria-label="Next photos">›</button></span></div>
           <div class="tg-tour__along" tabindex="0" aria-label="Photos along the way">${along.join('')}</div>
-        </section>
+        </section>` : ''}
 
-        <section class="tg-tour__sec" aria-labelledby="tg-tour-pay">
+${t.included.length || t.excluded.length ? `        <section class="tg-tour__sec" aria-labelledby="tg-tour-pay">
           <h2 id="tg-tour-pay">What you pay for</h2>
           <div class="tg-tour__pay">
-            <div class="tg-tour__inc"><h3>Included</h3><ul>${li(t.included)}</ul></div>
-            <div class="tg-tour__exc"><h3>Not included</h3><ul>${li(t.excluded)}</ul></div>
+            ${t.included.length ? `<div class="tg-tour__inc"><h3>Included</h3><ul>${li(t.included)}</ul></div>` : ''}
+            ${t.excluded.length ? `<div class="tg-tour__exc"><h3>Not included</h3><ul>${li(t.excluded)}</ul></div>` : ''}
           </div>
-        </section>
+        </section>` : ''}
 
-        <section class="tg-tour__sec" aria-labelledby="tg-tour-good">
+${good ? `        <section class="tg-tour__sec" aria-labelledby="tg-tour-good">
           <h2 id="tg-tour-good">Good to know</h2>
           <div class="tg-tour__good">${good}</div>
-        </section>
+        </section>` : ''}
 ${full}
       </div>
 

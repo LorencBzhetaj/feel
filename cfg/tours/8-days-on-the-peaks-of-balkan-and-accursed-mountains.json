@@ -1,0 +1,289 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 8580 (burimi/tour-8580.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 8580,
+  "slug": "8-days-on-the-peaks-of-balkan-and-accursed-mountains",
+  "seo": {
+    "title": "Peaks of Balkan and Accursed Mountains in a 8 day tour - Feel Albania",
+    "desc": "Peaks of Balkan and Accursed Mountains Tour. This is a hiking tour for about 7-9 hours per day and requires particular physical abilities for challenge"
+  },
+  "feel": "mountains",
+  "feel_label": "Feel the mountains",
+  "feel_all": [
+    "mountains"
+  ],
+  "title": "8 days on the Peaks of Balkan and Accursed Mountains",
+  "lead": "This tour is unique for a few reasons. First, this tour is part of the big map of 15 days on the Peaks of Balkan. Second, the tour includes hiking on the peaks of Balkan, which include the Albanian Alps and is part of the Accursed Mountains.",
+  "card": {
+    "title": "8 days on the Peaks of Balkan and Accursed Mountains",
+    "meta": "8 days · Tirana (TIA) or Podgorica Airport"
+  },
+  "duration_days": 8,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "8 days"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Tirana (TIA) or Podgorica Airport"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Lepushe, Theth, Valbone, Komani Lake and Shkodra City"
+    },
+    {
+      "k": "Minimum age",
+      "v": "16+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-8580/2019_10_Hiking-ne-Bjeshk.jpg",
+      "alt": "A line of hikers crossing a green meadow by the forest",
+      "cap": "Hiking in the Alps",
+      "_file": "2019/10/Hiking-ne-Bjeshk.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-8580/2019_09_Thethi-Village.jpg",
+        "alt": "Fields and wooden fences in Theth village",
+        "cap": "Theth village",
+        "_file": "2019/09/Thethi-Village.jpg"
+      },
+      {
+        "src": "burimi/img-8580/2019_10_Thethi-Alps.jpg",
+        "alt": "Red autumn leaves around a mountain pool",
+        "cap": "Autumn in the Alps",
+        "_file": "2019/10/Thethi-Alps.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-8580/2019_10_Qafa-e-Pejes.jpg",
+      "alt": "A wooden trail sign in the Accursed Mountains",
+      "cap": "The Pejë Pass",
+      "_file": "2019/10/Qafa-e-Pejes.jpg"
+    },
+    {
+      "src": "burimi/img-8580/2019_10_Thethi-Nationa-Park.jpg",
+      "alt": "A mountain river running below the peaks of Theth",
+      "cap": "Theth National Park",
+      "_file": "2019/10/Thethi-Nationa-Park.jpg"
+    },
+    {
+      "src": "burimi/img-8580/2019_07_shkodra-castle.jpg",
+      "alt": "The walls of Rozafa Castle in Shkodra",
+      "cap": "Shkodra Castle",
+      "_file": "2019/07/shkodra-castle.jpg"
+    },
+    {
+      "src": "burimi/img-8580/2019_07_ushqim-tradicional.jpg",
+      "alt": "Cheese, bread and vegetables on a wooden table",
+      "cap": "Traditional food",
+      "_file": "2019/07/ushqim-tradicional.jpg"
+    },
+    {
+      "src": "burimi/img-8580/2019_07_thethi-mountains.jpg",
+      "alt": "Hikers resting above the mountains of Theth",
+      "cap": "A break on the ridge",
+      "_file": "2019/07/thethi-mountains.jpg"
+    },
+    {
+      "src": "burimi/img-8580/2019_07_ecje-ne-mal.jpg",
+      "alt": "Hikers walking along a grassy ridge",
+      "cap": "Hiking with a guide",
+      "_file": "2019/07/ecje-ne-mal.jpg"
+    }
+  ],
+  "gallery_extra": [
+    {
+      "src": "burimi/img-8580/2019_09_Muzeu-Etnografik-Theth.jpg",
+      "alt": "White stone house of the ethnographic museum in Theth",
+      "cap": "Ethnographic Museum of Theth",
+      "_file": "2019/09/Muzeu-Etnografik-Theth.jpg"
+    },
+    {
+      "src": "burimi/img-8580/2019_09_Albanian-Alps-Via-Dinarika.jpg",
+      "alt": "Goats on a mountain trail in the Albanian Alps",
+      "cap": "Goats on the trail",
+      "_file": "2019/09/Albanian-Alps-Via-Dinarika.jpg"
+    },
+    {
+      "src": "burimi/img-8580/2016_06_Lock-In-Tower-theth.jpg",
+      "alt": "The stone Lock-in Tower of Theth",
+      "cap": "The Lock-in Tower",
+      "_file": "2016/06/Lock-In-Tower-theth.jpg"
+    },
+    {
+      "src": "burimi/img-8580/2019_07_Beets-in-Thethi-2.jpg",
+      "alt": "Colourful beehives below the mountains of Theth",
+      "cap": "Beehives in Theth",
+      "_file": "2019/07/Beets-in-Thethi-2.jpg"
+    },
+    {
+      "src": "burimi/img-8580/2019_07_IMG_1398.jpg",
+      "alt": "Inside an old water mill in Theth",
+      "cap": "The old mill",
+      "_file": "2019/07/IMG_1398.jpg"
+    },
+    {
+      "src": "burimi/img-8580/2019_07_IMG_6928.jpg",
+      "alt": "A traveller looking at the ferry on Komani Lake",
+      "cap": "The Komani ferry",
+      "_file": "2019/07/IMG_6928.jpg"
+    },
+    {
+      "src": "burimi/img-8580/2019_07_IMG_6910.jpg",
+      "alt": "The road tunnel at the entrance to Komani Lake",
+      "cap": "The Koman tunnel",
+      "_file": "2019/07/IMG_6910.jpg"
+    },
+    {
+      "src": "burimi/img-8580/2019_11_Peaks-of-the-Balkans.jpg",
+      "alt": "Map of the Peaks of the Balkans trail",
+      "cap": "Map of the Peaks of the Balkans",
+      "_file": "2019/11/Peaks-of-the-Balkans.jpg"
+    }
+  ],
+  "about_html": "<p>This tour is unique for a few reasons. First, this tour is part of the big map of 15 days on the Peaks of Balkan. Second, the tour includes hiking on the peaks of Balkan, which include the Albanian Alps and is part of the Accursed Mountains. Third, it goes through two countries (Alb - MNE) from the three ones on the hole tour of the Peaks of Balkan, Albania - Montenegro - Kosovo.</p><h2 class=\"tourmaster-single-header-title\">Peaks of Balkan and Accursed Mountains Tour</h2><p style=\"text-align: justify;\">This hiking tour is one of the preferred ones from the hikers and explorers from all over the world. Accursed Mountains are nothing less than blessed mountains with high peaks, sallow pastures, springs, steeps, and cliffs. The mountainous terrain combined with cliffs creates ideal conditions for maintaining and protecting a large number of ancient species, some of which are endemic or sub-endemic. Accursed Mountains placed on the peaks of Balkan, include Albanian, Montenegro, and Kossovo Alps.</p><p style=\"text-align: justify;\">This is a hiking tour for about 7-10 hours per day and requires particular physical abilities for challenge hiking. During these days you will discover a fantastic part of Balkan, you will experience the welcome of locals, taste the local traditional food, feel the emotion that the mountains give you any time you are on the peaks.</p>",
+  "days_title": "Your 8 days",
+  "days": [
+    {
+      "title": "AIRPORT - LEPUSHE",
+      "badge": "Day",
+      "summary": "Meet and greet with the guide. Drive (around 3-4 hours) to Lepushe valley in the northwest of Albania, going through the serpentine road at Leqet e Hotit enjoying the panoramic views, stop for a coffee break in Tamara, a small village on the way with a promenade and some artisan shops with local bio productions.",
+      "html": "<h3>Lepushe</h3><p style=\"text-align: justify;\">Meet and greet with the guide. Drive (around 3-4 hours) to Lepushe valley in the northwest of Albania, going through the serpentine road at Leqet e Hotit enjoying the panoramic views, stop for a coffee break in Tamara, a small village on the way with a promenade and some artisan shops with local bio productions. Reach Lepushe valley and get accommodated. Depending on the day time an available possibility for short walks around the valley. Dinner with traditional – local food.</p><p>Duration: 240 Minutes<br />Admission Ticket Free</p><h3>Leqet e Hotit</h3><p>Panoramic view stop. The serpentine road from the peak to down valley toward Tamara.</p><p>Duration: 10 Minutes<br />Admission Ticket Free</p><h3>Tamare</h3><p>A small village on the way to Lepushe with a promenade and coffees, bars, restaurants, and alimentary organic shops. Short break (optional).</p><p>Duration: 20 Minutes<br />Admission Ticket Free</p><p>Accommodation: Guesthouse Alpini is one of the best guesthouses in the valley. Accommodation on room capacity for the group. 2-3 stars</p><p>Meals: Dinner</p>"
+    },
+    {
+      "title": "LEPUSHE - VUSANJE",
+      "badge": "Day",
+      "summary": "After an early breakfast will start the hike from Lepushe to Gerbaje pastures in Montenegro, going through the peaks of Berishdoli for around six hours.",
+      "html": "<h3>Vusanje</h3><p style=\"text-align: justify;\">After an early breakfast will start the hike from Lepushe to Gerbaje pastures in Montenegro, going through the peaks of Berishdoli for around six hours. Drive with local transport from Gerbaje to Vuthaj (MNE). Get accommodated and relax. Free evening. Dinner with traditional – local food. Less</p><p>Duration: 360 Minutes<br />Admission Ticket Free</p><h3>Berizhdoli</h3><p style=\"text-align: justify;\">The hike will bring us through the beautiful peaks and pastures of Berizhdoli in the Albanian territory.</p><p>Admission Ticket Free</p><h3>Gerbaje</h3><p>From Berizhdoli pastures, the trail will proceed toward Grebaje peak, to close the day in Vusanje (Albanian language: Vuthaj).</p><p>Admission Ticket Free</p><p>Accommodation: Accommodation in Guesthouse. Guesthouses in all the valleys of the Peaks of Balkan are structures by family running.</p><p>Meals: Breakfast Lunch Dinner</p>"
+    },
+    {
+      "title": "VUSANJE - THETHI",
+      "badge": "Day",
+      "summary": "Early breakfast and leave the valley by a local transfer from Vuthaj/Vusanje to Liqeni Thate (Dry Lake) and then start hiking toward the golf of Peja and the Glacial lakes.",
+      "html": "<h3>Theth National Park</h3><p style=\"text-align: justify;\">Early breakfast and leave the valley by a local transfer from Vuthaj/Vusanje to Liqeni Thate (Dry Lake) and then start hiking toward the golf of Peja and the Glacial lakes. Short breaks are calculated on the way for packed-lunch or refreshments at one of the cottages that used to work as a coffee/drinks shop. Proceed toward Thethi National Park going through the golf of Peja to Okol village and finish in Thethi village. Local transport from Okol (end of the trail) to Thethi’s guesthouse. The total hiking time will be around 8 hours. Thethi National Park, Thethi valley, set among the peaks of the Albanian Alps, part of the Accursed Mountains.</p><p>Dinner with traditional – local food.</p><p>Duration: 480 Minutes<br />Admission Ticket Included</p><h3>Shtraza Lake</h3><p>At this point is the lake of Shtraze right in the border between Albania and Montenegro. Glacial lake.</p><p>Admission Ticket Free</p><h3>Runice</h3><p>At this point, after a short walking from the border, there is the rustic cottage where you can have your lunch box break at Buni i Runices.</p><p>Duration: 30 Minutes<br />Admission Ticket Free</p><p style=\"text-align: justify;\">Qafa e Pejes<br />Once you reach the Golf of Peja you can see the valley of Theth laying down. The golf of Peja is on the way that brings you to Harapi peak, one of the most amazing and highest peaks around the valley.<br />Admission Ticket</p><p>Free Accommodation:<br />Accommodation in Guesthouse. Room capacity based.<br />Meals: Breakfast Lunch Dinner</p>"
+    },
+    {
+      "title": "Thethi National Park",
+      "badge": "Day",
+      "summary": "Breakfast at the guesthouse. Guiding day around Thethi valley will start at around 09.00 am.",
+      "html": "<h3 style=\"text-align: justify;\">Thethi Villages</h3><p style=\"text-align: justify;\">Breakfast at the guesthouse.<br />Guiding day around Thethi valley will start at around 09.00 am.</p><p style=\"text-align: justify;\">Visits &amp; Exploration.<br />• The church of Theth, an unusual and beautiful church built in 1892, used as the first school in the valley by an Albania priest, At Shtjefen Gjecovi, and as a poly-ambulatory during the Communist regime.<br />• Lock-in Tower, a traditional construction called ‘Kulla’ built four centuries ago. In this tower have been reconciled more than 300 conflicts of the blood feud.<br />• Waterfall of Thethi in Grunas, one of the most exceptional natural beauties, declared as a natural monument with its thin body over 30 meters.<br />• On the way back from the waterfall, you will meet Grunasi Canyon, one of the pearls of the canyons in the entire country.<br />• From this last point, the tour will proceed with easy walking on the rural road to Nderlysa Stone Groves for one hour approximately. Short break here to refresh from the cold water of the river.<br />• Start hiking for 40-50 minutes to Blue Eye of Theth placed in the middle of the woods as a deep blue hole with freezing water (-2°). Return by minivan from Nderlysa to the guesthouse back. Dinner with traditional – local food Less</p><p style=\"text-align: justify;\">Duration: 480 Minutes<br />Admission Ticket Included</p><p style=\"text-align: justify;\">Tower of Nikoll Koceku<br />Lock-in Tower a traditional construction called ‘Kulla’ built four centuries ago. In this tower have been reconciled more than 300 conflicts of the blood feud.</p><p style=\"text-align: justify;\">Admission Ticket Free</p><p style=\"text-align: justify;\">Grunasi Waterfall one of the most exceptional natural beauties declared as a natural monument with its thin body over 30 meters.</p><p style=\"text-align: justify;\">Duration: 40 Minutes<br />Admission Ticket Included</p><h3 style=\"text-align: justify;\">Grunasit Canyon</h3><p style=\"text-align: justify;\">On the way back from the waterfall, you will meet Grunasi Canyon, one of the pearls of the canyons in the entire country.</p><p style=\"text-align: justify;\">Duration: 10 Minutes<br />Admission Ticket Free</p><h3 style=\"text-align: justify;\">Nderlysaj</h3><p style=\"text-align: justify;\">The tour will proceed with easy walking on the rural road to Nderlysa Stone Groves for one hour approximately. Short break here to refresh with the cold water of the river.</p><p style=\"text-align: justify;\">Duration: 15 Minutes<br />Admission Ticket Free</p><h3 style=\"text-align: justify;\">Blue Eye of Theth</h3><p style=\"text-align: justify;\">Start hiking for 40-50 minutes one way to Blue Eye of Theth placed in the middle of the woods as a deep blue hole with freezing water (-2°). Same way back.</p><p style=\"text-align: justify;\">Duration: 40 Minutes<br />Admission Ticket Included</p><p style=\"text-align: justify;\">Accommodation: Accommodation in Guesthouse. 3 stars standard.<br />Meals: Breakfast Lunch Dinner</p>"
+    },
+    {
+      "title": "Theth - Valbone Villages",
+      "badge": "Day",
+      "summary": "Early breakfast at the guesthouse. A hiking day on one of the most trafficked trails of the Albanian Alps, Theth - Valbona path.",
+      "html": "<h3>Valbona Valley</h3><p style=\"text-align: justify;\">Early breakfast at the guesthouse. A hiking day on one of the most trafficked trails of the Albanian Alps, Theth - Valbona path. The route goes through the highest point of Valbona pass, 1750 mt, for 6-7 hours, with two short breaks at some cottages which provide coffees and refreshment drinks. Walking between the woods, on open valleys, and tight paths, enjoying the fresh air and the view of the pristine beauty of the peaks around you.<br />Transfer from Rragam at the end of the trail to the Guesthouse in Valbona.<br />Free evening.<br />Dinner with traditional – local food</p><p>Duration: 420 Minutes<br />Admission Ticket Free</p><p>Accommodation: Accommodation in Guesthouse bases.<br />Meals: Breakfast Lunch Dinner</p>"
+    },
+    {
+      "title": "Valbona Valley National Park",
+      "badge": "Day",
+      "summary": "",
+      "html": "<h3>Valbona Valley National Park</h3><p style=\"text-align: justify;\">Visits &amp; Exploration around the national park. The program takes into consideration a hiking day to one of the beautiful peaks around the valley of Valbona, Rosi, golf. From here, you can be amazed by the view of all the high peaks of the accursed mountains like Jezerca peak, Maja e Thate, and Kollata peak. The hike will take all day both ways.<br />Free evening.<br />Dinner with traditional – local food</p><p>Duration: 540 Minutes<br />Admission Ticket</p><p>Included Accommodation: Accommodation in guesthouse. Room capacity bases.<br />Meals: Breakfast Lunch Dinner</p>"
+    },
+    {
+      "title": "Valbona Villages - Shkodra City",
+      "badge": "Day",
+      "summary": "Drive towards the first dam in Fierze for 1.5 hours from Valbona and sail with a ferry boat for about 2 hours for an unforgettable experience.",
+      "html": "<h3>Komani Lake</h3><p style=\"text-align: justify;\">Drive towards the first dam in Fierze for 1.5 hours from Valbona and sail with a ferry boat for about 2 hours for an unforgettable experience. Exploring the remote north of Albania and take one of the world’s best boat trips with a cruise through the mountainous corridors of Lake Koman.</p><p>More Duration: 120 Minutes<br />Admission Ticket Included</p><h3>Shkoder</h3><p style=\"text-align: justify;\">Ferry disembarkation and drive to Shkodra city (packed-lunch can be consumed on the ferry). Continuing the journey down to Shkodra fields going alongside the Drin river from Komani to Vau Dejes, then finish in Shkodra after 1.5 hours of drive. Free evening. Dinner with traditional – local food.</p><p>Duration: 90 Minutes<br />Admission Ticket Free</p><p>Accommodation: 3-4 stars Hotel in Shkodra.<br />Meals: Breakfast Lunch Dinner</p>"
+    },
+    {
+      "title": "Shkodra to Airport",
+      "badge": "Day",
+      "summary": "Visit Shkodra: Rozafa Castle, the legendary castle revealing the history of Albania and its people through a woman’s sacrifice for her child.",
+      "html": "<h3>Rozafa Castle</h3><p style=\"text-align: justify;\">Visit Shkodra: Rozafa Castle, the legendary castle revealing the history of Albania and its people through a woman’s sacrifice for her child. A fortification where you can find traces of invasion and influence from the Byzantine Empire to the Venetian, and Ottoman Empire.</p><p>Duration: 90 Minutes<br />Admission Ticket Included</p><p>Podgorica Free time.<br />Transfer to the airport in Podgorica. END OF OUR SERVICES. Optional: drop off at Tirana International Airport.</p><p>Duration: 120 Minutes<br />Admission Ticket Free</p><p>Accommodation: Not Included<br />Meals: Breakfast</p>"
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=14yIX-qKuHMT0Vz5RE8DMOu7Q4ikqWN5D",
+  "included": [
+    "Accommodation B&B x 7",
+    "Local Transfers from/to the Airport",
+    "Local transfer Gerbaje - Vusanje",
+    "Local transfer Vusanje - Liqeni i Thate",
+    "Local transfer Okol - Theth",
+    "Local transfer Rragam i Shales - Valbone",
+    "Local transfer Valbone - Fierze",
+    "Local transfer Koman - Shkoder",
+    "Ferry tickets",
+    "Rozafa Castle entry fee",
+    "Professional guide full time",
+    "Assistance from the office",
+    "Border Permissions & relative declarations",
+    "Program/visits modification subject to request",
+    "Breakfast (7)",
+    "Lunch (6)",
+    "Dinner (7)"
+  ],
+  "excluded": [
+    "Everything not mentioned on Included",
+    "Gratuities",
+    "Drinks/coffees",
+    "Mule for the luggage transport (optional: extra charge 60-70 euro/day)",
+    "Extra request on demand (Optional: extra charge)"
+  ],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<p>Traveler pickup is offered for this tour.  For the same price you can choose one of the airports for the pick-up:</p><p>Pick-up/ Drop off to Podgorica Airport, or</p><p>Pick-up/Drop off to <a href=\"http://www.tirana-airport.com/\" target=\"_blank\" rel=\"noopener\">Tirana International Airport (TIA)</a>.</p><p style=\"text-align: justify;\">Same offer for starting from Tirana, Shkodra, Podgorica, Ulqinje.</p><p style=\"text-align: justify;\">Program/visits modification subject to request.</p>"
+    },
+    {
+      "q": "Departure Time",
+      "html": "<div class=\"mb-3\">The starting time will be coordinated with the traveler according to the flight timetable. </div><div>No fix starting time. Private tour. </div><div class=\"mb-3\"><p>04/02/2025 - 01/11/2025<br />Monday - Sunday: 07:00 AM - 07:00 PM</p></div>"
+    },
+    {
+      "q": "Additional Info",
+      "html": "<ul><li>Confirmation will be received at time of booking</li><li>Not wheelchair accessible</li><li>Not recommended for travelers with back problems</li><li>Not recommended for pregnant travelers</li><li>No heart problems or other serious medical conditions</li><li>This is a private tour/activity. Only your group will participate</li><li>Travelers should have a strong physical fitness level</li></ul>"
+    },
+    {
+      "q": "Hotel Pickup",
+      "html": "<p style=\"text-align: justify;\">Once your purchase is complete, we will send you complete contact information (phone number, email address, etc.) for the airport or hotel pick-up coordination. </p>"
+    },
+    {
+      "q": "Cancellation Policy",
+      "html": "<ul><li>For a full refund, cancel at least 72 hours in advance of the start date of the experience.</li></ul>"
+    }
+  ],
+  "price_from": 430,
+  "price_note": "-10%, 6+ People",
+  "start_options": [
+    "Tirana (TIA)",
+    "Podgorica Airport"
+  ],
+  "related_title": "Feel the mountains in another way",
+  "related": [
+    {
+      "slug": "4-day-adventure-to-albania-alps-komani-lake-shala-river-and-valbona-to-theth",
+      "title": "4 days in the Albanian Alps: Komani Lake, Valbona and Theth",
+      "meta": "4 days · from €200",
+      "img": "burimi/img-6457/2019_09_ALPS-Theth-Valbone-me-kale.jpg",
+      "alt": "alps theth valbone",
+      "_file": "2019/09/ALPS-Theth-Valbone-me-kale.jpg",
+      "_id": 6457
+    },
+    {
+      "slug": "3-days-tour-exploring-the-best-of-thethi-national-park",
+      "title": "3-day Tour Exploring the Best of Thethi National Park",
+      "meta": "3 days · from €130",
+      "img": "burimi/img-5565/2019_07_Grunasi-Waterfall-Theth.jpg",
+      "alt": "Grunasi Waterfall falling down a rock wall in Theth",
+      "_file": "2019/07/Grunasi-Waterfall-Theth.jpg",
+      "_id": 5565
+    },
+    {
+      "slug": "3-day-tour-to-komani-lake-valbona-valley-and-thethi-national-park",
+      "title": "3 days: Komani, Valbona and Theth",
+      "meta": "3 days · from €130",
+      "img": "burimi/img-6444/2019_07_Komani-Lake.jpg",
+      "alt": "Komani Lake between two green mountain slopes",
+      "_file": "2019/07/Komani-Lake.jpg",
+      "_id": 6444
+    }
+  ],
+  "full_details": false
+}

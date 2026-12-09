@@ -1,0 +1,203 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 6572 (burimi/tour-6572.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 6572,
+  "slug": "2-days-cultural-tour-of-central-albania-ardenica-apollonia-and-berati",
+  "seo": {
+    "title": "2 Days Cultural Tour of Central Albania, Ardenica - Apollonia and Berati - Feel Albania",
+    "desc": "A visit to Archeological sites, Churches, Monasteries, Mosques, Castles, and architectural monuments combined experiencing the traditions and local customs."
+  },
+  "feel": "history",
+  "feel_label": "Feel the history",
+  "feel_all": [
+    "history"
+  ],
+  "title": "2 Days Cultural Tour of Central Albania, Ardenica - Apollonia and Berati",
+  "lead": "Berati is a central city in Albania, with white ottoman houses, an inhabited castle on the hilltop, and Osumi River which in the Albanian language means too much water. The city of one over one window, a stone city, protected by UNESCO.",
+  "card": {
+    "title": "2 Days Cultural Tour of Central Albania, Ardenica - Apollonia and Berati",
+    "meta": "2 days · Tirana"
+  },
+  "duration_days": 2,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "2 days"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Tirana"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Berat City"
+    },
+    {
+      "k": "Group",
+      "v": "Up to 12 people"
+    },
+    {
+      "k": "Minimum age",
+      "v": "5+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-6572/2019_07_Apollnia-Fier.jpg",
+      "alt": "Columns of an ancient monument in Apollonia",
+      "cap": "Apollonia",
+      "_file": "2019/07/Apollnia-Fier.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-6572/2019_07_Berati-Kastelo-Panroamik.jpg",
+        "alt": "Berat Castle hill seen from above",
+        "cap": "Berat from above",
+        "_file": "2019/07/Berati-Kastelo-Panroamik.jpg"
+      },
+      {
+        "src": "burimi/img-6572/2019_09_IMG_7455.jpg",
+        "alt": "A parent and two children walking up the cobbled road to Berat Castle",
+        "cap": "The road to Berat Castle",
+        "_file": "2019/09/IMG_7455.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-6572/2019_09_apollonia-fier-albania.jpg",
+      "alt": "Visitors in the shade by the ruins of Apollonia",
+      "cap": "Ruins of Apollonia",
+      "_file": "2019/09/apollonia-fier-albania.jpg"
+    },
+    {
+      "src": "burimi/img-6572/2019_08_Ura-e-Beratit.jpg",
+      "alt": "A stone arch bridge over the river in Berat",
+      "cap": "The bridge of Berat",
+      "_file": "2019/08/Ura-e-Beratit.jpg"
+    },
+    {
+      "src": "burimi/img-6572/2019_07_Berat-City-by-night.jpg",
+      "alt": "The lit houses of Berat on the hillside at night",
+      "cap": "Berat by night",
+      "_file": "2019/07/Berat-City-by-night.jpg"
+    },
+    {
+      "src": "burimi/img-6572/2019_07_Ardenica-Monastery.jpg",
+      "alt": "A group of visitors in a stone monastery courtyard",
+      "cap": "Monastery courtyard",
+      "_file": "2019/07/Ardenica-Monastery.jpg"
+    },
+    {
+      "src": "burimi/img-6572/2019_07_Apollonia-Church.jpg",
+      "alt": "Byzantine stone church in Apollonia",
+      "cap": "The church of Apollonia",
+      "_file": "2019/07/Apollonia-Church.jpg"
+    },
+    {
+      "src": "burimi/img-6572/2019_09_IMG_7518.jpg",
+      "alt": "Two children looking at traditional costumes in a museum",
+      "cap": "Traditional costumes",
+      "_file": "2019/09/IMG_7518.jpg"
+    }
+  ],
+  "gallery_extra": [
+    {
+      "src": "burimi/img-6572/2019_09_Muzeu-arkeologjik-Aploni.jpg",
+      "alt": "Children looking at ancient pottery in the Archaeological Museum of Apollonia",
+      "cap": "Archaeological Museum of Apollonia",
+      "_file": "2019/09/Muzeu-arkeologjik-Aploni.jpg"
+    },
+    {
+      "src": "burimi/img-6572/2019_09_Etnografik-Museum.jpg",
+      "alt": "Stone gate of the Ethnographic Museum in Berat",
+      "cap": "Ethnographic Museum",
+      "_file": "2019/09/Etnografik-Museum.jpg"
+    },
+    {
+      "src": "burimi/img-6572/2019_09_Muzeu-Etnografik-Berat-1.jpg",
+      "alt": "Traditional house of the Ethnographic Museum in Berat",
+      "cap": "Ethnographic Museum of Berat",
+      "_file": "2019/09/Muzeu-Etnografik-Berat-1.jpg"
+    }
+  ],
+  "about_html": "<p style=\"text-align: justify;\"><span data-preserver-spaces=\"true\">A visit to Archeological sites, Churches, Monasteries, Mosques, Castles, and architectural monuments combined experiencing the traditions and local customs.</span></p><p style=\"text-align: justify;\"><span data-preserver-spaces=\"true\">Berati is a central city in Albania, with white ottoman houses, an inhabited castle on the hilltop, and Osumi River which in the Albanian language means too much water. The city of one over one window, a stone city, protected by UNESCO.</span></p><p style=\"text-align: justify;\"><span data-preserver-spaces=\"true\">On the way to Berat, during the first day, we will visit the Ardenica Monastery built during the 2^sentury on the ruins of a pagan temple dedicated to the goddess Artemis. The monastery has Byzantine-orthodox architecture but with many romanesque features, which lie on a surface of 2.500 meters square. It is composed of the Saint Mary Church, the chapel of Saint Trinity, a mill, and a barn.</span></p><p style=\"text-align: justify;\"><span data-preserver-spaces=\"true\">Apollonia was an ancient Greek colony city and former bishopric in Illyria, situated in southwestern Albania and founded during the first half of the 6th century BC by Greek colonists from Corfu and Corinth. The city flourished during the 4th century AD as an important economic and trade center. This place is also famous as the city where emperor Augustus studied Philosophy.</span></p><p style=\"text-align: justify;\"><strong><span data-preserver-spaces=\"true\">Highlights:</span></strong></p><p style=\"text-align: justify;\"><span data-preserver-spaces=\"true\">- Visit the famous Ardenica Monastery;</span></p><p style=\"text-align: justify;\"><span data-preserver-spaces=\"true\">- Visit of the ancient city of Apollonia - Archeological Park;</span></p><p style=\"text-align: justify;\"><span data-preserver-spaces=\"true\">- Visit Berat inhabitated Castel and Mangalem neighborhood</span></p><p style=\"text-align: justify;\"><span data-preserver-spaces=\"true\">- National Iconographic Museum \"Onufri\"</span></p><p style=\"text-align: justify;\"><span data-preserver-spaces=\"true\">- National Ethnographic Museum</span></p><p style=\"text-align: justify;\"><span data-preserver-spaces=\"true\">- Gorica Bridge;</span></p><p style=\"text-align: justify;\"><span data-preserver-spaces=\"true\">- Sightseeing of Red Mosque, Saint George Church, Bachelors' Mosque</span></p>",
+  "days_title": "Your 2 days",
+  "days": [
+    {
+      "title": "Ardenica Monastery, Apollonia Archeological Park and Berat City",
+      "badge": "Day",
+      "summary": "The tour starts at 08.30 a.m from your hotel in Tirana. It will take approximately 1.5 hours and a half to reach Ardenica.",
+      "html": "<p>Stop at: Ardenica Monastery</p><p style=\"text-align: justify;\">The tour starts at 08.30 a.m from your hotel in Tirana. It will take approximately 1.5 hours and a half to reach Ardenica.<br />Located 237 mt above sea level Ardenica Monastery built during the 2^sentury on the ruins of a pagan temple dedicated to the goddess Artemis on the hills around the actual city of Fier. The monastery has Byzantine-orthodox architecture but with many romanesque features, which lie on a surface of 2.500 meters square. It is composed of the Saint Mary Church, the chapel of Saint Trinity, a mill, and a barn. Perhaps the most interesting historical event recorded in Ardenica is Skanderbeg’s wedding to his lifelong wife Donika, hosted in April of 1451 at the Chapel of St. Trinity Church, the monastery’s very first church, built in the 10th century.<br />During the 17th-18th century, the monastery became famous for its rich library with thousands of volumes. As one of the largest libraries in the Balkans, this place hosted many priests from all over the world who came to Ardenica for their research. Over time, the monastery included a school and dormitory for Greek Liturgy and became an important center for learning the Albanian language.<br />Beyond all its historical and cultural values, the Monastery is well worth visiting for the scenery that surrounds its strategic position. Form here, you get a view over the Adriatic Sea, the Lagoon of Karavasta, Mount Tomorr, and the Dajti Mountain.</p><p>Duration: 1.5 - 2 hours for the visit and a coffee break in one of the Bars enjoying a panoramic view of the area.</p><p>Stop at: Apollonia Archeological Park</p><p style=\"text-align: justify;\">In 40 minutes of driving from Ardenica hills, we will reach the Archeological Park of Apollonia situated in southwestern Albania, about 13 miles from the city of Fier.<br />Apollonia was an ancient Greek colony city and former bishopric in Illyria, situated in southwestern Albania and founded during the first half of the 6th century BC by Greek colonists from Corfu and Corinth. It stands on a hilly plateau from where expands the fertile plain of Musacchia with the Adriatic Sea and the hills of Mallakastra. The ruins of Apollonia are discovered at the beginning of the 19th century.<br />The ancient city flourished during the 4th century AD as an important economic and trade center. This place is also famous as the city where emperors Augustus studied Philosophy.<br />the city became one of the most important gateways of the transbalkanic Via Egnatia, while in its famous Academy has studied and undergone military training Octavianus, accompanied by Agrippas, the eminent general and statesman of the Roman Empire<br />This archaeological park or site contains also a Museum of Archaeology that is situated at the old Monastery of Saint Mary.</p><p>After the visit to Apollonia, we will proceed toward Berat city for 1.5 hours and get accommodated in the hotel. Free evening. Dinner included.</p><p>Duration: 1 hour 30 minutes</p><p>Meals included:<br />• Dinner<br />Accommodation included: Accommodation is provided in one of the best characteristic hotels in Berat.<br />Breakfast is included.</p>"
+    },
+    {
+      "title": "Berat Castle - Onufri Iconography Museum - Ethnographic Museum - City sightseeing",
+      "badge": "Day",
+      "summary": "After breakfast in the hotel, you will be taken to Berat Castle which dates back to the 4rth century BC.",
+      "html": "<p>Stop At: Berat Castle</p><p>After breakfast in the hotel, you will be taken to Berat Castle which dates back to the 4rth century BC. There you will learn that Berat was invaded three times by the Ottomans, Romans, and Bulgarians to became later on a big principality under the rule of the Albanian noble family of Muzaka in the 14th century. Visit the castle as one of the marvelous sights of the city. It is one of the biggest inhabited Castles and has many Byzantine churches, as well as some mosques built during the Ottoman era which began in 1417.</p><p>Duration: 1 hour</p><p>Stop At: National Iconographic Museum Onufri.</p><p>Located in the Inner Part of Saint Mary Church in Berat Castel, Berat Albania<br />Our walk in the castle will take us to the Onufri Museum, which is set up inside the Cathedral “Assumption of Saint Mary ” renovated in the 18th century. Besides the beautifully carved Iconostasis, you will admire as well the icons of the renowned Albanian painter \"Onufri\".</p><p>Duration: 1 hour</p><p>Stop At: National Ethnographic Museum Berat, Lagja 13 Shtatori Mangalam, Berat Albania</p><p>As we walk down through the Mangalem quarter toward the city center we will visit the Ethnographic museum, which is a traditional house and where you will learn a lot about the local culture, customs, crafts work, and living style.<br />Duration: 40 minutes</p><p>Pass By: Mangalam, Berat, Albania</p><p>After the visit to the Ethnographic museum, we will proceed down toward the medieval center, King Mosque, and Helveti Tekke and learn about the interesting cohabitation of two religious groups close to one another</p><p>Pass By: Gorica Bridge, Berat 5001 Albania</p><p>The next stop is in the old quarters of Mangalam and Gorica that connect with each other by the Gorica Bridge over the Osumi River. Both quarters take pride in their architecture and the rare shapes of the houses.</p><p>Stop At: Belsh, Belsh, Elbasan County</p><p>Optional stop: for a coffee break on the way to Tirana. This is a round trip between the beautiful hills of Belsh, the Elbasan area with amazing landscapes. Belsh town has a few lakes and the coffee would be close to any of the bars next to the lake.</p><p>Duration: 30 minutes</p><p>Meals included:<br />• Breakfast No accommodation included on this day.</p>"
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=1iZ-LMVtx6_bifUSLsFD4Bs9G0UGdcKXS",
+  "included": [
+    "Hotel pickup and drop-off",
+    "Entrance fee in , Ardenica Monastery, Apolonia site, Onufri Museum and Etongrafik Museum",
+    "Private Guide",
+    "Accommodation with breakfast;",
+    "Dinner"
+  ],
+  "excluded": [
+    "Meals",
+    "Drinks"
+  ],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<p><strong>Departure Point</strong></p><p>Tirana, Albania</p><div> </div><div class=\"departure-times-container\"><div class=\"show-more-component\"><div class=\"full-desc\"><div><strong>Return Details</strong></div></div></div></div><div class=\"mt-4 return-details-container\"><div class=\"show-more-component\">Returns to original departure point</div></div>"
+    },
+    {
+      "q": "Starting Time",
+      "html": "<div class=\"mt-4\"><p class=\"font-weight-medium departure-section-sub-header mb-2\">Departure Time<br />8:00 09:00  AM</p><div class=\"vcs-departure-times\"><div class=\"departure-comments-container\"><div class=\"show-more-component\"><div> </div><div class=\"full-desc\">Return Details</div></div></div></div></div><div class=\"mt-4 return-details-container\"><div class=\"show-more-component\"><div class=\"full-desc\">Returns to original departure point</div></div></div>"
+    },
+    {
+      "q": "Additional Info",
+      "html": "<ul><li style=\"text-align: justify;\">The fine print Confirmation will be received at time of booking</li><li style=\"text-align: justify;\">Not wheelchair accessible</li><li style=\"text-align: justify;\">Most travelers can participate This experience requires good weather. If it’s canceled due to poor weather, you’ll be offered a different date or a full refund</li><li style=\"text-align: justify;\">This tour/activity will have a maximum of 12 travelers</li></ul><p> </p><ul><li style=\"text-align: justify;\">Cancellation Policy For a full refund, cancel at least 24 hours in advance of the start date of the experience.<br /><br /><br /></li></ul>"
+    }
+  ],
+  "price_from": 89,
+  "price_note": "-20%, 8+ People",
+  "start_options": [
+    "Tirana"
+  ],
+  "related_title": "Feel the history in another way",
+  "related": [
+    {
+      "slug": "visit-korca-and-voskopoja-with-a-2-days-tours",
+      "title": "Visit Korca and Voskopoja in a 2 Days Tour",
+      "meta": "2 days · from €99",
+      "img": "burimi/img-8806/2020_03_Metropolitan-Museum-in-Korce.jpg",
+      "alt": "The red hall with the iconostasis in the Museum of Medieval Art in Korça",
+      "_file": "2020/03/Metropolitan-Museum-in-Korce.jpg",
+      "_id": 8806
+    },
+    {
+      "slug": "berat-thousand-one-windows-city-a-unique-experience-of-your-lifetime",
+      "title": "Berat, the town of a thousand windows",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-6517/2019_08_berat-albania.jpg",
+      "alt": "The houses of Berat along the river from above",
+      "_file": "2019/08/berat-albania.jpg",
+      "_id": 6517
+    },
+    {
+      "slug": "explore-shkodra-a-city-of-culture-in-a-day-tour-starting-from-tirana",
+      "title": "Explore Shkodra, a city of culture, in a day-tour starting from Tirana",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-7502/2019_07_Shkodra-city-by-night-Pedonale.jpg",
+      "alt": "People walking on the pedestrian street of Shkodra in the evening",
+      "_file": "2019/07/Shkodra-city-by-night-Pedonale.jpg",
+      "_id": 7502
+    }
+  ],
+  "full_details": false
+}

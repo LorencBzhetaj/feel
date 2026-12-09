@@ -1,0 +1,194 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 8367 (burimi/tour-8367.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 8367,
+  "slug": "explore-the-ancient-city-of-durres-in-a-day-tour-from-tirana",
+  "seo": {
+    "title": "Explore the ancient city of Durres in a Day-tour from Tirana - Feel Albania",
+    "desc": "The town which was the birthplace of emperors, and visited by apostles and other characters of the ancient world.Tours In Albania Visit Albania Durres Tours"
+  },
+  "feel": "history",
+  "feel_label": "Feel the history",
+  "feel_all": [
+    "history"
+  ],
+  "title": "Explore the ancient city of Durres in a Day-tour from Tirana",
+  "lead": "Welcome to the city inhabited for almost 3000 years. The town which was the birthplace of emperors, and visited by apostles and other characters of the ancient world.",
+  "card": {
+    "title": "Explore the ancient city of Durres in a Day-tour from Tirana",
+    "meta": "1 day · Tirana"
+  },
+  "duration_days": 1,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "1 day"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Tirana"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Durres"
+    },
+    {
+      "k": "Group",
+      "v": "Up to 15 people"
+    },
+    {
+      "k": "Minimum age",
+      "v": "4+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-8367/2019_11_Museume.jpg",
+      "alt": "Painted ancient vases in the Archaeological Museum of Durrës",
+      "cap": "Ancient pottery",
+      "_file": "2019/11/Museume.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-8367/2019_11_Museum-in-Albania.jpg",
+        "alt": "Ancient vases in a glass case in the Archaeological Museum of Durrës",
+        "cap": "Ancient pottery",
+        "_file": "2019/11/Museum-in-Albania.jpg"
+      },
+      {
+        "src": "burimi/img-8367/2019_10_Durres.jpg",
+        "alt": "The city of Durrës at sunset",
+        "cap": "Durrës",
+        "_file": "2019/10/Durres.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-8367/2019_11_Museumi-Archiologjik.jpg",
+      "alt": "A white and black ancient vase in the Archaeological Museum of Durrës",
+      "cap": "Ancient pottery",
+      "_file": "2019/11/Museumi-Archiologjik.jpg"
+    },
+    {
+      "src": "burimi/img-8367/2019_07_View-from-above-on-the-embankment-of-the-seaside-town-of-Durres-located-on-the-Adriatic-coast.jpg",
+      "alt": "The seafront of Durrës at sunset",
+      "cap": "The coast of Durrës",
+      "_file": "2019/07/View-from-above-on-the-embankment-of-the-seaside-town-of-Durres-located-on-the-Adriatic-coast.jpg"
+    },
+    {
+      "src": "burimi/img-8367/2019_11_Museum-Durres.jpg",
+      "alt": "A guide beside a case of ancient vases in the museum of Durrës",
+      "cap": "In the museum of Durrës",
+      "_file": "2019/11/Museum-Durres.jpg"
+    }
+  ],
+  "gallery_extra": [
+    {
+      "src": "burimi/img-8367/2019_11_Via-Egnatia.jpg",
+      "alt": "Map of the Via Egnatia in the museum of Durrës",
+      "cap": "Map of the Via Egnatia",
+      "_file": "2019/11/Via-Egnatia.jpg"
+    }
+  ],
+  "about_html": "<p>Welcome to the city inhabited for almost 3000 years. The town which was the birthplace of emperors, and visited by apostles and other characters of the ancient world. The city was full of legends and ancient ruins, which are silent witnesses of a flourishing period and old stories that blend in harmony with the rhythms of modern life. The city with broad beaches and mild climate, with one of the most significant seaports on the Adriatic coast, the capital of famous musicians and poets, old quarters alive with luxurious bars and modern buildings. The city with hospitable people is always ready to welcome visitors and guests. These are what you will find in Durres, one of the most crucial tourist attractions across Albania. Read more about Explore the ancient city of Durres in a Day-tour from Tirana 2019 - https://www.viator.com/tours/Tirana/Explore-the-ancient-city-of-Durres-in-a-Day-tour-from-Tirana/d23957-150064P17?mcid=56757</p><p style=\"text-align: justify;\">Welcome to the city inhabited for almost 3000 years. The town which was the birthplace of emperors, and visited by apostles and other characters of the ancient world. The city was full of legends and ancient ruins, which are silent witnesses of a flourishing period and old stories that blend in harmony with the rhythms of modern life. The city with broad beaches and mild climate, with one of the most significant seaports on the Adriatic coast, the capital of famous musicians and poets, old quarters alive with luxurious bars and modern buildings. The city with hospitable people is always ready to welcome visitors and guests. These are what you will find in Durres, one of the most crucial tourist attractions across Albania.</p>",
+  "days_title": "Your day, stop by stop",
+  "days": [
+    {
+      "title": "Durres Archaeological Museum, Durres Albania",
+      "badge": "Stop",
+      "summary": "The Archaeological Museum, inaugurated on April 13, 2002, based on the materials of the First Archaeological Museum, opened on March 13, 1951.",
+      "html": "The Archaeological Museum, inaugurated on April 13, 2002, based on the materials of the First Archaeological Museum, opened on March 13, 1951. In the museum, we see about 2,000 archaeological objects emerging from the city's underground. The exhibition is organized in three pavilions according to historical periods, but only the first one is in function at the moment. On the first floor, we can trace the history of the town in the archaic, classical, and Illyrian period until the 1st century BC. to continue with the topographical, economic, political, and cultural development of Durres in the Roman period. At the entrance of the left-wing, we observe the Illyrian and ancient Greek periods in its three phases. In the frontal area, beyond the archaeological finds of considerable size that are located in the center of the museum, the Roman period begins. \n\nDuration: 40 minutes\n"
+    },
+    {
+      "title": "Durres Castle, Durres Albania",
+      "badge": "Stop",
+      "summary": "After being acquainted with the Archaeological Museum for about 30-40 min, we will drive and walk partially up the hill to the highest rooftop of one of the Castle towers, from where we can have a fantastic view of all the city and up view of the castle walls and amphitheater.",
+      "html": "After being acquainted with the Archaeological Museum for about 30-40 min, we will drive and walk partially up the hill to the highest rooftop of one of the Castle towers, from where we can have a fantastic view of all the city and up view of the castle walls and amphitheater. You will learn about the ancient city of Epydamnos/Dyrrah and its influences. After this introduction, we will visit first the Amphitheater and then the other attractions within or outside the castle walls. \n\nDuration: 40 minutes"
+    },
+    {
+      "title": "Durres Amphitheatre, Durres Albania",
+      "badge": "Stop",
+      "summary": "Durres Amphitheater was built in the early 2nd century AD during the reign of Emperor Trajan and proclaimed a Cultural Monument in 1973.",
+      "html": "Durres Amphitheater was built in the early 2nd century AD during the reign of Emperor Trajan and proclaimed a Cultural Monument in 1973. This amphitheater has elliptical Roman architecture and is located in the center of the city, 350 m from the sea. Its capacity of 15.000 spectators is the only one of its kind in Albania, but also one of the largest in the ancient world. So far, only half of the monument is represented by the staircase, galleries, and two menus. Visiting the Amphitheater, we will see the Chapel, which was built in the first half of the 5th century. Also, on the walls of the chapel, we will have the opportunity to get acquainted with the only parietal mosaic preserved in Albania. On the south panel, we are in front of the royal figure of St. Mary, surrounded by divine characters: angels and other servants. In the meantime, we observe the stairs (kavea), which go on beam paths to the arena and serve to facilitate viewer movement. Behind this is a small shrine or mortuary chapel, and two tombs (columbarium) are built, occupying the first two galleries of the gallery. \n\nDuration: 50 minutes"
+    },
+    {
+      "title": "Durres City",
+      "badge": "Stop",
+      "summary": "Sightseeing walks around the center and in the promenade learning about ancient sites and the new developments of the city.",
+      "html": "Sightseeing walks around the center and in the promenade learning about ancient sites and the new developments of the city. After the walk around the castle walls, we will proceed toward the Municipality square and learn about the old baths/thermae from Roman style, the forum, and some other medieval structures. After that, we will head on toward the Venetian tower through the commercial promenade 'Epidamn,' where will be our last stop, and we will enjoy a relaxing coffee at its rooftop. During this walk, we will do a short stop at the Ethnographic museum/ Alexander Moisiu Museum, an Albanian origin famous actor. \n\nDuration: 1 hour"
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=1ucydB_FJml_lGCENkm_kSIrSrlBdehRf",
+  "included": [
+    "Entry/Admission fee Archaeological National Museum",
+    "Entry/Admission fee of Durres Amphitheater",
+    "Entry/Admission fee Aleksander Moisiu Museum",
+    "Entry/Admission to the Ancient Castle",
+    "Transfer on a round trip from Tirana",
+    "Local professional guide",
+    "Pick-up/ Drop-off in Tirana Airport.",
+    "Entry/Admission - Durres Archaeological Museum",
+    "Entry/Admission - Durres Castle",
+    "Entry/Admission - Durres Amphitheatre"
+  ],
+  "excluded": [
+    "Drinks or extras",
+    "Gratuities"
+  ],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<h6><span style=\"font-family: 'times new roman', times, serif; font-size: 12pt;\"><strong>Traveler pickup is offered</strong></span><br /><span style=\"font-family: 'times new roman', times, serif; font-size: 12pt;\"><strong>Please provide your hotel name for the pick-up.</strong></span></h6>"
+    },
+    {
+      "q": "Departure Time",
+      "html": "<div class=\"attractions-product-details-ImportantInformation__subsection--X1l6f\"><h6><span style=\"font-family: 'times new roman', times, serif; font-size: 12pt;\">Departure Time</span></h6><h6><span style=\"font-family: 'times new roman', times, serif; font-size: 12pt;\">8:00 AM</span></h6></div><div class=\"attractions-product-details-ImportantInformation__subsection--X1l6f\"><h6 class=\"attractions-product-details-ImportantInformation__subsectionHeader--20UVh\"><span style=\"font-family: 'times new roman', times, serif; font-size: 12pt;\">Duration</span></h6><h6><span style=\"font-family: 'times new roman', times, serif; font-size: 12pt;\">4h</span></h6></div>"
+    },
+    {
+      "q": "Cancellation Policy",
+      "html": "<ul><li>For a full refund, cancel at least 24 hours in advance of the start date of the experience.</li><li>This experience requires good weather. If it’s canceled due to poor weather, you’ll be offered a different date or a full refund.</li></ul>"
+    },
+    {
+      "q": "Hotel Pickup",
+      "html": "<p style=\"text-align: justify;\">Hotel pick-up is offered for this tour. Note: if you are booking within 24 hours of the tour/activity departure time, we cannot guarantee hotel pick-up. Once your purchase is complete, we will send you complete contact information (phone number, email address, etc.) for our local operator to organize pick-up arrangements.<br /><br /></p><h4 class=\"font-weight-medium mb-0\"><strong>Additional Info</strong></h4><ul><li>Confirmation will be received at time of booking</li><li>Not wheelchair accessible</li><li>Most travelers can participate</li><li>This tour/activity will have a maximum of 15 travelers</li></ul>"
+    }
+  ],
+  "price_from": 19,
+  "price_note": "",
+  "start_options": [
+    "Tirana"
+  ],
+  "related_title": "Feel the history in another way",
+  "related": [
+    {
+      "slug": "berat-thousand-one-windows-city-a-unique-experience-of-your-lifetime",
+      "title": "Berat, the town of a thousand windows",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-6517/2019_08_berat-albania.jpg",
+      "alt": "The houses of Berat along the river from above",
+      "_file": "2019/08/berat-albania.jpg",
+      "_id": 6517
+    },
+    {
+      "slug": "explore-shkodra-a-city-of-culture-in-a-day-tour-starting-from-tirana",
+      "title": "Explore Shkodra, a city of culture, in a day-tour starting from Tirana",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-7502/2019_07_Shkodra-city-by-night-Pedonale.jpg",
+      "alt": "People walking on the pedestrian street of Shkodra in the evening",
+      "_file": "2019/07/Shkodra-city-by-night-Pedonale.jpg",
+      "_id": 7502
+    },
+    {
+      "slug": "history-and-artisan-tour-in-kruja-castle",
+      "title": "Kruja Castle, History and Artisan Tour",
+      "meta": "1 day · from €30",
+      "img": "burimi/img-7683/2019_10_Kruja-Castle.jpg",
+      "alt": "Kruja Castle below a rocky mountain",
+      "_file": "2019/10/Kruja-Castle.jpg",
+      "_id": 7683
+    }
+  ],
+  "full_details": false
+}

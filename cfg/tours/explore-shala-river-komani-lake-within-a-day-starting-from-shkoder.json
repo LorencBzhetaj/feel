@@ -1,0 +1,174 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 6132 (burimi/tour-6132.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 6132,
+  "slug": "explore-shala-river-komani-lake-within-a-day-starting-from-shkoder",
+  "seo": {
+    "title": "Explore Shala River & Komani Lake in one day - Feel Albania",
+    "desc": "Explore Shala River & Komani Lake, a small hidden paradise and a perfect getaway for you to get merged with nature. Exploring it with boat gives you an..."
+  },
+  "feel": "water",
+  "feel_label": "Feel the water",
+  "feel_all": [
+    "water",
+    "mountains"
+  ],
+  "title": "Explore Shala River & Komani Lake - daytour from Shkodra",
+  "lead": "Life happens on the banks of the Shala River, a branch of Komani lake, considered from tourists as the Albanian Tayland. A small hidden paradise and a perfect getaway for you to get merged with nature.",
+  "card": {
+    "title": "Explore Shala River & Komani Lake - daytour from Shkodra",
+    "meta": "1 day · Shkodra"
+  },
+  "duration_days": 1,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "1 day"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Shkodra"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Komani Lakes, and Shala River"
+    },
+    {
+      "k": "Group",
+      "v": "Up to 50 people"
+    },
+    {
+      "k": "Minimum age",
+      "v": "4+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-6132/2019_07_IMG_6951.jpg",
+      "alt": "Turquoise water between cliffs on the Shala River",
+      "cap": "The Shala River",
+      "_file": "2019/07/IMG_6951.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-6132/2019_07_IMG_6910.jpg",
+        "alt": "The road tunnel at the entrance to Komani Lake",
+        "cap": "The Koman tunnel",
+        "_file": "2019/07/IMG_6910.jpg"
+      },
+      {
+        "src": "burimi/img-6132/2019_07_20190609_100125-1.jpg",
+        "alt": "Travellers sitting in a small boat on Komani Lake",
+        "cap": "On the boat",
+        "_file": "2019/07/20190609_100125-1.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-6132/2019_07_IMG_5714.jpg",
+      "alt": "High cliffs over Komani Lake seen from a boat",
+      "cap": "Komani Lake by boat",
+      "_file": "2019/07/IMG_5714.jpg"
+    },
+    {
+      "src": "burimi/img-6132/2019_07_20190609_113420.jpg",
+      "alt": "Visitors on the beach of the Shala River",
+      "cap": "The Shala River",
+      "_file": "2019/07/20190609_113420.jpg"
+    },
+    {
+      "src": "burimi/img-6132/2019_07_20190609_200059.jpg",
+      "alt": "The Shala River between steep green mountains",
+      "cap": "The Shala River",
+      "_file": "2019/07/20190609_200059.jpg"
+    },
+    {
+      "src": "burimi/img-6132/2019_07_shutterstock_1069784426.jpg",
+      "alt": "The Shala River winding through dark green hills",
+      "cap": "The Shala River from above",
+      "_file": "2019/07/shutterstock_1069784426.jpg"
+    },
+    {
+      "src": "burimi/img-6132/2019_07_Komani-Lake.jpg",
+      "alt": "Komani Lake between two green mountain slopes",
+      "cap": "Komani Lake",
+      "_file": "2019/07/Komani-Lake.jpg"
+    }
+  ],
+  "gallery_extra": [],
+  "about_html": "<h2>Explore Shala River &amp; Komani Lake</h2><p style=\"text-align: justify;\">Life happens on the banks of Shala River, a branch of Komani Lake, considered from tourists as the Albanian Thailand. A small hidden paradise and a perfect getaway for you to get merged with nature. </p><p style=\"text-align: justify;\">The exploring by boat gives you an up-close look at its untouched nature, wildlife, emerald waters, high mountain rocks toward this corner of Komani Lake as a big surprise for your eyes where life happens.</p><p style=\"text-align: justify;\">During the time that you will spend here, you will have lunch at one of the three guesthouses of the area; you can choose to swim, relax on the sundeck or other activities like fly fishing, zip-line or walking around the area in the woods or close to the river to the Stupe stream for a total of 3.5 hours stay here.</p>",
+  "days_title": "Your day, stop by stop",
+  "days": [
+    {
+      "title": "Shkoder to Shala River and Shkoder",
+      "badge": "Stop",
+      "summary": "Departure from Shkodra around 07.30 a.m; Arrival in Shala river bay at 11.30 a.m.",
+      "html": "\n- Transport by minivan from Shkodra to Komani ferry stop, 1.5h;\n- A trip by boat on Komani lake and shala river, 1.5h;\n- Exploring Shala River bay for 3.5 hours;\n- A trip by boat back to Komani ferry stop, 1.5h;\n- Return by minivan to Shkodra, 1.5h;\n\nDeparture from Shkodra around 07.30 a.m;\nArrival in Shala river bay at 11.30 a.m.\nDeparture from Shala River to Komani Lake at 15.00 a.m.;\nDrop off in Shkodra around 18.00 a.m."
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=10KVw2M1CT3fWGIIrTGsTm7uCS9pTNbRn",
+  "included": [
+    "Transport by minivan on a round trip",
+    "Transport by boat on Komani lake and Shala river",
+    "Lunch - Fix menu with main dish of fresh fish or meat"
+  ],
+  "excluded": [
+    "Private transportation",
+    "English speaking guide (extra charge; optional)",
+    "All drink",
+    "Zip-line activity (extra charge)",
+    "Transport from Tirana (extra charge; optional)"
+  ],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<p>Departures</p><ol><li>Shkodër</li></ol><p>Pickup Details</p><p>Pick up details to be specified with the guests after the booking.</p><p>Other</p><ul><li>Teatri Migjeni, Sheshi Demokracia 1, Shkodër, Albania - In the square in front of the Theater is a common meeting point being a crossroad and an intercity bus station from Tirana or Montenegro</li></ul>"
+    },
+    {
+      "q": "Starting Time",
+      "html": "<p>06.30 AM - Shkodra</p>"
+    },
+    {
+      "q": "Additional Info",
+      "html": "<ul><li><ul><li>Confirmation will be received at time of booking</li></ul><ul><li>Not wheelchair accessible</li><li>Service animals allowed</li><li>No heart problems or other serious medical conditions</li><li>Most travelers can participate</li><li>This experience requires good weather. If it’s canceled due to poor weather, you’ll be offered a different date or a full refund</li><li>This tour/activity will have a maximum of 50 travelers</li></ul></li></ul>"
+    }
+  ],
+  "price_from": 40,
+  "price_note": "-15%, 4+ People",
+  "start_options": [
+    "Shkodra"
+  ],
+  "related_title": "Feel the water in another way",
+  "related": [
+    {
+      "slug": "private-4wd-day-tour-to-thethi-national-park",
+      "title": "Theth by 4WD, a day in the Alps",
+      "meta": "1 day · from €45",
+      "img": "burimi/img-6130/2019_07_Private-4WD-Day-Tour.jpg",
+      "alt": "Travellers with a 4WD car beside the church of Theth",
+      "_file": "2019/07/Private-4WD-Day-Tour.jpg",
+      "_id": 6130
+    },
+    {
+      "slug": "one-day-tour-to-komani-lake-and-shala-river-from-tirana",
+      "title": "Komani Lake and Shala River in one day",
+      "meta": "1 day · from €55",
+      "img": "burimi/img-6478/2019_07_transport-to-shala-river.jpg",
+      "alt": "A traveller looking at the ferry on Komani Lake",
+      "_file": "2019/07/transport-to-shala-river.jpg",
+      "_id": 6478
+    },
+    {
+      "slug": "2-days-tour-to-komani-lake-and-shala-river",
+      "title": "Komani Lake and Shala River, a 2 days tour to paradise",
+      "meta": "2 days · from €160",
+      "img": "burimi/img-6138/2019_07_Shala-River-and-Koman-Lake.jpg",
+      "alt": "The Shala River between steep green mountains",
+      "_file": "2019/07/Shala-River-and-Koman-Lake.jpg",
+      "_id": 6138
+    }
+  ],
+  "full_details": false
+}

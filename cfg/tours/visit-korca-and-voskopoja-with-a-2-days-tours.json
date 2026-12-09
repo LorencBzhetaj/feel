@@ -1,0 +1,242 @@
+{
+  "_auto": true,
+  "_burimi": "feel-albania.com tour ID 8806 (burimi/tour-8806.md). Gjeneruar nga tools/inv/tour-cfg.js — tekst verbatim; ndrysho këtu vetëm pas miratimit.",
+  "old_id": 8806,
+  "slug": "visit-korca-and-voskopoja-with-a-2-days-tours",
+  "seo": {
+    "title": "Visit Korca and Voskopoja in a 2 Days Tour - Feel Albania",
+    "desc": "%%title%% %%sep%% Feel Albania, Albania Tourism, Visit Albania, Korce, Byzantin Tours %%sitename%%"
+  },
+  "feel": "history",
+  "feel_label": "Feel the history",
+  "feel_all": [
+    "history"
+  ],
+  "title": "Visit Korca and Voskopoja in a 2 Days Tour",
+  "lead": "Discover the Albanian ‘Little Paris’, the only city that proclaimed itself ‘The republic of Korca’ to save its independence. This two days tour organized in a cultural and religious itinerary on some unique spots from the National Medieval Art Museum to the Byzantine churches in the village of Voskopoja.",
+  "card": {
+    "title": "Visit Korca and Voskopoja in a 2 Days Tour",
+    "meta": "2 days · Tirana"
+  },
+  "duration_days": 2,
+  "facts": [
+    {
+      "k": "How long",
+      "v": "2 days"
+    },
+    {
+      "k": "Where it starts",
+      "v": "Tirana"
+    },
+    {
+      "k": "Where it goes",
+      "v": "Korce"
+    },
+    {
+      "k": "Minimum age",
+      "v": "1+"
+    }
+  ],
+  "facts_note": "",
+  "images": {
+    "hero": {
+      "src": "burimi/img-8806/2020_03_Metropolitan-Museum-in-Korce.jpg",
+      "alt": "The red hall with the iconostasis in the Museum of Medieval Art in Korça",
+      "cap": "Museum of Medieval Art",
+      "_file": "2020/03/Metropolitan-Museum-in-Korce.jpg"
+    },
+    "side": [
+      {
+        "src": "burimi/img-8806/2020_03_Metropolitan-Museum-Arts.jpg",
+        "alt": "Children on the grass outside the Museum of Medieval Art in Korça",
+        "cap": "Museum of Medieval Art",
+        "_file": "2020/03/Metropolitan-Museum-Arts.jpg"
+      },
+      {
+        "src": "burimi/img-8806/2020_03_Ottoman-Mosque-in-Korca.jpg",
+        "alt": "The Ottoman mosque in Korça",
+        "cap": "The Ottoman mosque",
+        "_file": "2020/03/Ottoman-Mosque-in-Korca.jpg"
+      }
+    ]
+  },
+  "along": [
+    {
+      "src": "burimi/img-8806/2020_03_St.-Athanasi-Church-Voskopoja.jpg",
+      "alt": "Visitors inside the church of St. Athanasius in Voskopoja",
+      "cap": "St. Athanasius, Voskopoja",
+      "_file": "2020/03/St.-Athanasi-Church-Voskopoja.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_St.-Nicola-Church-in-Voskopoja-wall-painting-icons.jpg",
+      "alt": "Wall paintings in the church of St. Nicholas in Voskopoja",
+      "cap": "St. Nicholas, Voskopoja",
+      "_file": "2020/03/St.-Nicola-Church-in-Voskopoja-wall-painting-icons.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_Walking-tour-around-the-old-bazaar-area.jpg",
+      "alt": "A walking tour in the old bazaar area of Korça",
+      "cap": "The Old Bazaar of Korça",
+      "_file": "2020/03/Walking-tour-around-the-old-bazaar-area.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_Afreske-Metropolitan-Musem.jpg",
+      "alt": "An icon in the Museum of Medieval Art in Korça",
+      "cap": "An old icon",
+      "_file": "2020/03/Afreske-Metropolitan-Musem.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_Byzantine-style-church.jpg",
+      "alt": "Wall paintings under the portico of a church in Voskopoja",
+      "cap": "Painted portico, Voskopoja",
+      "_file": "2020/03/Byzantine-style-church.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_Byzantine-style-church-in-Voskopoja.jpg",
+      "alt": "The arches of a Byzantine-style church in Voskopoja",
+      "cap": "Church portico, Voskopoja",
+      "_file": "2020/03/Byzantine-style-church-in-Voskopoja.jpg"
+    }
+  ],
+  "gallery_extra": [
+    {
+      "src": "burimi/img-8806/2020_03_Drilon.jpg",
+      "alt": "Swans on the water in Drilon",
+      "cap": "Drilon",
+      "_file": "2020/03/Drilon.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_Dryet-Fruits-in-Lokal-city.jpg",
+      "alt": "Sacks of beans, nuts and herbs at a local market",
+      "cap": "At the local market",
+      "_file": "2020/03/Dryet-Fruits-in-Lokal-city.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_First-school-in-Albania-Korca.jpg",
+      "alt": "The stone building of the first Albanian school in Korça",
+      "cap": "The first Albanian school",
+      "_file": "2020/03/First-school-in-Albania-Korca.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_Gjon-Mili-photo-art-museum.jpg",
+      "alt": "The yellow building of the Gjon Mili photography museum in Korça",
+      "cap": "Gjon Mili Museum",
+      "_file": "2020/03/Gjon-Mili-photo-art-museum.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_Handicrafts-from-local-women-in-Pogradec.jpg",
+      "alt": "Handmade dolls sold by a local woman in Pogradec",
+      "cap": "Handicrafts in Pogradec",
+      "_file": "2020/03/Handicrafts-from-local-women-in-Pogradec.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_Korca-City.jpg",
+      "alt": "Cafés on a square in Korça",
+      "cap": "Korça",
+      "_file": "2020/03/Korca-City.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_Korca-city-by-night.jpg",
+      "alt": "The cathedral and the boulevard of Korça at night",
+      "cap": "Korça by night",
+      "_file": "2020/03/Korca-city-by-night.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_Korca-the-Best-City.jpg",
+      "alt": "Fountains and cafés on the square of the old bazaar in Korça",
+      "cap": "The Old Bazaar of Korça",
+      "_file": "2020/03/Korca-the-Best-City.jpg"
+    },
+    {
+      "src": "burimi/img-8806/2020_03_Metropolitan-Museum.jpg",
+      "alt": "A golden wall of icons in the Museum of Medieval Art in Korça",
+      "cap": "The wall of icons",
+      "_file": "2020/03/Metropolitan-Museum.jpg"
+    }
+  ],
+  "about_html": "<p style=\"text-align: justify;\">Discover the Albanian ‘Little Paris’, the only city that proclaimed itself ‘The republic of Korca’ to save its independence. This two days tour organized in a cultural and religious itinerary on some unique spots from the National Medieval Art Museum to the Byzantine churches in the village of Voskopoja. On a walking tour in Korca, you will learn about the reach history and culture of this town while exploring and getting to know the city. You will learn about the first school in Albania; about a famous Albanian-American photographer, Gjon Mili, a well-known artist in the USA; about the “Republic of Korca”; the old Bazaar and the first Albania beer to conclude with the unique museum in Albania with more than 300 icons showed in a contemporaneous reconstructed museum.</p><p style=\"text-align: justify;\">Voskopoja is a must while visiting Korca. You will be impressed while visiting this place and learning about its history and importance in the 18 century will impress you out of your expectations. Furthermore, the high numbers of the churches in this village show the reach history and culture. Two days filled with thrilling moments.</p>",
+  "days_title": "Your 2 days",
+  "days": [
+    {
+      "title": "Tirana - Korce",
+      "badge": "Day",
+      "summary": "The tour starts at 08.30 a.m; from the hotel door in Tirana. It will take approximately 3 hours to reach Korca.",
+      "html": "The tour starts at 08.30 a.m; from the hotel door in Tirana. It will take approximately 3 hours to reach Korca. Additional optional stops for a coffee break in the area of Pogradec on the banks of Ohrid Lake. \n\nStop at: Drilon National Park \nCoffee stops in Drilon Natural National Park, close to Pogradec, and connected with Ohrid Lake. The perfect place to relax a bit in the middle of the peaceful green nature and lake, enjoying the view of the swans dance. \n\nDuration: 30 minutes \nAdmission Ticket Included.\n\nStop at: Korca Old Bazaar \nOnce we reach Korca, we will explore this fantastic city on a walking tour around the city center, passing by the main attractions and learning about the reach history and culture of this city. \n\nDuration: 3 hours  \nAdmission Ticket Included \n\nNational Museum of Medieval Art \nIn the afternoon, after a lunch break, you will close the day with a visit to the National Museum of Medieval Art. From a collection of more than 1700 icons, you will have the chance to see approximately 350 of them exposed in a contemporaneous style museum. \n\nDuration: 1 hour  \nAdmission Ticket Included \n\nAccommodation:  Overnight in a 3 stars hotel close to the city center. Room base: triple - quadruple rooms. Breakfast included. \n                                 Meals:  Dinner. The extra cost of 10 euro/person for a twin room; extra cost of 20 euro/person for a single room. \n\n\n"
+    },
+    {
+      "title": "Korca - Voskopoja - Tirana",
+      "badge": "Day",
+      "summary": "After breakfast in the hotel, the day will start with a 20 min drive to Voskopoja village.",
+      "html": "Voskopoje Village\n\nAfter breakfast in the hotel, the day will start with a 20 min drive to Voskopoja village. The guide will lead you on a walking tour around the town, exploring the numerous churches, the beautiful villas, and cable-stone roads, and closing with a traditional lunch in one of the excellent restaurants of the area. Voskopoja, in the middle age, during the Ottoman occupation, had the second-biggest publishing house after the first one in Kostandinopoli. During this period, Voskopoja had more than 40 churches and had the size of a town with more than 20000 residents. This village had a school on the university level close to the Monasteries in this area. Also, they were well known for wool production from ancient times and were good traders in the Balkans. \n\nDuration: 5 hours  \nAdmission Ticket: Free \n\nStop at: Elbasan Castle area\nAt the end of these visits, after the lunch break, we will head back to Tirana. Optional stop for a coffee break in Elbasan close to the castle. Return at the hotel door in Tirana between 7.00 - 8.00 P.M. End of our service. \n\nDuration: 30 minutes "
+    }
+  ],
+  "map": "https://www.google.com/maps/d/viewer?mid=160KIIY6I_R3LKekZelx3gc5_fwcc21c5",
+  "included": [
+    "Dinner",
+    "Breakfast",
+    "Tour Guide",
+    "Entrance fee at the National Museum of Medieval Art",
+    "All transportation in destination location",
+    "Accommodation BB",
+    "Entry/ Admission in the Churches in Voskopoja"
+  ],
+  "excluded": [
+    "Lunch or drinks/coffees",
+    "Gratuities",
+    "Anything else not mentioned above"
+  ],
+  "good": [
+    {
+      "q": "Departure & Return Location",
+      "html": "<p>Traveler Pick-up/Drop off is offered from Hotel Door. <br />Please provide your hotel name and address at least two days before the tour starting date.</p>"
+    },
+    {
+      "q": "Departure Time",
+      "html": "<h3 class=\"h4 font-weight-bold text-body\">Departure Time</h3><div class=\"vcs-departure-times\"><div class=\"mb-3\">8:30 AM</div></div>"
+    },
+    {
+      "q": "Complementaries",
+      "html": "<ul><li>Comfortable shoes</li></ul>"
+    },
+    {
+      "q": "Hotel Pickup",
+      "html": "<div id=\"hotelPickup\" class=\"expandable-section-title accordion container-bleed mx-lg-0 px-3 px-sm-5 px-lg-0 py-4\" data-toggle=\"collapse\" aria-expanded=\"true\" aria-controls=\"collapse-hotel-pickup\" data-action-capture=\"click\" data-action-servlet-name=\"product_detail\" data-action-tag=\"click_content_hotel_pickup\" data-attraction-product-id=\"150064P22\"><div id=\"hotelPickupDetails\" class=\"h2 font-weight-medium mb-0\" style=\"text-align: justify;\">This experience is eligible for hotel pickup. Once your purchase is complete, you’ll be able to coordinate pickup details directly with your operator.</div></div><div> </div><div> </div><h4>Cancellation Policy</h4><p>For a full refund, cancel at least 24 hours in advance of the start date of the experience.</p><ul><li style=\"text-align: justify;\">This experience requires good weather. If it’s canceled due to poor weather, you’ll be offered a different date or a full refund.<br /><br /><br /></li></ul><ul><li>Confirmation will be received at time of booking</li><li>Not wheelchair accessible</li><li>Near public transportation</li><li>Infant seats available</li><li>Most travelers can participate</li><li>This is a private tour/activity. Only your group will participate</li></ul>"
+    }
+  ],
+  "price_from": 99,
+  "price_note": "-10%, 7+ People",
+  "start_options": [
+    "Tirana"
+  ],
+  "related_title": "Feel the history in another way",
+  "related": [
+    {
+      "slug": "2-days-cultural-tour-of-central-albania-ardenica-apollonia-and-berati",
+      "title": "2 Days Cultural Tour of Central Albania, Ardenica - Apollonia and Berati",
+      "meta": "2 days · from €89",
+      "img": "burimi/img-6572/2019_07_Apollnia-Fier.jpg",
+      "alt": "Columns of an ancient monument in Apollonia",
+      "_file": "2019/07/Apollnia-Fier.jpg",
+      "_id": 6572
+    },
+    {
+      "slug": "berat-thousand-one-windows-city-a-unique-experience-of-your-lifetime",
+      "title": "Berat, the town of a thousand windows",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-6517/2019_08_berat-albania.jpg",
+      "alt": "The houses of Berat along the river from above",
+      "_file": "2019/08/berat-albania.jpg",
+      "_id": 6517
+    },
+    {
+      "slug": "explore-shkodra-a-city-of-culture-in-a-day-tour-starting-from-tirana",
+      "title": "Explore Shkodra, a city of culture, in a day-tour starting from Tirana",
+      "meta": "1 day · from €40",
+      "img": "burimi/img-7502/2019_07_Shkodra-city-by-night-Pedonale.jpg",
+      "alt": "People walking on the pedestrian street of Shkodra in the evening",
+      "_file": "2019/07/Shkodra-city-by-night-Pedonale.jpg",
+      "_id": 7502
+    }
+  ],
+  "full_details": false
+}

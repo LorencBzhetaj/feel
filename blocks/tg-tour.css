@@ -1,5 +1,5 @@
 /* Faqja e turit (template "Faqja e turit") — versioni premium. E përbashkët për të gjitha turet. */
-.tg-tour{color:var(--fa-ink);padding:22px 0 0;font-size:15px}
+.tg-tour{color:var(--fa-ink);padding:22px 0 0;font-size:15px;overflow-wrap:anywhere}
 .tg-tour__crumbs{font-size:12px;font-weight:600;color:var(--fa-ink-2);margin:8px 0 22px;letter-spacing:.01em}
 .tg-tour__crumbs a{color:var(--fa-ink-2);text-decoration:none;border-bottom:1px solid currentColor}
 .tg-tour__crumbs a:hover{color:var(--fa-ink)}
@@ -83,6 +83,18 @@
 .tg-tour__more-b p{margin:0 0 10px}
 .tg-tour__more-b a{color:var(--fa-ink);text-decoration:underline}
 .tg-tour__more-b li{font-size:14px}
+
+/* About this tour + tekste të vjetra brenda accordion-it */
+.tg-tour__about{font-size:16px;line-height:1.75;color:var(--fa-ink-2);max-width:720px}
+.tg-tour__about p{margin:0 0 14px}
+.tg-tour__about strong{color:var(--fa-ink)}
+.tg-tour__about a,.tg-tour__q-b a{color:var(--fa-ink);text-decoration:underline;text-underline-offset:2px}
+.tg-tour__q-b{font-size:15px;line-height:1.65;color:var(--fa-ink-2);padding:0 46px 20px 0}
+.tg-tour__q-b p{margin:0 0 10px}
+.tg-tour__q-b li{font-size:15px}
+.tg-tour__map{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--fa-ink);text-decoration:none;border:1px solid var(--fa-line);border-radius:999px;padding:8px 14px;white-space:nowrap}
+.tg-tour__map::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--fa-orange)}
+.tg-tour__map:hover{background:var(--fa-ink);color:#fff;border-color:var(--fa-ink)}
 
 /* Along the way — karusel */
 .tg-tour__nav{display:flex;gap:8px}
