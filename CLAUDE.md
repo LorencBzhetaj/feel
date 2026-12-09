@@ -6,7 +6,8 @@ Metodologjia: skill-i **ridizajn-wordpress** + `PLANI-I-PUNES-RIBRAND.md` + `PRO
 ## Siti
 - I vjetri (VETËM LEXIM): https://feel-albania.com — `~/public_html/feelalbania` (Traveltour/GoodLayers + Tour Master, Revolution Slider, WooCommerce, Jetpack, plugin SEO me sitemap_index.xml). Vetëm anglisht.
 - I riu: https://feelalbania.com (tani 301 te feel-albania.com nga Cloudflare, vetëm hostet feelalbania.com + www).
-- Staging: https://staging.feelalbania.com (WordPress i pastër; dosja te serveri: vendoset në fazën 0).
+- Staging: https://staging.feelalbania.com → dosja `~/public_html/feelalbania-staging` (WordPress i pastër).
+- WP-CLI te serveri: `php ~/migration-backups/wp-cli.phar` (s'ka `wp` në PATH). SSH pa multiplexing (ControlMaster dështon).
 - `~/public_html/feel.al` (https://feel.al, tema "tours"): **pyet para se ta prekësh**.
 - SSH: `ssh -F ~/.ssh/feel_cfg fas` (çelësi `~/.ssh/feel_albania`, vetëm për këtë projekt; hiqet në fund).
 - KUJDES: në llogari janë thethiguide, gjecaj e të tjera — puno VETËM brenda dosjes së staging-ut; mos prek crontab, .htaccess, DB ose dosje të tjera.
@@ -29,4 +30,4 @@ PDF-të e dizajnit te `C:\Users\Krris\Downloads\` (Homepage Design, Faqja kryeso
 - 2026-12-09 — Marka: emri, logoja dhe ngjyrat/fontet ende pa u konfirmuar (kllapat e promptit të parë bosh); ngjyrat/fontet supozohen nga template-i.
 
 ## Gjendja
-Faza 0: çelësi SSH u krijua; pret shtimin te konsoleH dhe hapat e panelit (nën-domeni, DB, SSL, Password protection, DNS).
+Faza 0: SSH funksionon (lexim i sitit të vjetër OK: WP 7.2, PHP 8.2, Yoast 29, 22 ture, 25 faqe, 60 poste, 1041 foto, uploads 3.0 GB). Pret: nën-domeni te konsoleH, DB, SSL, Password protection, DNS.
