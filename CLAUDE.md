@@ -7,6 +7,7 @@ Metodologjia: skill-i **ridizajn-wordpress** + `PLANI-I-PUNES-RIBRAND.md` + `PRO
 - I vjetri (VETËM LEXIM): https://feel-albania.com — `~/public_html/feelalbania` (Traveltour/GoodLayers + Tour Master, Revolution Slider, WooCommerce, Jetpack, plugin SEO me sitemap_index.xml). Vetëm anglisht.
 - I riu: https://feelalbania.com (tani 301 te feel-albania.com nga Cloudflare, vetëm hostet feelalbania.com + www).
 - Staging: https://staging.feelalbania.com → dosja `~/public_html/feelalbania-staging` (WordPress i pastër).
+- DB e staging-ut: `df7uvy_db0` @ `n4s1.your-database.de` (MariaDB 11.8), prefiksi `fa_`. Kujdes: emra DB të njëjtë ekzistojnë te hoste të tjerë (gjecaj/thethi) — dallon hosti.
 - WP-CLI te serveri: `php ~/migration-backups/wp-cli.phar` (s'ka `wp` në PATH). SSH pa multiplexing (ControlMaster dështon).
 - `~/public_html/feel.al` (https://feel.al, tema "tours"): **pyet para se ta prekësh**.
 - SSH: `ssh -F ~/.ssh/feel_cfg fas` (çelësi `~/.ssh/feel_albania`, vetëm për këtë projekt; hiqet në fund).
