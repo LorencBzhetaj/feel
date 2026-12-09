@@ -1,55 +1,77 @@
 /* ==========================================================================
-   tg-global.css — ngarkohet në çdo faqe nga plugin-i TG Blocks (uploads/tg-blocks/tg-global.css).
-   BURIMI I VETËM i token-ave. Blloqet i lexojnë me rezervë: var(--tg-primary,#XXXXXX).
-   Vlerat më poshtë janë VEND-MBAJTËS neutralë -> zëvendësoji me paletën e miratuar të klientit
-   (mos sajo ngjyra: paleta vjen nga logoja / udhëzimi i markës / miratimi i klientit).
-   Pas çdo ndryshimi ngjyre: kontroll kontrasti WCAG AA (axe) për tekstin e vogël mbi çdo sfond.
+   tg-global.css — Feel Albania. Ngarkohet në çdo faqe nga plugin-i TG Blocks.
+   BURIMI I VETËM i token-ave. Ngjyrat e markës = ato të logos origjinale (feel_albania_logo.svg),
+   të njëjtat që mat template-i. Neutralet = të matura nga pikselët e PDF-ve të template-it.
    ========================================================================== */
 :root {
-  --tg-primary:   #1F3A5F;   /* butona, lidhje, ikona, navigim aktiv */
-  --tg-dark:      #14253D;   /* footer, hero, sfonde të errëta */
-  --tg-secondary: #4A6B8A;   /* hover, etiketa të vogla mbi të çelët */
-  --tg-soft:      #EEF2F6;   /* kuti informative */
-  --tg-warm:      #F7F7F4;   /* seksione alternuese */
-  --tg-text:      #1E2329;
-  --tg-text-2:    #5E6873;   /* tekst dytësor — kontrollo ≥4.5:1 mbi --tg-warm */
-  --tg-border:    #DCE2E8;
-  --tg-accent:    #B58A52;   /* dekor / mbi sfond të errët; JO tekst i vogël mbi të çelët */
-  --tg-white:     #FFFFFF;
-  /* funksionale — VETËM me kuptim operacional (status, gabim, paralajmërim) */
-  --tg-ok: #2E7D4F; --tg-warn: #B7791F; --tg-bad: #B42318; --tg-info: #1E6091;
-  --tg-font-head: 'Poppins', system-ui, sans-serif;
-  --tg-font-body: 'Inter', system-ui, sans-serif;
+  /* marka (logoja) */
+  --fa-lime:   #88ED2F;
+  --fa-cyan:   #1EE0E0;
+  --fa-orange: #E28436;
+  --fa-yellow: #FFC522;
+  /* neutralet (template) */
+  --fa-ink:    #2E2E2E;   /* teksti, butonat e errët, sfondet e errëta */
+  --fa-ink-2:  #5E5E5E;   /* tekst dytësor (= gri e logos) — 6.4:1 mbi #fff, 6.0:1 mbi #f6f6f4 */
+  --fa-soft:   #F6F6F4;   /* kartat, seksionet e lehta */
+  --fa-line:   #E4E7E0;   /* vija, vend-mbajtës fotosh */
+  --fa-white:  #FFFFFF;
+
+  /* emrat e kitit (blloqet e përbashkëta i lexojnë këta) */
+  --tg-primary: var(--fa-ink);
+  --tg-dark: var(--fa-ink);
+  --tg-text: var(--fa-ink);
+  --tg-text-2: var(--fa-ink-2);
+  --tg-soft: var(--fa-soft);
+  --tg-warm: var(--fa-soft);
+  --tg-border: var(--fa-line);
+  --tg-white: #FFFFFF;
+  --tg-font-head: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --tg-font-body: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --tg-font-hand: 'Kaushan Script', cursive;
+
   --radius: 16px;
+  --radius-s: 10px;
   --shadow: 0 10px 30px rgba(0, 0, 0, .08);
+  --wrap: 1180px;
 }
 
-/* Teksti jashtë blloqeve (faqet e vjetra, postet) merr fontet e ridizajnit */
-html body { font-family: var(--tg-font-body); }
-html body h1, html body h2, html body h3, html body h4, html body h5, html body h6 { font-family: var(--tg-font-head); }
+/* Bazë (tema jonë është e zhveshur: gjithçka vjen nga këtu + blloqet) */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+html body { margin: 0; font-family: var(--tg-font-body); color: var(--fa-ink); background: #fff; font-size: 16px; line-height: 1.6; }
+html body h1, html body h2, html body h3, html body h4 { font-family: var(--tg-font-head); line-height: 1.2; margin: 0; }
+img { max-width: 100%; height: auto; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--fa-cyan); outline-offset: 2px; }
+.fa-skip { position: absolute; left: -9999px; top: 8px; z-index: 1000; background: #fff; padding: 8px 14px; border-radius: 8px; }
+.fa-skip:focus { left: 8px; }
+.fa-vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* ---- Kurthet e Divi ----
-   1) Shumë tema Divi kanë a{color:…!important;font-style:italic} në Theme Options -> Custom CSS.
-      Brenda blloqeve: çdo lidhje e stilizuar ka nevojë për !important + font-style:normal !important
-      (preview lokal s'e tregon — duket vetëm te faqja reale). Kontrollo me tools/qa-mobile.js.
-   2) Divi shton list-style:disc te <li>: hiqe te ul DHE li. */
-[class^="tg-"] ul, [class^="tg-"] li, [class*=" tg-"] ul, [class*=" tg-"] li { list-style: none !important; }
+/* Shiriti 4-ngjyrësh në krye të çdo faqeje */
+.fa-stripe { display: flex; height: 4px; }
+.fa-stripe i { flex: 1; }
+.fa-stripe i:nth-child(1) { background: var(--fa-lime); }
+.fa-stripe i:nth-child(2) { background: var(--fa-cyan); }
+.fa-stripe i:nth-child(3) { background: var(--fa-orange); }
+.fa-stripe i:nth-child(4) { background: var(--fa-yellow); }
 
-/* Kërkimi (?s=): rezultatet e WP me fontet/ngjyrat e ridizajnit, pa të kuqen e temës */
-body.search-results #left-area { width: 100% !important; max-width: 880px; margin: 0 auto; float: none; padding: 40px 0; }
-body.search-results #sidebar { display: none; }
-body.search-results .entry-title a { color: var(--tg-primary) !important; font-style: normal !important; font-family: var(--tg-font-head); }
-body.search-results .post-meta, body.search-results .post-meta a { color: var(--tg-text-2) !important; font-style: normal !important; }
-
-/* Postet me bllok tg por me Divi Page Settings "Right Sidebar" + "Post Title: Show":
-   fshih titullin/meta-n e vjetër dhe sidebar-in, kontejner 100%. Rregullimi i pastër = Page Settings te çdo post.
-   Zëvendëso listën e namespace-ve me ato të sitit. */
-body.single.et_pb_pagebuilder_layout:not(.et-tb-has-body):has(.tg-post, .tg-stay) .et_post_meta_wrapper,
-body.single.et_pb_pagebuilder_layout:not(.et-tb-has-body):has(.tg-post, .tg-stay) #sidebar { display: none !important; }
-body.single.et_pb_pagebuilder_layout:not(.et-tb-has-body):has(.tg-post, .tg-stay) #left-area { width: 100% !important; padding: 0 !important; }
-body.single.et_pb_pagebuilder_layout:not(.et-tb-has-body):has(.tg-post, .tg-stay) #main-content .container { width: 100% !important; max-width: none !important; padding-top: 0 !important; }
-body.single.et_pb_pagebuilder_layout:not(.et-tb-has-body):has(.tg-post, .tg-stay) #main-content .container::before { display: none !important; }
+/* Komponentë të përbashkët */
+.fa-wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+.fa-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 20px; border-radius: var(--radius-s); border: 2px solid transparent; font-weight: 700; font-size: 14px; text-decoration: none; cursor: pointer; line-height: 1.2; }
+.fa-btn--dark { background: var(--fa-ink); color: #fff; }
+.fa-btn--dark:hover { background: #000; }
+.fa-btn--yellow { background: var(--fa-yellow); color: var(--fa-ink); }
+.fa-btn--yellow:hover { background: #f2b500; }
+.fa-btn--line { background: #fff; color: var(--fa-ink); border-color: var(--fa-ink); }
+.fa-btn--line:hover { background: var(--fa-soft); }
+.fa-pill { display: inline-block; padding: 3px 10px; border-radius: 6px; font-size: 11px; font-weight: 700; color: var(--fa-ink); text-decoration: none; }
+.fa-pill--lime { background: var(--fa-lime); } .fa-pill--cyan { background: var(--fa-cyan); }
+.fa-pill--orange { background: var(--fa-orange); } .fa-pill--yellow { background: var(--fa-yellow); }
+[class^="tg-"] ul, [class^="tg-"] ol, [class^="tg-"] li, [class*=" tg-"] ul, [class*=" tg-"] ol, [class*=" tg-"] li { list-style: none; margin: 0; padding: 0; }
 
 /* Arkivat/feed: përmbledhja që jep [tg_block] në lista */
 .tg-listing-excerpt { margin: 0 0 8px; }
-.tg-listing-more a { color: var(--tg-primary) !important; font-style: normal !important; font-weight: 600; }
+.tg-listing-more a { font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

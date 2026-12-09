@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "preview-staging-render",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["tools/preview-server.js", "C:/Users/Krris/AppData/Local/Temp/claude/s/094781765490/scratchpad/site", "8765"],
+      "port": 8765
+    }
+  ]
+}

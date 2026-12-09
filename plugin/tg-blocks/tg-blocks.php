@@ -114,7 +114,7 @@ function tg_blocks_enqueue_assets() {
 }
 add_action( 'wp_enqueue_scripts', 'tg_blocks_enqueue_assets', 999 );
 
-foreach ( array( 'tg-seo', 'tg-consent', 'tg-perf', 'tg-events', 'tg-stats', 'tg-security', 'tg-forms', 'tg-media' ) as $tg_mod ) {
+foreach ( array( 'tg-seo', 'tg-consent', 'tg-perf', 'tg-events', 'tg-stats', 'tg-security', 'tg-forms', 'tg-media', 'tg-request' ) as $tg_mod ) {
 	if ( file_exists( __DIR__ . '/' . $tg_mod . '.php' ) ) { require_once __DIR__ . '/' . $tg_mod . '.php'; }
 }
 unset( $tg_mod );

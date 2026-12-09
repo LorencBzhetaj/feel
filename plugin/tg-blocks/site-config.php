@@ -1,73 +1,68 @@
 <?php
 /**
- * KONFIGURIMI I SITIT — kopjoje si site-config.php (në të njëjtën dosje) dhe plotësoje.
- * Çdo vlerë që lihet jashtë merr vlerën e paracaktuar nga tg_cfg_defaults() te tg-blocks.php.
- * Asgjë këtu s'shpiket: plotëso VETËM me të dhëna të konfirmuara nga klienti / faqja origjinale.
+ * KONFIGURIMI — feelalbania.com. Vetëm të dhëna të konfirmuara (CLAUDE.md → Vendime specifike, 2026-12-09).
  */
 return array(
 
-	/* ---- Identiteti (JSON-LD Organization, og:site_name) ---- */
-	'name'      => 'Emri i Sitit',
-	'logo'      => '',                 // shtegu brenda uploads, p.sh. '2026/01/logo.png' ('' = pa logo në JSON-LD)
-	'email'     => '',                 // p.sh. 'info@example.com'
-	'telephone' => '',                 // format ndërkombëtar, p.sh. '+355690000000'
-	'whatsapp'  => '',                 // vetëm shifra, p.sh. '355690000000' ('' = pa WhatsApp)
-	'same_as'   => array(),            // profilet sociale (URL të plota)
-	'country'   => '',                 // ISO-2 për adresat në JSON-LD, p.sh. 'AL'
+	/* ---- Identiteti ---- */
+	'name'      => 'Feel Albania',
+	'logo'      => 'tg-img/brand/logo.png',
+	'email'     => 'info@feel-albania.com',
+	'telephone' => '+355695567089',
+	'whatsapp'  => '355683388205',
+	'same_as'   => array(
+		'https://www.facebook.com/FeelAlbania',
+		'https://www.instagram.com/feelalbania/',
+		'https://twitter.com/feelalbania',
+		'https://www.youtube.com/user/iFeelAlbania',
+		'https://www.linkedin.com/company/feel-albania/',
+		'https://www.tripadvisor.com/Attraction_Review-g294446-d17431293-Reviews-Feel_Albania-Tirana_Tirana_County.html',
+	),
+	'country'   => 'AL',
 	'currency'  => 'EUR',
 
-	/* ---- Gjuhët (Polylang). Njëgjuhësh: lëre 'langs' me një gjuhë. ---- */
-	'langs'     => array( 'en' ),      // e para = gjuha kryesore (x-default). Dygjuhësh: array( 'en', 'sq' )
-	'locales'   => array( 'en' => 'en_US', 'sq' => 'sq_AL' ),
-	/* shtegu i homepage-it të gjuhës së dytë (për 301 të /page/N/), p.sh. array( 'sq' => 'sq/fillimi' ) */
+	'langs'     => array( 'en' ),
+	'locales'   => array( 'en' => 'en_US' ),
 	'front_paths' => array(),
 
-	/* ---- Fontet ---- */
-	'fonts_google' => 'https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap',
-	/* fontet nga serveri (uploads/tg-blocks/fonts/). Bosh = Google Fonts. Format: array( familja, pesha, skedari, unicode-range ) */
+	/* ---- Fontet (Montserrat për sy nga template-i — PA KONFIRMUAR; Kaushan Script për sloganin) ---- */
+	'fonts_google' => 'https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@400;500;600;700;800&display=swap',
 	'fonts_local'   => array(),
-	'fonts_preload' => array(),        // skedarët (nga fonts_local) që marrin <link rel=preload>
-	/* familjet e vjetra të Divi Theme Customizer që s'duhen më (lidhja hiqet vetëm kur përmban VETËM këto) */
+	'fonts_preload' => array(),
 	'divi_old_fonts' => array(),
 
 	/* ---- Blloqet ---- */
-	'global_blocks' => array( 'tg-header', 'tg-footer' ),                       // s'indeksohen për kërkim, s'kanë SEO
-	'listing_skip'  => array( 'tg-header', 'tg-footer', 'page-404' ),           // dalin të plota edhe në arkiva
-	'read_more'     => array( 'en' => 'Read more →', 'sq' => 'Lexo më shumë →' ),
+	'global_blocks' => array( 'tg-header', 'tg-footer' ),
+	'listing_skip'  => array( 'tg-header', 'tg-footer', 'page-404' ),
+	'read_more'     => array( 'en' => 'Read more →' ),
 
 	/* ---- SEO ---- */
-	/* namespace i bllokut (klasa e parë tg-xxx) -> lloji schema.org. Shto/hiq sipas sitit. */
 	'schema_map' => array(
-		// 'tg-stay' => 'LodgingBusiness',
-		// 'tg-tour' => 'TouristTrip',
-		// 'tg-att'  => 'TouristAttraction',
-		// 'tg-dst'  => 'TouristDestination',
-		// 'tg-rest' => 'Restaurant',     // me telefon/adresë/geo nga blloku (shih tg-seo.php)
+		'tg-tour' => 'TouristTrip',
+		'tg-dest' => 'TouristDestination',
 	),
-	'article_ns'   => array( 'tg-post' ),   // blloqe që janë artikuj (BlogPosting + og:type article)
-	'offer_types'  => array( 'TouristTrip', 'Product', 'Service' ),   // llojet që marrin Offer kur blloku ka çmim
-	/* çmimi "nga": regex mbi HTML-në e bllokut, grupi 1 = numri. Bosh = pa çmim në JSON-LD. */
-	'price_regex'  => '',               // p.sh. '#class="tg-tour__price-badge"[^>]*>.*?&euro;\s*(\d+)#s'
-	/* URL alternative të të njëjtës faqe: 'shteg/i-dyte' => 'shteg/kanonik' (pa / në fillim/fund) */
+	'article_ns'   => array( 'tg-post' ),
+	'offer_types'  => array( 'TouristTrip', 'Product', 'Service' ),
+	'price_regex'  => '#data-price-from="(\d+)"#',
 	'canonical_map' => array(),
-	/* host-i i vjetër i shkruar pa protokoll në poste ("www.example.com/...") -> lidhet te home_url() */
-	'bare_host'    => '',               // p.sh. 'www.example.com'
-	/* arkivat e kategorive noindex,follow + jashtë sitemap-it (kur dublojnë hub-et e ridizajnuara) */
+	'bare_host'    => '',
 	'noindex_categories' => false,
 
-	/* ---- Pëlqimi + GA4 ---- */
-	'ga4_id'        => '',              // p.sh. 'G-XXXXXXXXXX' ('' = s'ngarkohet GA4; banner-i shfaqet vetëm kur ka ID)
-	'cookie_policy' => array( 'en' => '/cookie-policy/' ),   // shtegu i faqes së politikës për çdo gjuhë
-	'consent_text'  => array(
-		'en' => array( 'title' => 'Cookies', 'text' => 'We use Google Analytics cookies to understand how the website is used, only if you agree. Necessary cookies are always on.', 'more' => 'Cookie Policy', 'accept' => 'Accept', 'reject' => 'Reject', 'label' => 'Cookie consent' ),
-		'sq' => array( 'title' => 'Cookies', 'text' => 'Përdorim cookies të Google Analytics për të kuptuar si përdoret faqja, vetëm nëse jeni dakord. Cookies e nevojshme janë gjithmonë aktive.', 'more' => 'Politika e Cookies', 'accept' => 'Pranoj', 'reject' => 'Refuzoj', 'label' => 'Pëlqimi për cookies' ),
-	),
+	/* ---- Pëlqimi + GA4 (pa GA4 tani: s'ka ID të re) ---- */
+	'ga4_id'        => '',
+	'cookie_policy' => array( 'en' => '/privacy/' ),
+	'consent_text'  => array(),
 
-	/* ---- Ngjarjet (GA4 me pëlqim + numëruesi anonim) ---- */
-	/* klikime CTA: regex mbi href (ose klasë) -> emri i CTA-së. Emrat duhet të jenë edhe te 'cta_names'. */
+	/* ---- Ngjarjet ---- */
 	'cta_rules' => array(
-		// array( 'href' => '#/(contact-us|kontaktoni)/?(\?|#|$)#', 'cta' => 'contact' ),
-		// array( 'class' => 'tg-tour__sticky-book', 'cta' => 'book' ),
+		array( 'class' => 'tg-tour__ask', 'cta' => 'ask_tour' ),
+		array( 'href' => '#wa\.me/#', 'cta' => 'whatsapp' ),
 	),
-	'cta_names' => array( 'contact' ),
+	'cta_names' => array( 'ask_tour', 'whatsapp' ),
+
+	/* ---- Formulari i kërkesës (tg-request.php) ----
+	   'request_to' = ku vijnë kërkesat. Live: info@feel-albania.com (vendim 2026-12-09).
+	   Në staging (WP_ENVIRONMENT_TYPE != production) dërgohen te admin_email, jo te info@. */
+	'request_to'      => 'info@feel-albania.com',
+	'request_subject' => 'New tour request',
 );

@@ -6,3 +6,5 @@ tools/qa-mobile/
 .env
 _ftp-upload/
 _private/
+burimi/img-*/
+burimi/logo/

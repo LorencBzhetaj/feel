@@ -1,0 +1,57 @@
+<!-- Header global (template: Tours · Destinations · Feel Guide · Our family · For creators · WhatsApp us). URL absolute nga rrënja. -->
+<style>
+.tg-head{position:relative;z-index:50;background:#fff}
+.tg-head__bar{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:var(--wrap,1180px);margin:0 auto;padding:14px 24px}
+.tg-head__logo{display:block;line-height:0;flex:0 0 auto}
+.tg-head__logo img{width:150px;height:auto}
+.tg-head__nav{display:flex;align-items:center;gap:26px}
+.tg-head__nav a{font-size:13px;font-weight:600;color:var(--fa-ink);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.tg-head__nav a:hover,.tg-head__nav a[aria-current="page"]{border-bottom-color:var(--fa-yellow)}
+.tg-head__nav .tg-head__wa{padding:9px 16px;border-radius:10px;background:var(--fa-ink);color:#fff;border:0}
+.tg-head__nav .tg-head__wa:hover{background:#000}
+.tg-head__burger{display:none;width:44px;height:44px;border:0;border-radius:10px;background:var(--fa-soft);cursor:pointer;align-items:center;justify-content:center}
+.tg-head__burger span,.tg-head__burger span::before,.tg-head__burger span::after{display:block;width:18px;height:2px;background:var(--fa-ink);position:relative;content:""}
+.tg-head__burger span::before{position:absolute;top:-6px}.tg-head__burger span::after{position:absolute;top:6px}
+.tg-head__panel{display:none}
+@media (max-width:900px){
+ .tg-head__logo img{width:120px}
+ .tg-head__nav{display:none}
+ .tg-head__burger{display:inline-flex}
+ .tg-head__panel{position:absolute;left:0;right:0;top:100%;background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.12);padding:8px 24px 20px}
+ .tg-head__panel.is-open{display:block}
+ .tg-head__panel a{display:block;padding:13px 0;font-weight:600;font-size:16px;color:var(--fa-ink);text-decoration:none;border-bottom:1px solid var(--fa-line)}
+ .tg-head__panel .tg-head__wa{margin-top:14px;border:0;text-align:center;border-radius:10px;background:var(--fa-ink);color:#fff}
+}
+</style>
+<header class="tg-head">
+  <div class="fa-stripe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="tg-head__bar">
+    <a class="tg-head__logo" href="/" aria-label="Feel Albania, home"><img src="/wp-content/uploads/tg-img/brand/logo.svg" width="150" height="44" alt="Feel Albania"></a>
+    <nav class="tg-head__nav" aria-label="Main">
+      <a href="/tours/">Tours</a>
+      <a href="/destinations/">Destinations</a>
+      <a href="/feel-guide/">Feel Guide</a>
+      <a href="/our-family/">Our family</a>
+      <a href="/for-creators/">For creators</a>
+      <a class="tg-head__wa" href="https://wa.me/355683388205" rel="noopener" target="_blank">WhatsApp us</a>
+    </nav>
+    <button class="tg-head__burger" type="button" aria-expanded="false" aria-controls="tg-head-panel"><span></span><b class="fa-vh">Menu</b></button>
+  </div>
+  <template id="tg-head-links">
+    <a href="/tours/">Tours</a>
+    <a href="/destinations/">Destinations</a>
+    <a href="/feel-guide/">Feel Guide</a>
+    <a href="/our-family/">Our family</a>
+    <a href="/for-creators/">For creators</a>
+    <a href="/contact/">Contact</a>
+    <a class="tg-head__wa" href="https://wa.me/355683388205" rel="noopener" target="_blank">WhatsApp us</a>
+  </template>
+  <nav class="tg-head__panel" id="tg-head-panel" aria-label="Main"></nav>
+</header>
+<script>
+(function(){var h=document.querySelector('.tg-head');if(!h)return;var b=h.querySelector('.tg-head__burger'),p=h.querySelector('.tg-head__panel'),t=h.querySelector('#tg-head-links');
+var path=location.pathname.replace(/\/+$/,'/');h.querySelectorAll('.tg-head__nav a').forEach(function(a){var u=a.getAttribute('href');if(u.charAt(0)==='/'&&u!=='/'&&path.indexOf(u)===0)a.setAttribute('aria-current','page')});
+if(path.indexOf('/tour/')===0){var x=h.querySelector('.tg-head__nav a[href="/tours/"]');if(x)x.setAttribute('aria-current','page')}
+b.addEventListener('click',function(){if(!p.childElementCount)p.appendChild(t.content.cloneNode(true));var o=p.classList.toggle('is-open');b.setAttribute('aria-expanded',o?'true':'false')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&p.classList.contains('is-open')){p.classList.remove('is-open');b.setAttribute('aria-expanded','false');b.focus()}});})();
+</script>

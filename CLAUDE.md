@@ -19,16 +19,22 @@ PDF-të e dizajnit te `C:\Users\Krris\Downloads\` (Homepage Design, Faqja kryeso
 
 ## Blloqet
 - Dosja: `blocks/` → `wp-content/uploads/tg-blocks/`; montim `[tg_block file="emri"]`
-- Namespace-t: <do caktohen pas template-it>
+- Namespace-t: .tg-head/.tg-foot (globale), .tg-tour (turet), .tg-tours (lista), .tg-dest (destinacionet), .tg-home, .tg-post (Feel Guide), .tg-page (faqe të tjera)
 - Manifesti bllok → URL: `manifest.json`
 - Plugin-i: `plugin/tg-blocks/` (konfigurimi `site-config.php`)
 
 ## Design tokens
-<nga template-i; pret miratim>
+Të matura nga pikselët e PDF-ve: bg #ffffff · kartat #f6f6f4 · vend-mbajtës #e4e7e0 · tekst/butona #2e2e2e · e verdhë CTA #ffc523 · cyan #1ee0e0 · lime #88ed2f · portokalli #e18436. Shirit 4-ngjyrësh në krye. Fontet: Montserrat (për sy) + font dore për sloganin — PA KONFIRMUAR. Logo origjinale: pret nga përdoruesi.
 
 ## Vendime specifike
 - 2026-12-09 — Rruga e mesme: WordPress i pastër te staging + vetëm tekstet/fotot/të dhënat e nevojshme nga feel-albania.com. Ruhet lista e plotë e URL-ve të vjetra për hartën 301.
 - 2026-12-09 — Marka: emri, logoja dhe ngjyrat/fontet ende pa u konfirmuar (kllapat e promptit të parë bosh); ngjyrat/fontet supozohen nga template-i.
 
+- 2026-12-09 — **Propozimi u miratua** (PROPOZIMI-STRUKTURA.md): WP i pastër + temë e lehtë e jona + TG Blocks; turet nga JSON → gjenerator; URL-të /tour/<slug>/ dhe postet /<kategoria>/<slug>/ ruhen; faqet e reja + 301.
+- 2026-12-09 — **Pa pagesë online**: kërkesë (formular tg-request) + WhatsApp. Tour Master, WooCommerce, RevSlider, GoodLayers s'kalojnë. Rezervimet e vjetra mbeten te DB-ja e vjetër.
+- 2026-12-09 — Kontaktet nga template-i miratohen: WhatsApp/Viber +355 68 338 8205, tel +355 69 556 7089, adresa Rruga Lord Bajron, Tirana 1025. Rrjetet sociale = ato të sitit të vjetër.
+- 2026-12-09 — Kërkesat e formularit shkojnë (për momentin) te email-i i sitit të vjetër: info@feel-albania.com. Te staging dërgohen te adresa prove (vendos përdoruesi), jo te info@.
+- 2026-12-09 — Redaktimi i tureve: me JSON nga sesioni (përdoruesi s'kërkoi editim te wp-admin; shtohet më vonë nëse kërkohet).
+
 ## Gjendja
-Faza 0: staging gati — WP 7.2 i pastër (tema default Ipsum), admin lori_admin, Basic Auth + noindex + robots Disallow, DISABLE_WP_CRON, permalinks /%category%/%postname%/ si te i vjetri. Radha: inventari i sitit të vjetër + lista e URL-ve.
+Faza 3: piloti 1 gati në staging (tour 6457 + header/footer + tg-request) — pret miratimin, shih PILOTI-1-TURI.md. Deploy: bash tools/deploy-blocks.sh; QA lokale: bash tools/render-local.sh <url> + preview-staging-render.

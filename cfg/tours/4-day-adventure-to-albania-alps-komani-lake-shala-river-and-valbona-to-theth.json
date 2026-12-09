@@ -1,0 +1,66 @@
+{
+  "_burimi": "Template 'Faqja e turit' (përdor këtë tur) + feel-albania.com tour ID 6457 (burimi/tour-6457.md, tour-6457-raw.json).",
+  "old_id": 6457,
+  "slug": "4-day-adventure-to-albania-alps-komani-lake-shala-river-and-valbona-to-theth",
+  "seo": {
+    "title": "4-day Adventure to Albania Alps, Komani Lake, Shala River, Valbona,Theth",
+    "desc": "Adventure to Albania Alps, this 4 days self-guided tour offers you the best of the Albanian alps in just three-night and four days."
+  },
+  "feel": "mountains",
+  "feel_label": "Feel the mountains",
+  "title": "4 days in the Albanian Alps: Komani Lake, Valbona and Theth",
+  "lead": "Cross a mountain lake by ferry, sleep in guesthouses and walk over the pass from Valbona to Theth.",
+  "card": { "title": "4 days in the Albanian Alps", "meta": "4 days · Tirana or Shkodra · Demanding" },
+  "duration_days": 4,
+  "facts": [
+    { "k": "How long", "v": "4 days" },
+    { "k": "Where it starts", "v": "Tirana or Shkodra" },
+    { "k": "Level", "v": "Demanding" },
+    { "k": "Guide", "v": "Self-guided" },
+    { "k": "Season", "v": "May to October*" }
+  ],
+  "facts_note": "*Typical hiking season; we confirm your date.",
+  "images": {
+    "hero": { "src": "burimi/img-6457/2019_09_ALPS-Theth-Valbone-me-kale.jpg", "alt": "A hiker with loaded horses on a high mountain meadow between Valbona and Theth" },
+    "side": [
+      { "src": "burimi/img-6457/2020_08_Drini-Fevziu-Feel-Albania.jpg", "alt": "Travellers in life jackets on a boat on Komani Lake" },
+      { "src": "burimi/img-6457/2020_08_Shala-River.jpg", "alt": "The pebble shore and wooden jetty of the Shala River" }
+    ]
+  },
+  "for_you": {
+    "yes": ["are fit and enjoy a long walk", "like boats, mountains and village guesthouses", "are happy to travel without a full-time guide"],
+    "no": ["have back or heart problems", "are pregnant", "cannot walk for 6 to 7 hours"]
+  },
+  "days": [
+    { "title": "Komani Lake and Shala River", "summary": "Early pickup, drive to the Komani ferry and take a boat to the Shala River.", "night": "Night: guesthouse, with dinner", "old": 0 },
+    { "title": "Across the lake to Valbona", "summary": "Ferry across Komani Lake to Fierza, then minibus to Valbona. Free afternoon.", "night": "Night: guesthouse in Valbona", "old": 1 },
+    { "title": "Over the pass to Theth", "summary": "The big walk, about 6 to 7 hours, with a mule and its owner showing the way.", "night": "Night: in Theth", "old": 2 },
+    { "title": "Theth and the way back", "summary": "Waterfall, canyon, old church and the lock-in tower.", "night": "End: Shkodra or Tirana", "old": 3 }
+  ],
+  "along": [
+    { "src": "burimi/img-6457/2020_08_Drini-Fevziu-Feel-Albania.jpg", "cap": "Day 1 · the Komani boat", "alt": "Travellers on the boat across Komani Lake" },
+    { "src": "burimi/img-6457/2020_08_Shala-River.jpg", "cap": "Day 1 · the Shala River", "alt": "The Shala River shore at sunset" },
+    { "src": "burimi/img-6457/2020_08_Valbona-Vally.jpg", "cap": "Day 2 · Valbona Valley", "alt": "Peaks above a wooden fence in Valbona Valley" },
+    { "src": "burimi/img-6457/2020_08_Qafa-e-Valbones.jpg", "cap": "Day 3 · the pass", "alt": "A mule carrying luggage on the path over the Valbona pass" },
+    { "src": "burimi/img-6457/2019_07_IMG_6568.jpg", "cap": "Day 4 · the waterfall", "alt": "Visitors at the foot of the Grunas waterfall in Theth" },
+    { "src": "burimi/img-6457/2019_07_shutterstock_97928588-1.jpg", "cap": "Day 4 · the church", "alt": "The old church of Theth with haystacks and mountains behind" }
+  ],
+  "included": ["Pickup at your hotel", "Transport by minibus", "Komani ferry and boat", "Local transfer in Valbona", "Accommodation with breakfast", "Dinner"],
+  "excluded": ["Lunch", "Private transport", "Full-time guide", "Alcoholic drinks", "Airport drop-off"],
+  "good": [
+    { "q": "What if the weather is bad?", "a": "The tour depends on good weather. If it’s canceled due to poor weather, you’ll be offered a different date or a full refund." },
+    { "q": "How do I book?", "a": "1. You send a request. 2. We reply with a plan and price. 3. You confirm and we hold your dates. Sending a request is not a payment." },
+    { "q": "Can I cancel?", "a": "If the tour is canceled because the minimum number of travelers isn’t met, you’ll be offered a different date/experience or a full refund." },
+    { "q": "How big is the group?", "a": "This tour/activity will have a maximum of 14 travelers." }
+  ],
+  "price_from": 200,
+  "price_note": "-10%, 5+ People",
+  "start_options": ["Tirana", "Shkodra"],
+  "related_title": "Feel the mountains in another way",
+  "related": [
+    { "slug": "3-day-tour-to-komani-lake-valbona-valley-and-thethi-national-park", "title": "3 days: Komani, Valbona and Theth", "meta": "3 days · from €130" },
+    { "slug": "exploring-best-thethis-attractions-in-two-days", "title": "Theth's best sights", "meta": "2 days · from €90" },
+    { "slug": "private-4wd-day-tour-to-thethi-national-park", "title": "Private 4WD day tour to Theth", "meta": "1 day · from €45" }
+  ],
+  "full_details": true
+}
