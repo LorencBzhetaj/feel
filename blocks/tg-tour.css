@@ -32,12 +32,12 @@
 .tg-tour__lb-list figcaption{font-size:13px;font-weight:600;color:var(--fa-ink-2);margin-top:6px}
 
 /* Faktet — karta të veçanta me shirit me ngjyrë sipër */
-.tg-tour__facts{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:14px}
-.tg-tour__fact{background:var(--fa-soft);border-radius:var(--radius);border-top:5px solid var(--fa-ink);padding:16px 20px 18px}
+.tg-tour__facts{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px}
+.tg-tour__fact{background:var(--fa-soft);border-radius:var(--radius-s);border-top:4px solid var(--fa-ink);padding:9px 14px 10px}
 .tg-tour__fact--lime{border-top-color:var(--fa-lime)}.tg-tour__fact--cyan{border-top-color:var(--fa-cyan)}
 .tg-tour__fact--orange{border-top-color:var(--fa-orange)}.tg-tour__fact--yellow{border-top-color:var(--fa-yellow)}
-.tg-tour__fact span{display:block;font-size:13px;color:var(--fa-ink-2);margin:0 0 6px}
-.tg-tour__fact strong{font-size:17px;font-weight:700}
+.tg-tour__fact span{display:block;font-size:12px;line-height:1.4;color:var(--fa-ink-2);margin:0 0 2px}
+.tg-tour__fact strong{display:block;font-size:15px;line-height:1.3;font-weight:700}
 .tg-tour__note{font-size:12px;color:var(--fa-ink-2);margin:10px 0 0}
 
 /* Grila kryesore */
