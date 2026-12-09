@@ -37,7 +37,7 @@
 
 /* Bazë (tema jonë është e zhveshur: gjithçka vjen nga këtu + blloqet) */
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 90px; }
 html body { margin: 0; font-family: var(--tg-font-body); color: var(--fa-ink); background: #fff; font-size: 16px; line-height: 1.6; }
 html body h1, html body h2, html body h3, html body h4 { font-family: var(--tg-font-head); line-height: 1.2; margin: 0; }
 img { max-width: 100%; height: auto; }

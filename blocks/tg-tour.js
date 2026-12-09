@@ -34,6 +34,31 @@
       })
       .catch(function () { btn.disabled = false; btn.textContent = 'Send my request'; say('No connection. Please try again or write to us on WhatsApp.', false); });
   });
+  /* "See all photos": dialog me të gjitha fotot; klikimi te një foto e galerisë hap te ajo foto */
+  var lb = document.querySelector('.tg-tour__lb');
+  if (lb && lb.showModal) {
+    var list = lb.querySelectorAll('.tg-tour__lb-list img');
+    var open = function (src) {
+      lb.showModal(); document.documentElement.style.overflow = 'hidden';
+      var name = src ? src.split('/').pop().replace(/-\d+\.webp$/, '') : '', hit = null;
+      list.forEach(function (im) { if (!hit && name && im.getAttribute('src').indexOf('/' + name + '-') > -1) hit = im; });
+      lb.scrollTop = 0; if (hit) hit.closest('figure').scrollIntoView({ block: 'start' });
+    };
+    document.querySelector('.tg-tour__g-all').addEventListener('click', function () { open(); });
+    document.querySelectorAll('.tg-tour__gallery img').forEach(function (im) { im.addEventListener('click', function () { open(im.getAttribute('src')); }); });
+    lb.querySelector('.tg-tour__lb-x').addEventListener('click', function () { lb.close(); });
+    lb.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
+    lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+  } else { var ga = document.querySelector('.tg-tour__g-all'); if (ga) ga.hidden = true; }
+  /* karuseli "Along the way" */
+  var car = document.querySelector('.tg-tour__along'), pv = document.querySelector('.tg-tour__prev'), nx = document.querySelector('.tg-tour__next');
+  if (car && pv && nx) {
+    var step = function (dir) { var it = car.querySelector('.tg-tour__along-item'); car.scrollBy({ left: dir * (it ? it.offsetWidth + 16 : 300), behavior: 'smooth' }); };
+    var upd = function () { pv.disabled = car.scrollLeft < 4; nx.disabled = car.scrollLeft + car.clientWidth > car.scrollWidth - 4; };
+    pv.addEventListener('click', function () { step(-1); }); nx.addEventListener('click', function () { step(1); });
+    car.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); upd();
+    car.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); step(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); } });
+  }
   /* shiriti i poshtëm (celular): fshihet kur karta e kërkesës është në ekran */
   var bar = document.querySelector('.tg-tour__bar');
   if (bar && 'IntersectionObserver' in window) {

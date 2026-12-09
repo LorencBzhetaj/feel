@@ -53,25 +53,32 @@ async function build(file) {
   const side = [];
   for (const s of t.images.side) side.push(await img(id, s.src, [480, 800], '(max-width: 900px) 50vw, 30vw', s.alt, 'tg-tour__g-side', true));
   const along = [];
-  for (const a of t.along) along.push(`<figure class="tg-tour__along-item">${await img(id, a.src, [480, 800], '(max-width: 600px) 70vw, (max-width: 900px) 34vw, 220px', a.alt, '', false)}<figcaption>${esc(a.cap)}</figcaption></figure>`);
+  for (const a of t.along) along.push(`<figure class="tg-tour__along-item">${await img(id, a.src, [480, 800], '(max-width: 600px) 78vw, 300px', a.alt, '', false)}<figcaption>${esc(a.cap)}</figcaption></figure>`);
+  /* të gjitha fotot e turit për "See all photos" (pa dublikata) */
+  const all = [], seen = new Set();
+  for (const p of [t.images.hero, ...t.images.side, ...t.along, ...(t.gallery_extra || [])]) {
+    if (seen.has(p.src)) continue; seen.add(p.src);
+    all.push(`<figure>${await img(id, p.src, [800, 1200], '(max-width: 900px) 100vw, 860px', p.alt, '', false)}${p.cap ? `<figcaption>${esc(p.cap)}</figcaption>` : ''}</figure>`);
+  }
+  const rel = [];
+  for (const r of t.related) rel.push(`<a class="tg-tour__rel" href="/tour/${esc(r.slug)}/">${r.img ? await img(id, r.img, [480, 800], '(max-width: 900px) 100vw, 380px', r.alt || '', 'tg-tour__rel-img', false) : ''}<span class="tg-tour__rel-b"><strong>${esc(r.title)}</strong><span>${esc(r.meta)}</span></span></a>`);
   const dayColors = ['cyan', 'lime', 'orange', 'yellow'];
   const days = t.days.map((d, i) => {
     const o = raw.days[d.old];
     return `<li class="tg-tour__day">
-        <div class="tg-tour__day-n tg-tour__day-n--${dayColors[i % 4]}"><small>Day</small>${i + 1}</div>
+        <div class="tg-tour__day-n tg-tour__day-n--${dayColors[i % 4]}" aria-hidden="true"><small>Day</small>${i + 1}</div>
         <div class="tg-tour__day-b">
-          <h3>${esc(d.title)}</h3>
+          <h3><span class="fa-vh">Day ${i + 1}: </span>${esc(d.title)}</h3>
           <p>${esc(d.summary)}</p>
-          <p class="tg-tour__night">${esc(d.night)}</p>
+          <p class="tg-tour__night"><span aria-hidden="true">☾</span> ${esc(d.night)}</p>
           ${o ? `<details class="tg-tour__more"><summary>Full details of day ${i + 1}</summary><div class="tg-tour__more-b"><p><strong>${esc(o.head.trim())}: ${esc(o.title.trim())}</strong></p>${cleanOld(o.content)}</div></details>` : ''}
         </div>
       </li>`;
   }).join('\n      ');
   const li = a => a.map(x => `<li>${esc(x)}</li>`).join('');
   const facts = t.facts.map((f, i) => `<div class="tg-tour__fact tg-tour__fact--${['lime', 'cyan', 'orange', 'yellow', 'ink'][i % 5]}"><span>${esc(f.k)}</span><strong>${esc(f.v)}</strong></div>`).join('');
-  const good = t.good.map(g => `<div class="tg-tour__q"><h3>${esc(g.q)}</h3><p>${esc(g.a)}</p></div>`).join('');
-  const related = t.related.map(r => `<a class="tg-tour__rel" href="/tour/${esc(r.slug)}/"><strong>${esc(r.title)}</strong><span>${esc(r.meta)}</span></a>`).join('');
-  const opts = t.start_options.map(o => `<option>${esc(o)}</option>`).join('');
+  const good = t.good.map((g, i) => `<details class="tg-tour__q"${i === 0 ? ' open' : ''}><summary><h3>${esc(g.q)}</h3></summary><p>${esc(g.a)}</p></details>`).join('');
+    const opts = t.start_options.map(o => `<option>${esc(o)}</option>`).join('');
   const full = t.full_details ? `
     <section class="tg-tour__sec" aria-labelledby="tg-tour-full">
       <details class="tg-tour__full">
@@ -91,12 +98,18 @@ async function build(file) {
 <div class="tg-tour" data-seo-title="${esc(t.seo.title)}" data-seo-desc="${esc(t.seo.desc)}" data-seo-type="TouristTrip" data-price-from="${t.price_from}">
   <div class="fa-wrap">
     <nav class="tg-tour__crumbs" aria-label="Breadcrumb"><a href="/tours/">Tours</a> / <span>${esc(t.feel_label)}</span></nav>
+    <p class="tg-tour__kicker">${esc(t.feel_label)}</p>
     <h1>${esc(t.title)}</h1>
     <p class="tg-tour__lead">${esc(t.lead)}</p>
     <div class="tg-tour__gallery">
       ${hero}
       <div class="tg-tour__g-col">${side.join('')}</div>
+      <button class="tg-tour__g-all" type="button" aria-haspopup="dialog">See all ${all.length} photos</button>
     </div>
+    <dialog class="tg-tour__lb" aria-label="All photos of this tour">
+      <div class="tg-tour__lb-top"><strong>${all.length} photos</strong><button class="tg-tour__lb-x" type="button" aria-label="Close">×</button></div>
+      <div class="tg-tour__lb-list">${all.join('')}</div>
+    </dialog>
     <div class="tg-tour__facts">${facts}</div>
     <p class="tg-tour__note">${esc(t.facts_note)}</p>
 
@@ -118,8 +131,8 @@ async function build(file) {
         </section>
 
         <section class="tg-tour__sec" aria-labelledby="tg-tour-along">
-          <h2 id="tg-tour-along">Along the way</h2>
-          <div class="tg-tour__along">${along.join('')}</div>
+          <div class="tg-tour__sec-head"><h2 id="tg-tour-along">Along the way</h2><span class="tg-tour__nav"><button type="button" class="tg-tour__prev" aria-label="Previous photos">‹</button><button type="button" class="tg-tour__next" aria-label="Next photos">›</button></span></div>
+          <div class="tg-tour__along" tabindex="0" aria-label="Photos along the way">${along.join('')}</div>
         </section>
 
         <section class="tg-tour__sec" aria-labelledby="tg-tour-pay">
@@ -164,7 +177,7 @@ ${full}
   <section class="tg-tour__related" aria-labelledby="tg-tour-rel">
     <div class="fa-wrap">
       <h2 id="tg-tour-rel">${esc(t.related_title)}</h2>
-      <div class="tg-tour__rels">${related}</div>
+      <div class="tg-tour__rels">${rel.join('')}</div>
     </div>
   </section>
 

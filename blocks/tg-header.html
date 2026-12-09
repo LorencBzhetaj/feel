@@ -1,14 +1,15 @@
 <!-- Header global (template: Tours · Destinations · Feel Guide · Our family · For creators · WhatsApp us). URL absolute nga rrënja. -->
 <style>
-.tg-head{position:relative;z-index:50;background:#fff}
+.tg-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);transition:box-shadow .25s}
+.tg-head.is-scrolled{box-shadow:0 1px 0 var(--fa-line),0 8px 30px -12px rgba(0,0,0,.12)}
 .tg-head__bar{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:var(--wrap,1180px);margin:0 auto;padding:14px 24px}
 .tg-head__logo{display:block;line-height:0;flex:0 0 auto}
 .tg-head__logo img{width:150px;height:auto}
-.tg-head__nav{display:flex;align-items:center;gap:26px}
-.tg-head__nav a{font-size:13px;font-weight:600;color:var(--fa-ink);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.tg-head__nav{display:flex;align-items:center;gap:30px}
+.tg-head__nav a{font-size:14px;font-weight:600;color:var(--fa-ink);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s}
 .tg-head__nav a:hover,.tg-head__nav a[aria-current="page"]{border-bottom-color:var(--fa-yellow)}
-.tg-head__nav .tg-head__wa{padding:9px 16px;border-radius:10px;background:var(--fa-ink);color:#fff;border:0}
-.tg-head__nav .tg-head__wa:hover{background:#000}
+.tg-head__nav .tg-head__wa{padding:11px 20px;border-radius:999px;background:var(--fa-ink);color:#fff;border:0;transition:background .2s,transform .15s}
+.tg-head__nav .tg-head__wa:hover{background:#000;transform:translateY(-1px)}
 .tg-head__burger{display:none;width:44px;height:44px;border:0;border-radius:10px;background:var(--fa-soft);cursor:pointer;align-items:center;justify-content:center}
 .tg-head__burger span,.tg-head__burger span::before,.tg-head__burger span::after{display:block;width:18px;height:2px;background:var(--fa-ink);position:relative;content:""}
 .tg-head__burger span::before{position:absolute;top:-6px}.tg-head__burger span::after{position:absolute;top:6px}
@@ -53,5 +54,6 @@
 var path=location.pathname.replace(/\/+$/,'/');h.querySelectorAll('.tg-head__nav a').forEach(function(a){var u=a.getAttribute('href');if(u.charAt(0)==='/'&&u!=='/'&&path.indexOf(u)===0)a.setAttribute('aria-current','page')});
 if(path.indexOf('/tour/')===0){var x=h.querySelector('.tg-head__nav a[href="/tours/"]');if(x)x.setAttribute('aria-current','page')}
 b.addEventListener('click',function(){if(!p.childElementCount)p.appendChild(t.content.cloneNode(true));var o=p.classList.toggle('is-open');b.setAttribute('aria-expanded',o?'true':'false')});
+var sc=function(){h.classList.toggle('is-scrolled',window.scrollY>8)};window.addEventListener('scroll',sc,{passive:true});sc();
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&p.classList.contains('is-open')){p.classList.remove('is-open');b.setAttribute('aria-expanded','false');b.focus()}});})();
 </script>
