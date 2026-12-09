@@ -31,15 +31,13 @@
 .tg-tour__lb-list img{display:block;width:100%;height:auto;border-radius:var(--radius-s)}
 .tg-tour__lb-list figcaption{font-size:13px;font-weight:600;color:var(--fa-ink-2);margin-top:6px}
 
-/* Faktet */
-.tg-tour__facts{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:18px;border:1px solid var(--fa-line);border-radius:var(--radius);overflow:hidden;background:#fff}
-.tg-tour__fact{position:relative;padding:16px 18px 16px 20px;border-left:1px solid var(--fa-line)}
-.tg-tour__fact:first-child{border-left:0}
-.tg-tour__fact::before{content:"";position:absolute;left:20px;top:0;width:28px;height:4px;border-radius:0 0 4px 4px;background:var(--fa-ink)}
-.tg-tour__fact--lime::before{background:var(--fa-lime)}.tg-tour__fact--cyan::before{background:var(--fa-cyan)}
-.tg-tour__fact--orange::before{background:var(--fa-orange)}.tg-tour__fact--yellow::before{background:var(--fa-yellow)}
-.tg-tour__fact span{display:block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--fa-ink-2);margin:4px 0 4px}
-.tg-tour__fact strong{font-size:16px;font-weight:700}
+/* Faktet — karta të veçanta me shirit me ngjyrë sipër */
+.tg-tour__facts{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:14px}
+.tg-tour__fact{background:var(--fa-soft);border-radius:var(--radius);border-top:5px solid var(--fa-ink);padding:16px 20px 18px}
+.tg-tour__fact--lime{border-top-color:var(--fa-lime)}.tg-tour__fact--cyan{border-top-color:var(--fa-cyan)}
+.tg-tour__fact--orange{border-top-color:var(--fa-orange)}.tg-tour__fact--yellow{border-top-color:var(--fa-yellow)}
+.tg-tour__fact span{display:block;font-size:13px;color:var(--fa-ink-2);margin:0 0 6px}
+.tg-tour__fact strong{font-size:17px;font-weight:700}
 .tg-tour__note{font-size:12px;color:var(--fa-ink-2);margin:10px 0 0}
 
 /* Grila kryesore */
@@ -142,8 +140,6 @@
 @media (max-width:1100px){
  .tg-tour__grid{grid-template-columns:minmax(0,1fr) 310px;gap:36px}
  .tg-tour__facts{grid-template-columns:repeat(3,1fr)}
- .tg-tour__fact:nth-child(4){border-left:0}
- .tg-tour__fact:nth-child(n+4){border-top:1px solid var(--fa-line)}
 }
 @media (max-width:900px){
  .tg-tour__gallery{grid-template-columns:1fr;height:auto;gap:8px}
@@ -154,9 +150,6 @@
  .tg-tour__g-col img:last-child{border-radius:0 0 var(--radius) 0}
  .tg-tour__g-all{right:12px;bottom:12px;padding:9px 14px;font-size:12px}
  .tg-tour__facts{grid-template-columns:repeat(2,1fr)}
- .tg-tour__fact{border-left:1px solid var(--fa-line) !important;border-top:1px solid var(--fa-line)}
- .tg-tour__fact:nth-child(odd){border-left:0 !important}
- .tg-tour__fact:nth-child(-n+2){border-top:0}
  .tg-tour__grid{grid-template-columns:minmax(0,1fr);margin-top:40px}
  .tg-tour__side{position:static}
  .tg-tour__sec{margin-bottom:48px}
@@ -173,7 +166,7 @@
 @media (max-width:560px){
  .tg-tour__fit,.tg-tour__pay{grid-template-columns:1fr}
  .tg-tour__fit>div,.tg-tour__pay>div{padding:20px}
- .tg-tour__facts .tg-tour__fact:last-child{grid-column:1/-1;border-left:0 !important}
+ .tg-tour__facts .tg-tour__fact:last-child{grid-column:1/-1}
  .tg-tour__day{gap:16px}
  .tg-tour__day-n{flex-basis:46px;height:46px;font-size:18px}
  .tg-tour__day::before{left:22px;top:50px}
