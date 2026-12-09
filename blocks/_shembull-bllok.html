@@ -1,0 +1,40 @@
+<!--
+  SHEMBULL BLLOKU (fshi këtë koment ose lëre: komentet HTML s'dalin në faqen publike).
+  Skedari: <emri>.html  -> uploads/tg-blocks/<emri>.html  -> Divi Code / Fullwidth Code: [tg_block file="<emri>"], padding 0.
+  Faqja: /shembull/faqja/   (depth 2 -> lidhjet/fotot e brendshme fillojnë me ../../)
+  Burimi i tekstit: <URL e faqes origjinale>  — zero humbje: node tools/zero-loss.js <URL> <emri>
+-->
+<style>
+.tg-ex{--ink:var(--tg-text,#1E2329);--ink-soft:var(--tg-text-2,#5E6873);font-family:var(--tg-font-body,system-ui,sans-serif);color:var(--ink);line-height:1.65}
+.tg-ex *{box-sizing:border-box}
+.tg-ex ul,.tg-ex li{list-style:none !important;margin:0;padding:0}
+.tg-ex a{color:var(--tg-primary,#1F3A5F) !important;font-style:normal !important}
+.tg-ex__hero{position:relative;min-height:420px;display:flex;align-items:flex-end;color:#fff;background:var(--tg-dark,#14253D)}
+.tg-ex__hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tg-ex__hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.55))}
+.tg-ex__hero-in{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:48px 24px;width:100%}
+.tg-ex__crumbs{font-size:13px;margin-bottom:10px}
+.tg-ex__crumbs a{color:#fff !important;opacity:.85}
+.tg-ex h1{font-family:var(--tg-font-head,system-ui,sans-serif);font-size:clamp(30px,5vw,52px);line-height:1.1;margin:0 0 12px;color:#fff}
+.tg-ex__lead{font-size:18px;max-width:720px;margin:0;color:#fff}
+.tg-ex__body{max-width:880px;margin:0 auto;padding:56px 24px}
+.tg-ex__body h2{font-family:var(--tg-font-head,system-ui,sans-serif);font-size:28px;margin:32px 0 12px}
+.tg-ex__btn{display:inline-block;padding:14px 26px;border-radius:999px;background:var(--tg-primary,#1F3A5F);color:#fff !important;font-weight:600;text-decoration:none}
+@media (max-width:640px){.tg-ex__hero{min-height:340px}.tg-ex__body{padding:40px 18px}}
+</style>
+<div class="tg-ex" data-seo-title="" data-seo-desc="">
+  <section class="tg-ex__hero">
+    <img class="tg-ex__hero-img" src="../../wp-content/uploads/2026/01/foto-hero.jpg" alt="Përshkrimi i asaj që shihet në foto">
+    <div class="tg-ex__hero-in">
+      <nav class="tg-ex__crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../">Seksioni</a></nav>
+      <h1>Titulli origjinal i faqes</h1>
+      <p class="tg-ex__lead">Fjalia hyrëse e origjinalit (bëhet meta description kur s'ka data-seo-desc).</p>
+    </div>
+  </section>
+  <div class="tg-ex__body">
+    <p>Teksti i origjinalit, verbatim.</p>
+    <h2>Nëntitull i origjinalit</h2>
+    <ul><li>Çdo pikë e listës origjinale (10 pika origjinal = 10 pika këtu).</li></ul>
+    <p><a class="tg-ex__btn" href="../../contact/">Lidhje vetëm aty ku ekziston te origjinali</a></p>
+  </div>
+</div>
