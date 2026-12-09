@@ -148,7 +148,8 @@
  .tg-tour__g-col img{aspect-ratio:4/3}
  .tg-tour__g-col img:first-child{border-radius:0 0 0 var(--radius)}
  .tg-tour__g-col img:last-child{border-radius:0 0 var(--radius) 0}
- .tg-tour__g-all{right:12px;bottom:12px;padding:9px 14px;font-size:12px}
+ .tg-tour__g-all{right:10px;bottom:10px;gap:6px;padding:6px 11px;font-size:11px;box-shadow:0 4px 12px rgba(0,0,0,.16)}
+ .tg-tour__g-all::before{width:10px;height:10px;background-size:4px 4px}
  .tg-tour__facts{grid-template-columns:repeat(2,1fr)}
  .tg-tour__grid{grid-template-columns:minmax(0,1fr);margin-top:40px}
  .tg-tour__side{position:static}
