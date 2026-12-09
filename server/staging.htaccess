@@ -1,0 +1,13 @@
+# Feel Albania staging: mbrojtje me fjalekalim + noindex (hiqet ne lancim)
+AuthType Basic
+AuthName "Feel Albania Staging"
+AuthUserFile /usr/www/users/df7uvy/feelalbania-staging/.htpasswd
+Require valid-user
+
+<IfModule mod_headers.c>
+Header always set X-Robots-Tag "noindex, nofollow"
+</IfModule>
+
+<Files ".htpasswd">
+Require all denied
+</Files>

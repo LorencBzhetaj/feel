@@ -5,3 +5,4 @@ tools/qa-mobile/
 *.zip
 .env
 _ftp-upload/
+_private/
