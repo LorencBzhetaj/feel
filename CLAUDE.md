@@ -35,7 +35,9 @@ Të matura nga pikselët e PDF-ve: bg #ffffff · kartat #f6f6f4 · vend-mbajtës
 - 2026-12-09 — Kontaktet nga template-i miratohen: WhatsApp/Viber +355 68 338 8205, tel +355 69 556 7089, adresa Rruga Lord Bajron, Tirana 1025. Rrjetet sociale = ato të sitit të vjetër.
 - 2026-12-09 — Kërkesat e formularit shkojnë (për momentin) te email-i i sitit të vjetër: info@feel-albania.com. Te staging dërgohen te adresa prove (vendos përdoruesi), jo te info@.
 - 2026-12-09 — Redaktimi i tureve: me JSON nga sesioni (përdoruesi s'kërkoi editim te wp-admin; shtohet më vonë nëse kërkohet).
+- 2026-12-10 — **Çmimi i turit**: faqja tregon "from €X"; sapo vizitori prek formularin, del totali sipas personave + për person (cfg/cmimet.json, totale grupi nga siti i vjetër). null ose mungesë = "We will send you the price". Çmimi i shfaqur shkon te kërkesa dhe te WhatsApp.
 
 ## Gjendja
-Faza 3: piloti 1 (tour 6457) u miratua 2026-12-09; të 22 turet janë në staging (postet ID 5, 7–27). Pyetjet për klientin: TURET-PER-KLIENTIN.md + PILOTI-1-TURI.md. Hapi tjetër: piloti 2 = destinacioni Theth.
+Faza 3: piloti 1 (tour 6457) u miratua 2026-12-09; të 22 turet janë në staging (postet ID 5, 7–27). Pyetjet për klientin: TURET-PER-KLIENTIN.md + PILOTI-1-TURI.md. Piloti 2 (/destinations/theth/, ID 30) dhe lista /tours/ (ID 28) janë në staging, presin miratimin; /destinations/ (ID 29) është draft. Pastaj: destinacionet e tjera, Home, Feel Guide, Our family, For creators, Contact.
+Faqet: cfg/dest/*.json + tools/lib/card.js → node tools/gen-pages.js; faqe e re WP: cfg/faqet.json + tools/inv/pages-create.php. Përmbajtja e vjetër e posteve/faqeve: burimi/posts-all.json.
 Rrjedha e tureve: tools/inv/tour-cfg.js (cfg nga burimi/tours-all.json; alt-et te cfg/foto-alt.json) → tools/gen-tours.js → tools/tours-check.js → bash tools/deploy-blocks.sh. QA lokale: bash tools/render-local.sh <url...> + preview-staging-render (një lidhje SSH; shumë lidhje radhazi bllokojnë portin 222).

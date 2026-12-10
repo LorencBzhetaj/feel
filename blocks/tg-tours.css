@@ -1,0 +1,30 @@
+/* Lista e tureve (template "Të gjitha turet") */
+.tg-tours{color:var(--fa-ink);font-size:15px}
+.tg-tours .fa-hero>img{object-position:20% 50%}
+.tg-tours__filter{display:grid;gap:14px;margin:30px 0 0}
+.tg-tours__filter[hidden]{display:none}
+.tg-tours__row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px}
+.tg-tours__grp{display:flex;flex-wrap:wrap;align-items:center;gap:8px;border:0;margin:0;padding:0;min-width:0}
+.tg-tours__grp legend{float:left;padding:0;margin-right:6px;font-size:15px;font-weight:700}
+.tg-tours__b{min-height:44px;padding:9px 18px;border-radius:999px;border:2px solid var(--fa-ink);background:#fff;font-size:14px;font-weight:700;cursor:pointer;transition:background .2s,box-shadow .2s}
+.tg-tours__b:hover{background:var(--fa-soft)}
+.tg-tours__b[data-c]{border-color:transparent;background:var(--c)}
+.tg-tours__b[data-c]:hover{box-shadow:inset 0 0 0 99px rgba(255,255,255,.25)}
+.tg-tours__b[aria-pressed=true]{background:var(--fa-ink);border-color:var(--fa-ink);color:#fff}
+.tg-tours__b[data-c][aria-pressed=true]{background:var(--c);color:var(--fa-ink);border-color:var(--fa-ink)}
+.tg-tours__n{display:flex;align-items:center;gap:14px;margin:20px 0 16px;font-size:14px;color:var(--fa-ink-2)}
+.tg-tours__clear{border:0;background:none;padding:6px 0;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.tg-tours__clear[hidden],.tg-tours__none[hidden]{display:none}
+.tg-tours__none{margin:0;padding:34px 28px;border-radius:18px;background:var(--fa-soft);font-size:16px}
+.tg-tours__none a{font-weight:700}
+.tg-tours__own{margin-top:72px;background:var(--fa-soft);padding:56px 0}
+.tg-tours__own .fa-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:center}
+.tg-tours__own img{display:block;width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;border-radius:20px}
+.tg-tours__own p{margin:12px 0 22px;font-size:16px;line-height:1.65;color:var(--fa-ink-2)}
+.tg-tours__own .fa-btn{min-height:50px;padding:13px 26px;font-size:15px;border-radius:12px}
+@media (max-width:760px){
+ .tg-tours .fa-hero>img{object-position:39% 50%}
+ .tg-tours__own .fa-wrap{grid-template-columns:minmax(0,1fr)}
+ .tg-tours__grp legend{float:none;width:100%;margin:0 0 8px}
+ .tg-tours__own{margin-top:52px;padding:40px 0}
+}

@@ -75,3 +75,39 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .tg-listing-more a { font-weight: 600; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* Hero me kartë (destinacionet, lista e tureve, faqet) */
+.fa-hero { position: relative; margin-top: 12px; border-radius: 24px; overflow: hidden; background: var(--fa-line); }
+.fa-hero > img { display: block; width: 100%; height: clamp(320px, 38vw, 460px); object-fit: cover; }
+.fa-hero__card { position: absolute; left: 22px; bottom: 22px; width: min(410px, calc(100% - 44px)); background: #fff; border-radius: 18px; padding: 22px 26px 24px; box-shadow: 0 24px 50px -24px rgba(0, 0, 0, .45); }
+.fa-hero__card::before { content: ""; display: block; width: 56px; height: 4px; border-radius: 4px; background: var(--fa-accent, var(--fa-orange)); margin-bottom: 14px; }
+.fa-hero__k { margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--fa-ink-2); }
+.fa-hero__card h1 { font-size: clamp(30px, 3.6vw, 42px); font-weight: 800; letter-spacing: -.025em; line-height: 1.08; }
+.fa-hero__card h1 + p { margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: var(--fa-ink-2); }
+.fa-h2 { font-size: clamp(24px, 2.4vw, 30px) !important; font-weight: 800; letter-spacing: -.02em; }
+
+/* Karta e turit (lista, destinacionet, home) */
+.fa-tcards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.fa-tcard { position: relative; display: flex; flex-direction: column; background: #fff; border-radius: 18px; overflow: hidden; box-shadow: 0 1px 0 var(--fa-line), 0 10px 30px -14px rgba(0, 0, 0, .18); transition: transform .3s, box-shadow .3s; }
+.fa-tcard[hidden] { display: none; }
+.fa-tcard__ph { position: relative; overflow: hidden; aspect-ratio: 3 / 2; background: var(--fa-line); }
+.fa-tcard__ph img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+.fa-tcard__ph .fa-pill { position: absolute; left: 14px; bottom: 14px; padding: 6px 12px; border-radius: 8px; font-size: 12px; }
+.fa-tcard__b { display: flex; flex-direction: column; flex: 1; padding: 18px 20px 20px; }
+.fa-tcard__b h2, .fa-tcard__b h3 { font-size: 18px; font-weight: 700; line-height: 1.3; }
+.fa-tcard__b a { text-decoration: none; }
+.fa-tcard__b a::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 18px; }
+.fa-tcard__b a:focus-visible { outline: 0; }
+.fa-tcard:focus-within { outline: 3px solid var(--fa-cyan); outline-offset: 2px; }
+.fa-tcard__b p { margin: 8px 0 18px; font-size: 14px; line-height: 1.5; color: var(--fa-ink-2); }
+.fa-tcard__f { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; }
+.fa-tcard__f strong { font-size: 18px; font-weight: 800; }
+.fa-tcard__f .fa-btn { min-height: 40px; padding: 8px 16px; }
+@media (hover: hover) { .fa-tcard:hover { transform: translateY(-4px); box-shadow: 0 24px 46px -18px rgba(0, 0, 0, .28); } .fa-tcard:hover img { transform: scale(1.04); } .fa-tcard:hover .fa-btn { background: var(--fa-yellow); color: var(--fa-ink); } }
+@media (max-width: 960px) { .fa-tcards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .fa-tcards { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .fa-hero { overflow: visible; background: none; }
+  .fa-hero > img { height: 280px; border-radius: 20px; }
+  .fa-hero__card { position: relative; left: auto; bottom: auto; width: calc(100% - 28px); margin: -56px auto 0; padding: 20px 22px 22px; }
+}

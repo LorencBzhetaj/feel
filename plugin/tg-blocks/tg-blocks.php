@@ -80,6 +80,14 @@ function tg_block_shortcode( $atts ) {
 }
 add_shortcode( 'tg_block', 'tg_block_shortcode' );
 
+/* CSS/JS e blloqeve me ?v=<koha e skedarit>: shfletuesi s'mban version të vjetër pas një vendosjeje */
+add_filter( 'tg_block_html', function ( $html ) {
+	return preg_replace_callback( '#((?:href|src)="/wp-content/uploads/tg-blocks/)([a-z0-9\-]+\.(?:css|js))"#', function ( $m ) {
+		$f = wp_upload_dir()['basedir'] . '/tg-blocks/' . $m[2];
+		return $m[1] . $m[2] . ( file_exists( $f ) ? '?v=' . filemtime( $f ) : '' ) . '"';
+	}, $html );
+} );
+
 /* excerpt në memorie për postet me bllok (modulet Blog të Divi shfaqnin "[tg_block…") */
 function tg_block_fill_excerpt( $post ) {
 	if ( is_admin() || ! ( $post instanceof WP_Post ) || $post->post_excerpt !== '' ) { return; }

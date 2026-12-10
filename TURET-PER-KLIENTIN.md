@@ -4,11 +4,15 @@ Të 22 turet janë te https://staging.feelalbania.com/tour/... me slug-et e vjet
 
 ## Për të gjitha turet
 - **Niveli** (Easy / Moderate / Demanding) dhe **sezoni**: s'janë te siti i vjetër, ndaj s'shfaqen.
-- **Çmimet**: shih tabelën më poshtë. Faqet e reja tregojnë vetëm "from €X".
+- **Çmimet**: formulari tregon totalin sipas personave nga tabela më poshtë (2026-12-10). Kontrolloji: ndryshohen te cfg/cmimet.json.
 
-## Çmimet sipas grupit (NUK shfaqen ende te faqet e reja)
+## Çmimet sipas grupit (shfaqen te formulari)
 Siti i vjetër ka totalin për grupin. "from €X" është afërsisht çmimi për person në grup të madh, ndaj një çift paguan shumë më tepër se 2 × "from".
-Për t'u kontrolluar: 6138 ka "2 Persons=2" (gabim shtypi); te 6572, 8837 dhe disa të tjerë totali bie kur shtohen persona.
+Për t'u kontrolluar:
+- 6572, 5 persona: tabela ka €475, kurse 4 persona paguajnë €600 dhe 6 paguajnë €715. Nuk shfaqet; faqja thotë "We will send you the price".
+- 6444 s'ka tabelë; 6478 s'ka çmim për 1 dhe 2 persona.
+- 8837: 7 persona (€595) paguajnë më pak se 6 (€780). Shfaqet si te siti i vjetër.
+- Etiketat si "-10%, 4+ People": a zbritet nga totali i tabelës, apo tabela e ka brenda? Te siti i vjetër totali dilte pa zbritje.
 
 | Turi | "from" | 1 person | 2 persona | Tabela e vjetër (total, €) |
 |---|---|---|---|---|
@@ -56,3 +60,8 @@ Për t'u kontrolluar: 6138 ka "2 Persons=2" (gabim shtypi); te 6572, 8837 dhe di
 - Te faktet u drejtuan vetëm "Komani Lage" dhe "Podgorca". Gabimet e tjera të teksteve të vjetra mbetën si ishin.
 - Përshkrimet SEO mbi 165 shkronja u shkurtuan te një fjali ose fjalë e plotë.
 - Etiketat "Stop at:" / "Pass By:" u zëvendësuan nga rrathët "Stop 1, 2, 3".
+
+## Faqja e Thethit (/destinations/theth/)
+- "About 2.5 hours by car" nga Shkodra vjen nga turet e vjetra; a është ende e saktë?
+- "May to October" ishte [CONFIRM] te template-i.
+- Filtri "Nature" te /tours/ përfshin edhe turet që siti i vjetër i kishte te "National Parks".

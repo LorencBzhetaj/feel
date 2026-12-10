@@ -1,0 +1,5 @@
+[
+  { "path": "/tours/", "title": "Tours in Albania", "block": "tours" },
+  { "path": "/destinations/", "title": "Destinations", "status": "draft" },
+  { "path": "/destinations/theth/", "title": "Theth", "block": "dest-theth" }
+]

@@ -1,0 +1,45 @@
+/* Faqja e destinacionit (template "Destinacioni Theth"). E përbashkët për të gjitha destinacionet. */
+.tg-dest{color:var(--fa-ink);font-size:15px;overflow-wrap:break-word}
+.tg-dest__crumbs{font-size:12px;font-weight:600;color:var(--fa-ink-2);margin:18px 0 0}
+.tg-dest__crumbs a{color:var(--fa-ink-2);text-decoration:none;border-bottom:1px solid currentColor}
+.tg-dest__crumbs a:hover{color:var(--fa-ink)}
+.tg-dest__why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:center;margin:44px 0 0}
+.tg-dest__why p{margin:14px 0 0;font-size:16px;line-height:1.7;color:var(--fa-ink-2)}
+.tg-dest__more{display:inline-block;margin-top:18px;font-weight:700;text-underline-offset:4px;text-decoration-thickness:2px;text-decoration-color:var(--fa-orange)}
+.tg-dest__facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tg-dest__fact{background:var(--fa-soft);border-radius:var(--radius-s);border-top:4px solid var(--fa-lime);padding:14px 18px 16px}
+.tg-dest__fact:nth-child(2){border-top-color:var(--fa-cyan)}.tg-dest__fact:nth-child(3){border-top-color:var(--fa-orange)}.tg-dest__fact:nth-child(4){border-top-color:var(--fa-yellow)}
+.tg-dest__fact span{display:block;font-size:12px;color:var(--fa-ink-2);margin-bottom:2px}
+.tg-dest__fact strong{display:block;font-size:16px;line-height:1.35}
+.tg-dest .tg-dest__note{grid-column:1/-1;margin:0;font-size:12px}
+.tg-dest__sec{margin:64px 0 0}
+.tg-dest__sec .fa-h2{margin:0 0 22px}
+.tg-dest__feel{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.tg-dest__tile{position:relative;margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:var(--fa-line)}
+.tg-dest__tile img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.tg-dest__tile figcaption{position:absolute;left:10px;right:10px;bottom:10px;display:flex}
+.tg-dest__tile .fa-pill{padding:7px 11px;border-radius:9px;font-size:12px;line-height:1.3}
+.tg-dest__banner{position:relative;border-radius:24px;overflow:hidden;background:var(--fa-line)}
+.tg-dest__banner img{display:block;width:100%;height:clamp(260px,28vw,360px);object-fit:cover;object-position:50% 62%}
+.tg-dest__banner div{position:absolute;right:22px;bottom:22px;max-width:calc(100% - 44px);background:#fff;border-radius:16px;padding:18px 24px 20px;box-shadow:0 24px 50px -24px rgba(0,0,0,.45)}
+.tg-dest__banner h2{font-family:var(--tg-font-hand);font-weight:400;font-size:clamp(24px,2.4vw,30px)}
+.tg-dest__banner p{margin:6px 0 0;font-size:14px;color:var(--fa-ink-2)}
+.tg-dest__cta{margin-top:72px;background:var(--fa-yellow);text-align:center;padding:52px 0 56px}
+.tg-dest__cta h2{margin:0 0 20px}
+.tg-dest__cta .fa-btn{min-height:52px;padding:14px 28px;font-size:15px;border-radius:12px}
+@media (hover:hover){.tg-dest__tile:hover img{transform:scale(1.05)}}
+@media (max-width:960px){
+ .tg-dest__why{grid-template-columns:minmax(0,1fr)}
+ .tg-dest__feel{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:640px){
+ .tg-dest__why{margin-top:28px}.tg-dest__sec{margin-top:48px}
+ .tg-dest__feel{grid-template-columns:repeat(6,62vw);overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 8px;scrollbar-width:none}
+ .tg-dest__feel::-webkit-scrollbar{display:none}
+ .tg-dest__tile{scroll-snap-align:center}
+ .tg-dest__tile .fa-pill{font-size:13px}
+ .tg-dest__banner{overflow:visible;background:none}
+ .tg-dest__banner img{height:220px;border-radius:20px}
+ .tg-dest__banner div{position:relative;right:auto;bottom:auto;max-width:none;margin:-40px 14px 0}
+ .tg-dest__cta{margin-top:52px}
+}
