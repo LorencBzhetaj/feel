@@ -1,0 +1,56 @@
+{
+  "_burimi": "Posti i vjetër 8283",
+  "slug": "gjipe",
+  "name": "Gjipe",
+  "kicker": "Destination · Ionian coast",
+  "title": "Feel Gjipe",
+  "lead": "A white beach at the end of a canyon, between two cliffs.",
+  "accent": "cyan",
+  "seo": {
+    "title": "Gjipe Beach and Canyon, Albania - Feel Albania",
+    "desc": "Feel Gjipe, a quiet beach at the mouth of a canyon near Dhërmi, on the Albanian Riviera. How to get there and what to expect."
+  },
+  "hero": {
+    "src": "burimi/img-dest/2019/07/Gjipe-Beach-South-Albania..jpg",
+    "alt": "Gjipe beach and its blue water between two green cliffs, from above"
+  },
+  "why_title": "Why Gjipe stays quiet",
+  "why": [
+    "White stone, blue water and caves that give shade. There is little else here, and that is why people love it.",
+    "Behind the beach the canyon goes a few hundred metres into the mountain. Bring water and take your time."
+  ],
+  "facts": [
+    {
+      "k": "Where",
+      "v": "Near Dhërmi"
+    },
+    {
+      "k": "Easiest way",
+      "v": "By boat"
+    },
+    {
+      "k": "Behind the beach",
+      "v": "The Gjipe canyon"
+    },
+    {
+      "k": "Good for",
+      "v": "Swimming, quiet, photos"
+    }
+  ],
+  "banner": {
+    "src": "burimi/img-dest/2019/07/Gjipe-Bay.jpg",
+    "alt": "The Gjipe canyon opening to the beach and the sea, from above",
+    "hand": "Where the canyon meets the sea",
+    "text": "Two cliffs, one beach."
+  },
+  "tours_note": "We have no fixed tour to Gjipe yet. Tell us your dates and we will build one around you.",
+  "tours_title": "Also in the south",
+  "tours": [
+    9114
+  ],
+  "cta": "Ask us about Gjipe",
+  "card": [
+    "water",
+    "Gjipe"
+  ]
+}

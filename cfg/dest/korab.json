@@ -1,0 +1,88 @@
+{
+  "_burimi": "Turi i vjetër 8763",
+  "slug": "korab",
+  "name": "Mount Korab",
+  "kicker": "Destination · Northeastern Albania",
+  "title": "Feel Mount Korab",
+  "lead": "The highest point of Albania, green pastures and shepherds who stay all summer.",
+  "accent": "orange",
+  "seo": {
+    "title": "Mount Korab, Albania: Hike to the Highest Peak - Feel Albania",
+    "desc": "Feel Mount Korab, 2,764 m, the highest peak of Albania. The road to Radomira, the trail, the shepherds and the two-day tour from Tirana or Shkodra."
+  },
+  "hero": {
+    "src": "burimi/img-8763/2020_02_Korabi-Mountain.jpg",
+    "alt": "Snowy peaks above a green valley on Mount Korab"
+  },
+  "why_title": "Why climb Korab",
+  "why": [
+    "The trail starts near Radomira, a village of small guesthouses. It goes through woods and wide pastures before the rocks and the border ridge.",
+    "On the way you meet shepherds who live up here for more than four months with their animals. Stop for water, and maybe for home-made cheese."
+  ],
+  "facts": [
+    {
+      "k": "Height",
+      "v": "2,764 m"
+    },
+    {
+      "k": "The trail",
+      "v": "16.5 km, about 8 hours"
+    },
+    {
+      "k": "Tirana to Radomira",
+      "v": "About 3.5 hours by car"
+    },
+    {
+      "k": "Good for",
+      "v": "Strong walkers"
+    }
+  ],
+  "feel_title": "What to feel in Mount Korab",
+  "feel": [
+    {
+      "t": "Above the clouds",
+      "c": "cyan",
+      "src": "burimi/img-8763/2020_02_Mist-mountains-Korab-Albania.jpg",
+      "alt": "Clouds rising over the ridge of Mount Korab"
+    },
+    {
+      "t": "The way between rocks",
+      "c": "orange",
+      "src": "burimi/img-8763/2020_02_Hiking-Korab-Mountain-.jpg",
+      "alt": "Hikers between the rocks on Mount Korab"
+    },
+    {
+      "t": "Horses on the pasture",
+      "c": "lime",
+      "src": "burimi/img-8763/2020_02_Korabi-Diber.jpg",
+      "alt": "A hiker looking at a line of horses on Mount Korab"
+    },
+    {
+      "t": "The green valley",
+      "c": "lime",
+      "src": "burimi/img-8763/2020_02_Korabi-Mountanin-Hiking.jpg",
+      "alt": "A wide green valley below Mount Korab"
+    },
+    {
+      "t": "Tents on the grass",
+      "c": "yellow",
+      "src": "burimi/img-8763/2020_02_Korabi-Tent.jpg",
+      "alt": "Tents on the grass below Mount Korab"
+    },
+    {
+      "t": "The flock",
+      "c": "orange",
+      "src": "burimi/img-8763/2020_02_Mountains-Korab.jpg",
+      "alt": "A flock of sheep below Mount Korab"
+    }
+  ],
+  "tours_title": "Tours that go to Mount Korab",
+  "tours": [
+    8763
+  ],
+  "cta": "Plan your climb of Korab",
+  "card": [
+    "mountains",
+    "Mount Korab"
+  ]
+}

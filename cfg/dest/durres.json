@@ -1,0 +1,90 @@
+{
+  "_burimi": "Turet e vjetra 8367, 8208, 8356; tour-destination durres",
+  "slug": "durres",
+  "name": "Durrës",
+  "kicker": "Destination · Adriatic coast",
+  "title": "Feel Durrës",
+  "lead": "A Roman amphitheatre in the middle of the city, and the sea a few steps away.",
+  "accent": "cyan",
+  "seo": {
+    "title": "Durrës, Albania: Amphitheatre, Museum and Tours - Feel Albania",
+    "desc": "Feel Durrës, an ancient city on the Adriatic: the Roman amphitheatre, the Archaeological Museum, Cape Rodon and the day tours from Tirana."
+  },
+  "hero": {
+    "src": "burimi/img-8367/2019_07_View-from-above-on-the-embankment-of-the-seaside-town-of-Durres-located-on-the-Adriatic-coast.jpg",
+    "alt": "The seafront of Durrës at sunset"
+  },
+  "why_title": "Why Durrës has so many layers",
+  "why": [
+    "People have lived here for almost 3000 years. Under the modern streets are Illyrian, Greek, Roman and Venetian cities.",
+    "See the amphitheatre and the vases in the museum, then walk to the sea. If you have the day, continue to Cape Rodon and its small stone church."
+  ],
+  "facts": [
+    {
+      "k": "Amphitheatre",
+      "v": "Early 2nd century AD"
+    },
+    {
+      "k": "From there to the sea",
+      "v": "350 m"
+    },
+    {
+      "k": "Archaeological Museum",
+      "v": "About 2,000 objects"
+    },
+    {
+      "k": "Good for",
+      "v": "Ancient history, sea air"
+    }
+  ],
+  "feel_title": "What to feel in Durrës",
+  "feel": [
+    {
+      "t": "The amphitheatre",
+      "c": "yellow",
+      "src": "burimi/img-8356/2019_07_shutterstock_656128786.jpg",
+      "alt": "Visitors looking at the Roman amphitheatre of Durrës"
+    },
+    {
+      "t": "Its tunnels at night",
+      "c": "orange",
+      "src": "burimi/img-8208/2019_07_Amfiteatri-Durres-Naten.jpg",
+      "alt": "A lit tunnel of the Durrës amphitheatre at night"
+    },
+    {
+      "t": "Ancient vases",
+      "c": "yellow",
+      "src": "burimi/img-8367/2019_11_Museume.jpg",
+      "alt": "Painted ancient vases in the Archaeological Museum of Durrës"
+    },
+    {
+      "t": "The church of Cape Rodon",
+      "c": "cyan",
+      "src": "burimi/img-8208/2019_07_shutterstock_1229070436.jpg",
+      "alt": "The stone church of St. Anthony on Cape Rodon"
+    },
+    {
+      "t": "The beach at Rodon",
+      "c": "cyan",
+      "src": "burimi/img-8208/2019_10_View-of-the-beach-on-Rodonit-peninsula.jpg",
+      "alt": "Sunshades on the beach at Cape Rodon"
+    },
+    {
+      "t": "Sunset on the city",
+      "c": "orange",
+      "src": "burimi/img-8367/2019_10_Durres.jpg",
+      "alt": "The city of Durrës at sunset"
+    }
+  ],
+  "tours_title": "Tours that go to Durrës",
+  "tours": [
+    8367,
+    8208,
+    8356
+  ],
+  "cta": "Plan your day in Durrës",
+  "card": [
+    "history",
+    "Durrës"
+  ]
+}

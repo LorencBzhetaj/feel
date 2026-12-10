@@ -65,3 +65,15 @@ Për t'u kontrolluar:
 - "About 2.5 hours by car" nga Shkodra vjen nga turet e vjetra; a është ende e saktë?
 - "May to October" ishte [CONFIRM] te template-i.
 - Filtri "Nature" te /tours/ përfshin edhe turet që siti i vjetër i kishte te "National Parks".
+
+## Destinacionet, Home, Contact (2026-12-10)
+Faktet vijnë nga turet dhe postet e vjetra. Kontrolloji:
+- Komani: 2.5 orë deri te trageti (nga Tirana ose Shkodra), 1.5 orë me varkë deri te Shala. Korça: 3 orë nga Tirana. Korab: 3.5 orë. Deçani: gati 4 orë.
+- Apollonia: posti i vjetër thotë 12 km nga Fieri, turi thotë 13 milje. Faqja tregon 12 km.
+- Butrint dhe Gjipe s'kanë tur; faqja thotë "We have no fixed tour yet".
+- Home: shkruan "Four UNESCO sites" (template); siti i vjetër flet për 7. Cili numër mbetet?
+- Home: duhen review të vërteta (teksti, emri, vendi, turi, data).
+- Home: Vjosa, Narta lagoon dhe Bunker beach ishin te template-i, por s'ka tekst për to.
+- Home: harta "Draw your Feel Albania": e ndërtojmë? S'ka dizajn për faqen e saj.
+- Home: "See coast tours" u bë "Ask for a coast tour", sepse s'ka ture për bregdetin e jugut.
+- Contact: kushtet e ndryshimit dhe anulimit; si bëhet pagesa pas konfirmimit; orari i zyrës.

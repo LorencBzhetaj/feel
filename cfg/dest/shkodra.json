@@ -1,0 +1,90 @@
+{
+  "_burimi": "Turet e vjetra 7502, 8580; tour-destination shkodra; posti 8554",
+  "slug": "shkodra",
+  "name": "Shkodra",
+  "kicker": "Destination · Northern Albania",
+  "title": "Feel Shkodra",
+  "lead": "A city of photographers, mask makers and bicycles, with a castle between the rivers.",
+  "accent": "orange",
+  "seo": {
+    "title": "Shkodra, Albania: Rozafa Castle, Marubi and Tours - Feel Albania",
+    "desc": "Feel Shkodra: Rozafa Castle, the Marubi Museum of Photography, the Venice mask factory, the lake, and the tours that go there."
+  },
+  "hero": {
+    "src": "burimi/img-dest/2019/07/Rozafa-Castle-Shkodra-District.jpg",
+    "alt": "The walls of Rozafa Castle with the city of Shkodra and the mountains behind"
+  },
+  "why_title": "Why the north begins in Shkodra",
+  "why": [
+    "Rozafa Castle stands where the rivers meet, and has its own legend. Hear it on the walls, with the lake on one side and the Alps on the other.",
+    "In the city, walk the long pedestrian street, see a century of faces at the Marubi Museum and visit the workshop that makes masks for Venice."
+  ],
+  "facts": [
+    {
+      "k": "The castle",
+      "v": "Rozafa"
+    },
+    {
+      "k": "Photography since",
+      "v": "1856, the Marubi studio"
+    },
+    {
+      "k": "The lake",
+      "v": "Fish lunch at Shiroka"
+    },
+    {
+      "k": "Good for",
+      "v": "Art, history, lake views"
+    }
+  ],
+  "feel_title": "What to feel in Shkodra",
+  "feel": [
+    {
+      "t": "Rozafa Castle",
+      "c": "orange",
+      "src": "burimi/img-7502/2019_07_shutterstock_1165059391.jpg",
+      "alt": "The walls of Rozafa Castle in Shkodra"
+    },
+    {
+      "t": "Masks for Venice",
+      "c": "yellow",
+      "src": "burimi/img-7502/2019_10_Venice-Art-Mask-Shkoder-Art.jpg",
+      "alt": "Venetian masks on the wall of the Venice Art Mask factory in Shkodra"
+    },
+    {
+      "t": "The Marubi cameras",
+      "c": "lime",
+      "src": "burimi/img-7502/2019_10_Museum-Shkoder-Marubi.jpg",
+      "alt": "Old photographs and cameras in the Marubi museum in Shkodra"
+    },
+    {
+      "t": "An evening walk",
+      "c": "orange",
+      "src": "burimi/img-7502/2019_07_Shkodra-city-by-night-Pedonale.jpg",
+      "alt": "People walking on the pedestrian street of Shkodra in the evening"
+    },
+    {
+      "t": "The Mesi Bridge",
+      "c": "cyan",
+      "src": "burimi/img-dest/2019/07/Mesi-Bridge-Shkoder.jpg",
+      "alt": "The stone arch of the Mesi Bridge over clear water near Shkodra"
+    },
+    {
+      "t": "The lake at Zogaj",
+      "c": "cyan",
+      "src": "burimi/img-7502/2019_07_shutterstock_1254502990.jpg",
+      "alt": "A cloudy view of Lake Shkodra from Zogaj"
+    }
+  ],
+  "tours_title": "Tours in and from Shkodra",
+  "tours": [
+    7502,
+    8580,
+    6132
+  ],
+  "cta": "Plan your day in Shkodra",
+  "card": [
+    "history",
+    "Shkodra"
+  ]
+}

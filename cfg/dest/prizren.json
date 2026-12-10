@@ -1,0 +1,88 @@
+{
+  "_burimi": "Turi i vjetër 8837",
+  "slug": "prizren",
+  "name": "Prizren",
+  "kicker": "Destination · Kosovo",
+  "title": "Feel Prizren",
+  "lead": "A river, a castle and minarets, one day from Tirana and back.",
+  "accent": "cyan",
+  "seo": {
+    "title": "Prizren, Kosovo: Day Tour from Tirana, Deçani, Gjakova - Feel Albania",
+    "desc": "Feel Prizren, Kosovo: the river, the old bazaar and the castle, with Visoki Deçani Monastery and Gjakova in one day tour from Tirana."
+  },
+  "hero": {
+    "src": "burimi/img-8837/2020_03_City-Prizren-From-The-Castelee.jpg",
+    "alt": "The city of Prizren seen from the castle"
+  },
+  "why_title": "Why cross the border for a day",
+  "why": [
+    "Prizren keeps its mosques, its Turkish bath and its Byzantine churches a few streets apart. Walk by the river, then through the old bazaar.",
+    "On the way, the day tour stops at the monastery of Visoki Deçani, a UNESCO site with painted walls, and at the long Ottoman bazaar of Gjakova."
+  ],
+  "facts": [
+    {
+      "k": "Country",
+      "v": "Kosovo"
+    },
+    {
+      "k": "Tirana to Deçani",
+      "v": "Almost 4 hours by car"
+    },
+    {
+      "k": "Visoki Deçani",
+      "v": "UNESCO site"
+    },
+    {
+      "k": "Good for",
+      "v": "History, crafts, city walks"
+    }
+  ],
+  "feel_title": "What to feel in Prizren",
+  "feel": [
+    {
+      "t": "The bridge and the castle",
+      "c": "cyan",
+      "src": "burimi/img-8837/2020_03_Prizrem-City-and-Castle-Best.jpg",
+      "alt": "A stone bridge and the castle hill in Prizren"
+    },
+    {
+      "t": "Silver filigree",
+      "c": "yellow",
+      "src": "burimi/img-8837/2020_03_City-Prizren.jpg",
+      "alt": "Silver filigree brooches in Prizren"
+    },
+    {
+      "t": "The painted dome",
+      "c": "orange",
+      "src": "burimi/img-8837/2020_03_Mosque-Prizren.jpg",
+      "alt": "The painted dome of the mosque in Prizren"
+    },
+    {
+      "t": "The old Turkish bath",
+      "c": "yellow",
+      "src": "burimi/img-8837/2020_03_Hamam-In-Prizren-City.jpg",
+      "alt": "The old Turkish bath of Prizren"
+    },
+    {
+      "t": "The monastery",
+      "c": "lime",
+      "src": "burimi/img-8837/2020_03_Best-Monastery-Decan-KosovA.jpg",
+      "alt": "The church of Visoki Dečani Monastery"
+    },
+    {
+      "t": "A guest room in Gjakova",
+      "c": "orange",
+      "src": "burimi/img-8837/2020_03_Gjakovë_Etnografic_Museum.jpg",
+      "alt": "A traditional guest room in the Ethnographic Museum of Gjakova"
+    }
+  ],
+  "tours_title": "Tours that go to Prizren",
+  "tours": [
+    8837
+  ],
+  "cta": "Plan your day in Prizren",
+  "card": [
+    "history",
+    "Prizren, Kosovo"
+  ]
+}

@@ -1,5 +1,21 @@
 [
-  { "path": "/tours/", "title": "Tours in Albania", "block": "tours" },
-  { "path": "/destinations/", "title": "Destinations", "status": "draft" },
-  { "path": "/destinations/theth/", "title": "Theth", "block": "dest-theth" }
+  {"path":"/tours/","title":"Tours in Albania","block":"tours"},
+  {"path":"/destinations/","title":"Destinations","block":"destinations"},
+  {"path":"/destinations/apollonia/","title":"Apollonia","block":"dest-apollonia"},
+  {"path":"/destinations/berat/","title":"Berat","block":"dest-berat"},
+  {"path":"/destinations/butrint/","title":"Butrint","block":"dest-butrint"},
+  {"path":"/destinations/durres/","title":"Durrës","block":"dest-durres"},
+  {"path":"/destinations/gjipe/","title":"Gjipe","block":"dest-gjipe"},
+  {"path":"/destinations/gjirokastra/","title":"Gjirokastra","block":"dest-gjirokastra"},
+  {"path":"/destinations/komani-lake-shala-river/","title":"Komani Lake and Shala River","block":"dest-komani-lake-shala-river"},
+  {"path":"/destinations/korab/","title":"Mount Korab","block":"dest-korab"},
+  {"path":"/destinations/korca-voskopoja/","title":"Korça and Voskopoja","block":"dest-korca-voskopoja"},
+  {"path":"/destinations/kruja/","title":"Kruja","block":"dest-kruja"},
+  {"path":"/destinations/prizren/","title":"Prizren","block":"dest-prizren"},
+  {"path":"/destinations/shkodra/","title":"Shkodra","block":"dest-shkodra"},
+  {"path":"/destinations/theth/","title":"Theth","block":"dest-theth"},
+  {"path":"/destinations/tirana/","title":"Tirana","block":"dest-tirana"},
+  {"path":"/destinations/valbona/","title":"Valbona","block":"dest-valbona"},
+  {"path":"/contact/","title":"Contact","block":"contact"},
+  {"path":"/home/","title":"Feel Albania","block":"home","front":true}
 ]

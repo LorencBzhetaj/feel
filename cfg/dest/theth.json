@@ -5,32 +5,102 @@
   "kicker": "Destination · Albanian Alps",
   "title": "Feel Theth",
   "lead": "A valley of stone houses, a blue river and peaks that stay with you. Our family has hosted guests here for years.",
-  "seo": { "title": "Theth, Albania: Tours, Waterfall, Blue Eye - Feel Albania", "desc": "Feel Theth, a valley of stone houses, a blue river and high peaks in the Albanian Alps. What to see, when to come and the tours that go there." },
-  "hero": { "src": "burimi/img-tpl/theth-autumn-village.jpg", "alt": "Stone houses in Theth in autumn, below the mountains" },
+  "seo": {
+    "title": "Theth, Albania: Tours, Waterfall, Blue Eye - Feel Albania",
+    "desc": "Feel Theth, a valley of stone houses, a blue river and high peaks in the Albanian Alps. What to see, when to come and the tours that go there."
+  },
+  "hero": {
+    "src": "burimi/img-tpl/theth-autumn-village.jpg",
+    "alt": "Stone houses in Theth in autumn, below the mountains"
+  },
   "why_title": "Why people come back to Theth",
   "why": [
     "Theth sits at the end of the road, where the mountains close in. You walk from house to house, drink water from the stream and eat what the family grew.",
     "Come in late spring for flowers, in summer for the river and in autumn for yellow trees and quiet paths."
   ],
-  "why_link": { "text": "Read more at Thethi Guide", "href": "https://thethi-guide.com/" },
+  "why_link": {
+    "text": "Read more at Thethi Guide",
+    "href": "https://thethi-guide.com/"
+  },
   "facts": [
-    { "k": "Best time", "v": "May to October*" },
-    { "k": "From Shkodra", "v": "About 2.5 hours by car" },
-    { "k": "Stay", "v": "Family guesthouses" },
-    { "k": "Good for", "v": "Hiking, rivers, culture" }
+    {
+      "k": "Best time",
+      "v": "May to October*"
+    },
+    {
+      "k": "From Shkodra",
+      "v": "About 2.5 hours by car"
+    },
+    {
+      "k": "Stay",
+      "v": "Family guesthouses"
+    },
+    {
+      "k": "Good for",
+      "v": "Hiking, rivers, culture"
+    }
   ],
   "facts_note": "*Typical hiking season; we confirm your date.",
   "feel_title": "What to feel in Theth",
   "feel": [
-    { "t": "The waterfall", "c": "cyan", "src": "burimi/img-tpl/theth-waterfall.jpg", "alt": "A hiker with a backpack in front of the waterfall of Theth" },
-    { "t": "The blue eye of the river", "c": "cyan", "src": "burimi/img-tpl/theth-blue-river.jpg", "alt": "A woman on a rock above clear turquoise water", "pos": "0% 50%" },
-    { "t": "The old church", "c": "yellow", "src": "burimi/img-theth/2019/07/DSC_1671.jpg", "alt": "The stone church of Theth beside yellow autumn trees", "pos": "18% 50%" },
-    { "t": "Mountain pastures", "c": "lime", "src": "burimi/img-theth/2020/02/Albania-Alps.jpg", "alt": "Sheep grazing on a mountain pasture" },
-    { "t": "Cheese from the shepherds", "c": "yellow", "src": "burimi/img-tpl/theth-cheese.jpg", "alt": "Rounds of fresh cheese on wooden shelves in a stone hut" },
-    { "t": "Flowers in May", "c": "lime", "src": "burimi/img-theth/2019/09/Thethi-Albanian-Alps.jpg", "alt": "Pink flowers in front of the mountains of Theth", "pos": "26% 50%" }
+    {
+      "t": "The waterfall",
+      "c": "cyan",
+      "src": "burimi/img-tpl/theth-waterfall.jpg",
+      "alt": "A hiker with a backpack in front of the waterfall of Theth"
+    },
+    {
+      "t": "The blue eye of the river",
+      "c": "cyan",
+      "src": "burimi/img-tpl/theth-blue-river.jpg",
+      "alt": "A woman on a rock above clear turquoise water",
+      "pos": "0% 50%"
+    },
+    {
+      "t": "The old church",
+      "c": "yellow",
+      "src": "burimi/img-theth/2019/07/DSC_1671.jpg",
+      "alt": "The stone church of Theth beside yellow autumn trees",
+      "pos": "18% 50%"
+    },
+    {
+      "t": "Mountain pastures",
+      "c": "lime",
+      "src": "burimi/img-theth/2020/02/Albania-Alps.jpg",
+      "alt": "Sheep grazing on a mountain pasture"
+    },
+    {
+      "t": "Cheese from the shepherds",
+      "c": "yellow",
+      "src": "burimi/img-tpl/theth-cheese.jpg",
+      "alt": "Rounds of fresh cheese on wooden shelves in a stone hut"
+    },
+    {
+      "t": "Flowers in May",
+      "c": "lime",
+      "src": "burimi/img-theth/2019/09/Thethi-Albanian-Alps.jpg",
+      "alt": "Pink flowers in front of the mountains of Theth",
+      "pos": "26% 50%"
+    }
   ],
-  "banner": { "src": "burimi/img-theth/2019/07/Albania-Alps-Camping-1.jpg", "alt": "Orange tents between rocks and pine trees in the Albanian Alps", "hand": "Sleep under the peaks", "text": "Camp, or stay with a family. We help you choose." },
+  "banner": {
+    "src": "burimi/img-theth/2019/07/Albania-Alps-Camping-1.jpg",
+    "alt": "Orange tents between rocks and pine trees in the Albanian Alps",
+    "hand": "Sleep under the peaks",
+    "text": "Camp, or stay with a family. We help you choose."
+  },
   "tours_title": "Tours that go to Theth",
-  "tours": [6457, 6133, 6444, 5565, 6130, 8580],
-  "cta": "Plan Theth with the family who lives there"
+  "tours": [
+    6457,
+    6133,
+    6444,
+    5565,
+    6130,
+    8580
+  ],
+  "cta": "Plan Theth with the family who lives there",
+  "card": [
+    "mountains",
+    "Theth"
+  ]
 }

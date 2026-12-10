@@ -1,0 +1,88 @@
+{
+  "_burimi": "Turi i vjetër 8806; posti 9337",
+  "slug": "korca-voskopoja",
+  "name": "Korça and Voskopoja",
+  "kicker": "Destination · Southeastern Albania",
+  "title": "Feel Korça and Voskopoja",
+  "lead": "A city of serenades and cafés, and a village of painted churches.",
+  "accent": "lime",
+  "seo": {
+    "title": "Korça and Voskopoja, Albania: Museums, Churches, Tours - Feel Albania",
+    "desc": "Feel Korça and Voskopoja: the Old Bazaar, the Museum of Medieval Art, painted Byzantine churches and a two-day tour from Tirana."
+  },
+  "hero": {
+    "src": "burimi/img-8806/2020_03_Korca-the-Best-City.jpg",
+    "alt": "Fountains and cafés on the square of the old bazaar in Korça"
+  },
+  "why_title": "Why Korça sings",
+  "why": [
+    "They call it the little Paris of Albania, the city of serenades. Sit in the Old Bazaar, then see the first Albanian school and a red room full of golden icons.",
+    "Voskopoja is a short drive up the hill. It once had more than 40 churches, and the paintings on their walls are still there to see."
+  ],
+  "facts": [
+    {
+      "k": "From Tirana",
+      "v": "About 3 hours by car"
+    },
+    {
+      "k": "Korça to Voskopoja",
+      "v": "20 minutes by car"
+    },
+    {
+      "k": "Medieval Art Museum",
+      "v": "About 350 icons on show"
+    },
+    {
+      "k": "Good for",
+      "v": "Art, food, quiet villages"
+    }
+  ],
+  "feel_title": "What to feel in Korça and Voskopoja",
+  "feel": [
+    {
+      "t": "The red hall of icons",
+      "c": "orange",
+      "src": "burimi/img-8806/2020_03_Metropolitan-Museum-in-Korce.jpg",
+      "alt": "The red hall with the iconostasis in the Museum of Medieval Art in Korça"
+    },
+    {
+      "t": "Painted churches",
+      "c": "yellow",
+      "src": "burimi/img-8806/2020_03_Byzantine-style-church.jpg",
+      "alt": "Wall paintings under the portico of a church in Voskopoja"
+    },
+    {
+      "t": "Swans in Drilon",
+      "c": "cyan",
+      "src": "burimi/img-8806/2020_03_Drilon.jpg",
+      "alt": "Swans on the water in Drilon"
+    },
+    {
+      "t": "Cafés on the square",
+      "c": "yellow",
+      "src": "burimi/img-8806/2020_03_Korca-City.jpg",
+      "alt": "Cafés on a square in Korça"
+    },
+    {
+      "t": "Dardha in autumn",
+      "c": "lime",
+      "src": "burimi/img-dest/2019/10/Dardhe-Village-Korce.jpg",
+      "alt": "The village of Dardha near Korça among autumn trees"
+    },
+    {
+      "t": "The local market",
+      "c": "orange",
+      "src": "burimi/img-8806/2020_03_Dryet-Fruits-in-Lokal-city.jpg",
+      "alt": "Sacks of beans, nuts and herbs at a local market"
+    }
+  ],
+  "tours_title": "Tours that go to Korça and Voskopoja",
+  "tours": [
+    8806
+  ],
+  "cta": "Plan two days in Korça",
+  "card": [
+    "history",
+    "Korça and Voskopoja"
+  ]
+}

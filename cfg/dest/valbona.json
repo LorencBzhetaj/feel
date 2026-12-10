@@ -1,0 +1,90 @@
+{
+  "_burimi": "Turet e vjetra 6444, 6457",
+  "slug": "valbona",
+  "name": "Valbona",
+  "kicker": "Destination · Albanian Alps",
+  "title": "Feel Valbona",
+  "lead": "A wide mountain valley, wooden fences and the path over the pass to Theth.",
+  "accent": "orange",
+  "seo": {
+    "title": "Valbona Valley, Albania: Tours and the Walk to Theth - Feel Albania",
+    "desc": "Feel Valbona, a valley in the Albanian Alps. How to arrive by the Komani ferry, the walk over the pass to Theth and the tours that go there."
+  },
+  "hero": {
+    "src": "burimi/img-dest/2019/07/Valbone-Alps.jpg",
+    "alt": "Autumn trees below the rocky peaks of Valbona"
+  },
+  "why_title": "Why people walk through Valbona",
+  "why": [
+    "Most guests arrive by water: the ferry over Komani Lake, then a minivan up the valley to the door of the guesthouse.",
+    "In the morning the trail starts at the end of the valley. It is about three hours up to the pass and three hours down to Theth, through woods and pastures."
+  ],
+  "facts": [
+    {
+      "k": "How to arrive",
+      "v": "Komani ferry, then minivan"
+    },
+    {
+      "k": "Ferry",
+      "v": "About 2 hours"
+    },
+    {
+      "k": "Walk to Theth",
+      "v": "6 to 7 hours"
+    },
+    {
+      "k": "Stay",
+      "v": "Family guesthouses"
+    }
+  ],
+  "feel_title": "What to feel in Valbona",
+  "feel": [
+    {
+      "t": "The valley in spring",
+      "c": "lime",
+      "src": "burimi/img-6457/2020_08_Valbona-Vally.jpg",
+      "alt": "Wooden fence and snowy peaks in Valbona Valley"
+    },
+    {
+      "t": "Horses over the pass",
+      "c": "orange",
+      "src": "burimi/img-6457/2020_08_Qafa-e-Valbones.jpg",
+      "alt": "Horses carrying bags over the Valbona Pass"
+    },
+    {
+      "t": "A guest in the garden",
+      "c": "yellow",
+      "src": "burimi/img-6457/2020_08_Kol-GJoni-Valbone.jpg",
+      "alt": "Guests and hosts in traditional dress in a garden in Valbona"
+    },
+    {
+      "t": "Peaks on every side",
+      "c": "orange",
+      "src": "burimi/img-dest/2019/10/Valbone-Alps.jpg",
+      "alt": "A wooden house below a high wall of rock in Valbona"
+    },
+    {
+      "t": "Forest and rock",
+      "c": "lime",
+      "src": "burimi/img-5565/2019_07_20190708_115322.jpg",
+      "alt": "Forest and rocky peaks between Valbona and Theth"
+    },
+    {
+      "t": "Wood for the winter",
+      "c": "yellow",
+      "src": "burimi/img-dest/2019/07/Valbone-Albania.jpg",
+      "alt": "Firewood stacked under a wooden roof in Valbona"
+    }
+  ],
+  "tours_title": "Tours that go to Valbona",
+  "tours": [
+    6457,
+    6444,
+    8580
+  ],
+  "cta": "Plan your walk from Valbona to Theth",
+  "card": [
+    "mountains",
+    "Valbona"
+  ]
+}

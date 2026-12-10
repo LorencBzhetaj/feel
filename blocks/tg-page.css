@@ -1,0 +1,57 @@
+/* Faqet unike: /destinations/ dhe /contact/ */
+.tg-page{color:var(--fa-ink);font-size:15px;overflow-wrap:break-word}
+.tg-page__cards{margin-top:40px}
+.tg-page__n{font-weight:700;font-size:14px;color:var(--fa-ink-2)}
+.tg-page__cta{margin-top:72px;background:var(--fa-yellow);text-align:center;padding:52px 0 56px}
+.tg-page__cta p{margin:10px 0 20px;font-size:16px}
+.tg-page__cta .fa-btn{min-height:52px;padding:14px 28px;font-size:15px}
+.tg-contact .fa-hero>img{object-position:0 50%}
+.tg-contact__grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;margin:48px 0 0;align-items:start}
+.tg-contact__fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.tg-contact__fields label:not(.fa-vh){display:grid;gap:6px;align-content:start;font-size:13px;font-weight:600}
+.tg-contact__fields .is-wide{grid-column:1/-1}
+.tg-contact__fields input,.tg-contact__fields select,.tg-contact__fields textarea{width:100%;min-height:50px;padding:12px 14px;border:1.5px solid #8b8f86;border-radius:12px;background:#fff;font-size:16px;font-weight:400}
+.tg-contact__fields textarea{resize:vertical}
+.tg-contact__fields [aria-invalid=true]{border-color:#b42318}
+.tg-contact__send{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:20px;font-size:14px;color:var(--fa-ink-2)}
+.tg-contact__send .fa-btn{min-height:50px;padding:12px 26px;font-size:15px}
+.tg-contact [hidden]{display:none!important}
+.tg-contact__msg{margin:14px 0 0;font-weight:600}
+.tg-contact__msg:empty{display:none}
+.tg-contact__msg.is-bad{color:#b42318}
+.tg-contact__msg.is-ok{padding:18px 20px;border-radius:14px;background:var(--fa-soft);border-left:4px solid var(--fa-lime)}
+.tg-contact__side{display:grid;gap:14px}
+.tg-contact__side img{display:block;width:100%;height:170px;object-fit:cover;border-radius:18px}
+.tg-contact__wa{display:block;background:var(--fa-lime);border-radius:18px;padding:20px 22px;text-decoration:none;transition:transform .2s}
+.tg-contact__wa:hover{transform:translateY(-2px)}
+.tg-contact__wa span{display:block;font-weight:700}
+.tg-contact__wa strong{font-size:22px;font-weight:800}
+.tg-contact__info{margin:0;background:var(--fa-soft);border-radius:18px;padding:20px 22px}
+.tg-contact__info dt{font-weight:700}
+.tg-contact__info dd{margin:2px 0 12px}
+.tg-contact__info dd:last-child{margin-bottom:0}
+.tg-contact__info a{text-underline-offset:3px}
+.tg-contact__how{background:var(--fa-soft);margin-top:56px;padding:40px 0 44px}
+.tg-contact__how .fa-wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px}
+.tg-contact__how h2{font-size:18px}
+.tg-contact__how p,.tg-contact__how ol{margin:10px 0 0!important;line-height:1.7}
+.tg-contact__how ol{counter-reset:n}
+.tg-contact__how li{counter-increment:n}
+.tg-contact__how li::before{content:counter(n) ". ";font-weight:700}
+.tg-contact__map{display:grid;grid-template-columns:1fr 1fr;margin:48px 0 24px;border-radius:24px;overflow:hidden;background:var(--fa-soft)}
+.tg-contact__frame{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:300px;background:var(--fa-line)}
+.tg-contact__frame iframe{width:100%;height:100%;min-height:300px;border:0;display:block}
+.tg-contact__find{padding:32px;align-self:center}
+.tg-contact__find h2{font-size:22px}
+.tg-contact__find p{margin:10px 0 0;color:var(--fa-ink-2)}
+.tg-contact__find .tg-contact__btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.tg-contact__trip{background:var(--fa-lime);color:var(--fa-ink)}
+@media (min-width:641px){.fa-hero--right .fa-hero__card{left:auto;right:22px}}
+@media (max-width:900px){.tg-contact__grid,.tg-contact__map{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){
+ .tg-page__cta{margin-top:52px}
+ .tg-contact__grid{margin-top:34px}
+ .tg-contact__how .fa-wrap{grid-template-columns:minmax(0,1fr)}
+ .tg-contact__find{padding:24px}
+}
+@media (max-width:420px){.tg-contact__fields{grid-template-columns:minmax(0,1fr)}}

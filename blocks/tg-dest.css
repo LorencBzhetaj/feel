@@ -43,3 +43,5 @@
  .tg-dest__banner div{position:relative;right:auto;bottom:auto;max-width:none;margin:-40px 14px 0}
  .tg-dest__cta{margin-top:52px}
 }
+.tg-dest__ask{margin:48px 0 0;padding:20px 24px;border-radius:var(--radius);background:var(--fa-soft);border-left:4px solid var(--fa-cyan);font-size:16px}
+.tg-dest__ask a{font-weight:700;text-underline-offset:4px}

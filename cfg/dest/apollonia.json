@@ -1,0 +1,88 @@
+{
+  "_burimi": "Turi i vjetër 6572; posti 7952",
+  "slug": "apollonia",
+  "name": "Apollonia",
+  "kicker": "Destination · Near Fier",
+  "title": "Feel Apollonia",
+  "lead": "White columns on a green hill, where a future emperor came to study.",
+  "accent": "yellow",
+  "seo": {
+    "title": "Apollonia, Albania: Archaeological Park and Tours - Feel Albania",
+    "desc": "Feel Apollonia, an ancient Greek city on a hill near Fier: the columns, the museum, the church of St. Mary and the tour that stops there."
+  },
+  "hero": {
+    "src": "burimi/img-6572/2019_07_Apollnia-Fier.jpg",
+    "alt": "Columns of an ancient monument in Apollonia"
+  },
+  "why_title": "Why Augustus came here",
+  "why": [
+    "Greek colonists from Corfu and Corinth founded the city in the 6th century BC and named it after Apollo. Augustus studied here before he ruled Rome.",
+    "From the hill you look over a wide plain towards the Adriatic. Walk from the columns to the church of St. Mary and the museum beside it."
+  ],
+  "facts": [
+    {
+      "k": "Founded",
+      "v": "6th century BC"
+    },
+    {
+      "k": "From Fier",
+      "v": "12 km"
+    },
+    {
+      "k": "From Ardenica Monastery",
+      "v": "40 minutes by car"
+    },
+    {
+      "k": "Good for",
+      "v": "Ancient history, quiet walks"
+    }
+  ],
+  "feel_title": "What to feel in Apollonia",
+  "feel": [
+    {
+      "t": "The columns up close",
+      "c": "yellow",
+      "src": "burimi/img-dest/2019/09/Apollonia-Fier.jpg",
+      "alt": "Carved capitals and stone beams of an ancient monument in Apollonia"
+    },
+    {
+      "t": "The church of St. Mary",
+      "c": "orange",
+      "src": "burimi/img-6572/2019_07_Apollonia-Church.jpg",
+      "alt": "Byzantine stone church in Apollonia"
+    },
+    {
+      "t": "Statues in the museum",
+      "c": "cyan",
+      "src": "burimi/img-dest/2019/10/Muzeumi-i-Apollonis.jpg",
+      "alt": "Ancient statues in the hall of the Archaeological Museum of Apollonia"
+    },
+    {
+      "t": "Pots with a long story",
+      "c": "yellow",
+      "src": "burimi/img-6572/2019_09_Muzeu-arkeologjik-Aploni.jpg",
+      "alt": "Children looking at ancient pottery in the Archaeological Museum of Apollonia"
+    },
+    {
+      "t": "Shade by the ruins",
+      "c": "lime",
+      "src": "burimi/img-6572/2019_09_apollonia-fier-albania.jpg",
+      "alt": "Visitors in the shade by the ruins of Apollonia"
+    },
+    {
+      "t": "Ardenica Monastery",
+      "c": "orange",
+      "src": "burimi/img-6572/2019_07_Ardenica-Monastery.jpg",
+      "alt": "A group of visitors in a stone monastery courtyard"
+    }
+  ],
+  "tours_title": "Tours that go to Apollonia",
+  "tours": [
+    6572
+  ],
+  "cta": "Plan your visit to Apollonia",
+  "card": [
+    "history",
+    "Apollonia"
+  ]
+}

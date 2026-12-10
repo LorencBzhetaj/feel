@@ -1,0 +1,99 @@
+{
+  "_burimi": "Turet e vjetra 6478, 6138, 6444; postet 7996, 8570",
+  "slug": "komani-lake-shala-river",
+  "name": "Komani Lake and Shala River",
+  "kicker": "Destination · Albanian Alps",
+  "title": "Feel Komani and Shala",
+  "lead": "A lake between high cliffs, and a clear river you can reach only by boat.",
+  "accent": "cyan",
+  "seo": {
+    "title": "Komani Lake and Shala River Tours - Feel Albania",
+    "desc": "Cross Komani Lake by boat and swim in the Shala River. How to get there, what to see and the tours that start from Tirana or Shkodra."
+  },
+  "hero": {
+    "src": "burimi/img-dest/2019/07/KOMANI-LAKE-ALBANIA-APRIL-26-Landscape-of-Koman-Lake-with-Ferry-in-Albania-2.jpg",
+    "alt": "A ferry on the green water of Komani Lake, below high cliffs"
+  },
+  "why_title": "Why the boat is half of the trip",
+  "why": [
+    "Komani Lake is long and narrow, with mountains rising straight from the water. The boat turns, the cliffs open, and there is another bend.",
+    "The Shala River comes down from Theth and meets the lake in a quiet corner with white pebble beaches. You swim, eat lunch by the water and listen to the river."
+  ],
+  "facts": [
+    {
+      "k": "From Tirana or Shkodra",
+      "v": "About 2.5 hours to the ferry stop"
+    },
+    {
+      "k": "Boat to Shala River",
+      "v": "About 1.5 hours"
+    },
+    {
+      "k": "Ferry, Koman to Fierza",
+      "v": "About 2 hours"
+    },
+    {
+      "k": "Good for",
+      "v": "Boat trips, swimming, rest"
+    }
+  ],
+  "feel_title": "What to feel in Komani and Shala",
+  "feel": [
+    {
+      "t": "The cliffs of Komani",
+      "c": "cyan",
+      "src": "burimi/img-6132/2019_07_IMG_5714.jpg",
+      "alt": "High cliffs over Komani Lake seen from a boat"
+    },
+    {
+      "t": "The beach of Shala",
+      "c": "yellow",
+      "src": "burimi/img-6138/2019_07_beatiful-shala-river.jpg",
+      "alt": "White pebble beach on a bend of the Shala River"
+    },
+    {
+      "t": "Turquoise water",
+      "c": "cyan",
+      "src": "burimi/img-6132/2019_07_IMG_6951.jpg",
+      "alt": "Turquoise water between cliffs on the Shala River"
+    },
+    {
+      "t": "The small boats",
+      "c": "orange",
+      "src": "burimi/img-6132/2019_07_20190609_100125-1.jpg",
+      "alt": "Travellers sitting in a small boat on Komani Lake"
+    },
+    {
+      "t": "Sunshades by the river",
+      "c": "yellow",
+      "src": "burimi/img-6138/2019_07_Shala-River-Alps.jpg",
+      "alt": "Sunshades on a pebble beach by the Shala River"
+    },
+    {
+      "t": "Mountain lilies",
+      "c": "lime",
+      "src": "burimi/img-6138/2019_07_flower-shala-river.jpg",
+      "alt": "An orange mountain lily on a rocky slope"
+    }
+  ],
+  "banner": {
+    "src": "burimi/img-6138/2019_07_Shala-River-and-Koman-Lake.jpg",
+    "alt": "The Shala River between steep green mountains",
+    "hand": "Stay for the night",
+    "text": "Sleep in a small guesthouse by the river."
+  },
+  "tours_title": "Tours that go to Komani Lake and Shala River",
+  "tours": [
+    6478,
+    6132,
+    6138,
+    6444,
+    6457,
+    8580
+  ],
+  "cta": "Plan your day on the water",
+  "card": [
+    "water",
+    "Komani and Shala"
+  ]
+}

@@ -8,7 +8,7 @@ const put = (name, url, html) => { fs.writeFileSync(path.join(ROOT, 'blocks', na
 async function dest(file) {
   const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'cfg/dest', file), 'utf8')), dir = 'dest/' + d.slug;
   const tiles = [];
-  for (const t of d.feel) {
+  for (const t of d.feel || []) {
     let i = await img(dir, t.src, { widths: [480, 800], sizes: '(max-width:640px) 62vw, (max-width:960px) 33vw, 190px', alt: t.alt });
     if (t.pos) i = i.replace('<img', `<img style="object-position:${t.pos}"`);
     tiles.push(`<figure class="tg-dest__tile">${i}<figcaption><span class="fa-pill fa-pill--${t.c}">${esc(t.t)}</span></figcaption></figure>`);
@@ -18,7 +18,7 @@ async function dest(file) {
 ${CSS('tg-dest')}
 <div class="tg-dest" data-seo-title="${esc(d.seo.title)}" data-seo-desc="${esc(d.seo.desc)}">
   <div class="fa-wrap">
-    <header class="fa-hero">
+    <header class="fa-hero"${d.accent ? ` style="--fa-accent:var(--fa-${d.accent})"` : ''}>
       ${await img(dir, d.hero.src, { widths: [480, 800, 1200, 1600, 2400], sizes: '(max-width:1180px) 100vw, 1132px', alt: d.hero.alt, cls: 'tg-dest__hero', high: true })}
       <div class="fa-hero__card"><p class="fa-hero__k">${esc(d.kicker)}</p><h1>${esc(d.title)}</h1><p class="tg-dest__lead">${esc(d.lead)}</p></div>
     </header>
@@ -27,8 +27,9 @@ ${CSS('tg-dest')}
       <div><h2 class="fa-h2" id="d-why">${esc(d.why_title)}</h2>${d.why.map(p => `<p>${esc(p)}</p>`).join('')}${d.why_link ? `<a class="tg-dest__more" href="${esc(d.why_link.href)}" rel="noopener" target="_blank">${esc(d.why_link.text)}</a>` : ''}</div>
       <div class="tg-dest__facts">${d.facts.map(f => `<div class="tg-dest__fact"><span>${esc(f.k)}</span><strong>${esc(f.v)}</strong></div>`).join('')}${d.facts_note ? `<p class="tg-dest__note">${esc(d.facts_note)}</p>` : ''}</div>
     </section>
-    <section class="tg-dest__sec" aria-labelledby="d-feel"><h2 class="fa-h2" id="d-feel">${esc(d.feel_title)}</h2><div class="tg-dest__feel" tabindex="0" role="group" aria-labelledby="d-feel">${tiles.join('')}</div></section>
+    ${tiles.length ? `<section class="tg-dest__sec" aria-labelledby="d-feel"><h2 class="fa-h2" id="d-feel">${esc(d.feel_title)}</h2><div class="tg-dest__feel" tabindex="0" role="group" aria-labelledby="d-feel">${tiles.join('')}</div></section>` : ''}
     ${d.banner ? `<section class="tg-dest__sec tg-dest__banner">${await img(dir, d.banner.src, { widths: [480, 800, 1200, 1600, 2400], sizes: '(max-width:1180px) 100vw, 1132px', alt: d.banner.alt })}<div><h2>${esc(d.banner.hand)}</h2><p>${esc(d.banner.text)}</p></div></section>` : ''}
+    ${d.tours_note ? `<p class="tg-dest__ask">${esc(d.tours_note)} <a href="/contact/">Ask for your tour</a></p>` : ''}
     <section class="tg-dest__sec" aria-labelledby="d-tours"><h2 class="fa-h2" id="d-tours">${esc(d.tours_title)}</h2><div class="fa-tcards">${cards.join('\n    ')}</div></section>
   </div>
   <section class="tg-dest__cta"><div class="fa-wrap"><h2 class="fa-h2">${esc(d.cta)}</h2><a class="fa-btn fa-btn--dark" href="${WA}?text=${encodeURIComponent(`Hi Feel Albania, I would like to visit ${d.name}.`)}" rel="noopener" target="_blank">WhatsApp +355 68 338 8205</a></div></section>
@@ -72,5 +73,6 @@ ${CSS('tg-tours')}
 (async () => {
   for (const f of fs.readdirSync(path.join(ROOT, 'cfg/dest'))) await dest(f);
   await list();
+  await require('./lib/pages')({ put, CSS, WA });
   fs.writeFileSync(path.join(ROOT, 'manifest.json'), JSON.stringify(man, null, 2) + '\n');
 })().catch(e => { console.error(e); process.exit(1); });

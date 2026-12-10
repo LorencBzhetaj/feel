@@ -1,0 +1,89 @@
+{
+  "_burimi": "Turet e vjetra 6517, 6572; tour-destination berat",
+  "slug": "berat",
+  "name": "Berat",
+  "kicker": "Destination · Central Albania",
+  "title": "Feel Berat",
+  "lead": "White houses with many windows, a river below and a castle where people still live.",
+  "accent": "yellow",
+  "seo": {
+    "title": "Berat, Albania: Castle, Old Quarters and Tours - Feel Albania",
+    "desc": "Feel Berat, the UNESCO town of a thousand windows: the living castle, the Onufri Museum, Mangalem and Gorica, and the tours that go there from Tirana."
+  },
+  "hero": {
+    "src": "burimi/img-6517/2019_08_berat-albania.jpg",
+    "alt": "The houses of Berat along the river from above"
+  },
+  "why_title": "Why the windows look at you",
+  "why": [
+    "The houses of Mangalem climb the hill one above the other, all with their windows to the river. Across the Gorica Bridge, the other quarter looks back.",
+    "Above them is the castle. Families live inside its walls, between Byzantine churches and stone lanes."
+  ],
+  "facts": [
+    {
+      "k": "World Heritage",
+      "v": "UNESCO site"
+    },
+    {
+      "k": "Old quarters",
+      "v": "Mangalem and Gorica"
+    },
+    {
+      "k": "In the castle",
+      "v": "Onufri Museum of icons"
+    },
+    {
+      "k": "Good for",
+      "v": "History, photos, slow walks"
+    }
+  ],
+  "feel_title": "What to feel in Berat",
+  "feel": [
+    {
+      "t": "A thousand windows",
+      "c": "yellow",
+      "src": "burimi/img-6517/2019_07_BeratCity-Unesco-Albania.jpg",
+      "alt": "White Ottoman houses with many windows in Berat"
+    },
+    {
+      "t": "The castle gate",
+      "c": "lime",
+      "src": "burimi/img-6517/2019_07_shutterstock_1130511152.jpg",
+      "alt": "A stone gate with flowers inside Berat Castle"
+    },
+    {
+      "t": "Berat at night",
+      "c": "orange",
+      "src": "burimi/img-6572/2019_07_Berat-City-by-night.jpg",
+      "alt": "The lit houses of Berat on the hillside at night"
+    },
+    {
+      "t": "The stone bridge",
+      "c": "cyan",
+      "src": "burimi/img-6572/2019_08_Ura-e-Beratit.jpg",
+      "alt": "A stone arch bridge over the river in Berat"
+    },
+    {
+      "t": "A house from the past",
+      "c": "yellow",
+      "src": "burimi/img-6517/2019_09_Muzeu-Etnografik-Berat.jpg",
+      "alt": "Traditional house of the Ethnographic Museum in Berat"
+    },
+    {
+      "t": "The road to the castle",
+      "c": "lime",
+      "src": "burimi/img-6572/2019_09_IMG_7455.jpg",
+      "alt": "A parent and two children walking up the cobbled road to Berat Castle"
+    }
+  ],
+  "tours_title": "Tours that go to Berat",
+  "tours": [
+    6517,
+    6572
+  ],
+  "cta": "Plan your day in Berat",
+  "card": [
+    "history",
+    "Berat"
+  ]
+}

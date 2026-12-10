@@ -1,0 +1,88 @@
+{
+  "_burimi": "Turi i vjetër 9114; tour-destination gjirokaster; posti 9076",
+  "slug": "gjirokastra",
+  "name": "Gjirokastra",
+  "kicker": "Destination · Southern Albania",
+  "title": "Feel Gjirokastra",
+  "lead": "A city of stone roofs, steep lanes and a castle over the valley.",
+  "accent": "yellow",
+  "seo": {
+    "title": "Gjirokastra, Albania: the Stone City and Tours - Feel Albania",
+    "desc": "Feel Gjirokastra, the UNESCO stone city: the castle, the Old Bazaar, the traditional houses and a day tour from Tirana."
+  },
+  "hero": {
+    "src": "burimi/img-9114/2020_11_Gjirokastra-old-town-UNESCO-site.jpg",
+    "alt": "The stone roofs of the old town of Gjirokastra from above"
+  },
+  "why_title": "Why they call it the Stone City",
+  "why": [
+    "Here the roofs are stone, and so are the streets. The Old Bazaar meets at a crossroads of cobbled lanes, with carpets and woodwork at the doors.",
+    "From the castle you see the whole city and the valley of the Drino. On the way down, visit one of the old family houses."
+  ],
+  "facts": [
+    {
+      "k": "UNESCO site since",
+      "v": "2005"
+    },
+    {
+      "k": "A walk in the city",
+      "v": "Up to 4 hours"
+    },
+    {
+      "k": "From Saranda",
+      "v": "55 km"
+    },
+    {
+      "k": "Good for",
+      "v": "History, crafts, architecture"
+    }
+  ],
+  "feel_title": "What to feel in Gjirokastra",
+  "feel": [
+    {
+      "t": "The Old Bazaar",
+      "c": "orange",
+      "src": "burimi/img-dest/2019/10/Gjirokaster-City-in-UNESCO.jpg",
+      "alt": "Cobbled lanes meeting between the houses of the Old Bazaar in Gjirokastra"
+    },
+    {
+      "t": "The castle gallery",
+      "c": "yellow",
+      "src": "burimi/img-9114/2020_11_Gjirokaster-Catel.jpg",
+      "alt": "Old cannons in the vaulted gallery of Gjirokastra Castle"
+    },
+    {
+      "t": "Roofs of stone",
+      "c": "lime",
+      "src": "burimi/img-9114/2020_11_Gjirkastra-Ston-City-uneso.jpg",
+      "alt": "The rooftops of Gjirokastra"
+    },
+    {
+      "t": "Carpets at the door",
+      "c": "orange",
+      "src": "burimi/img-9114/2020_11_Gjirokaster.jpg",
+      "alt": "Carpets and souvenirs along a street of the Old Bazaar in Gjirokastra"
+    },
+    {
+      "t": "An old gate",
+      "c": "yellow",
+      "src": "burimi/img-9114/2020_11_Gjirkastra-Ston-City.jpg",
+      "alt": "An old wooden gate in a stone wall in Gjirokastra"
+    },
+    {
+      "t": "Poppies by the Vjosa",
+      "c": "lime",
+      "src": "burimi/img-9114/2020_11_Vjosa.jpg",
+      "alt": "Poppies beside the wide bed of the Vjosa River"
+    }
+  ],
+  "tours_title": "Tours that go to Gjirokastra",
+  "tours": [
+    9114
+  ],
+  "cta": "Plan your day in Gjirokastra",
+  "card": [
+    "history",
+    "Gjirokastra"
+  ]
+}

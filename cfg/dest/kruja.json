@@ -1,0 +1,89 @@
+{
+  "_burimi": "Turet e vjetra 7683, 8356; tour-destination kruja",
+  "slug": "kruja",
+  "name": "Kruja",
+  "kicker": "Destination · Central Albania",
+  "title": "Feel Kruja",
+  "lead": "The castle of Skanderbeg, and a bazaar where things are still made by hand.",
+  "accent": "yellow",
+  "seo": {
+    "title": "Kruja, Albania: Castle, Old Bazaar and Tours - Feel Albania",
+    "desc": "Feel Kruja, one hour from Tirana: Skanderbeg’s castle and museum, the Ethnographic Museum, the Old Bazaar and the tours that go there."
+  },
+  "hero": {
+    "src": "burimi/img-7683/2019_10_Kruja-Castle.jpg",
+    "alt": "Kruja Castle below a rocky mountain"
+  },
+  "why_title": "Why every Albanian knows Kruja",
+  "why": [
+    "From this castle Gjergj Kastrioti Skanderbeg led the resistance against the Ottoman army for 25 years. His museum stands inside the walls.",
+    "Below the gate is the Old Bazaar, with rugs, felt slippers and old costumes. Ask the artisans how they work; they will show you."
+  ],
+  "facts": [
+    {
+      "k": "From Tirana",
+      "v": "About 1 hour by car"
+    },
+    {
+      "k": "In the castle",
+      "v": "Skanderbeg Museum"
+    },
+    {
+      "k": "Old Bazaar",
+      "v": "15th to 16th century"
+    },
+    {
+      "k": "Good for",
+      "v": "History, crafts, views"
+    }
+  ],
+  "feel_title": "What to feel in Kruja",
+  "feel": [
+    {
+      "t": "Handwoven rugs",
+      "c": "orange",
+      "src": "burimi/img-7683/2019_10_Kruuja-Bazaar.jpg",
+      "alt": "Handwoven rugs hanging in the bazaar of Kruja"
+    },
+    {
+      "t": "Felt slippers",
+      "c": "yellow",
+      "src": "burimi/img-7683/2019_07_shutterstock_1294639228.jpg",
+      "alt": "White felt slippers on a market stall in Kruja"
+    },
+    {
+      "t": "The castle from above",
+      "c": "lime",
+      "src": "burimi/img-7683/2019_10_Kruja-Castele.jpg",
+      "alt": "Kruja Castle and its houses from above"
+    },
+    {
+      "t": "Costumes in the bazaar",
+      "c": "orange",
+      "src": "burimi/img-7683/2019_07_shutterstock_527383453.jpg",
+      "alt": "Traditional clothes on a stall in the bazaar of Kruja"
+    },
+    {
+      "t": "Old things, new owners",
+      "c": "cyan",
+      "src": "burimi/img-8356/2019_11_old-bazaar-in-kruja.jpg",
+      "alt": "Traditional costumes and antiques in the bazaar of Kruja"
+    },
+    {
+      "t": "The souvenir shop",
+      "c": "yellow",
+      "src": "burimi/img-7683/2019_10_Kruja-Bazaar.jpg",
+      "alt": "Two children at a souvenir shop in the bazaar of Kruja"
+    }
+  ],
+  "tours_title": "Tours that go to Kruja",
+  "tours": [
+    7683,
+    8356
+  ],
+  "cta": "Plan your day in Kruja",
+  "card": [
+    "history",
+    "Kruja"
+  ]
+}

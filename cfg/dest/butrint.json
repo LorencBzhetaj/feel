@@ -1,0 +1,56 @@
+{
+  "_burimi": "Posti i vjetër 9156",
+  "slug": "butrint",
+  "name": "Butrint",
+  "kicker": "Destination · Southern Albania",
+  "title": "Feel Butrint",
+  "lead": "An ancient city in the forest, with a lake around it.",
+  "accent": "yellow",
+  "seo": {
+    "title": "Butrint, Albania: Ancient City and National Park - Feel Albania",
+    "desc": "Feel Butrint, the first UNESCO World Heritage site in Albania: an ancient theatre, forest paths and water on every side."
+  },
+  "hero": {
+    "src": "burimi/img-dest/2019/11/Butrinti-National-Park-and-UNESCO-site.jpg",
+    "alt": "The ruins of Butrint in the forest beside the lake, from above"
+  },
+  "why_title": "Why Butrint feels like its own country",
+  "why": [
+    "Greeks, Romans and Byzantines all lived here. When the city was left empty, the forest came back and kept it.",
+    "Walk under the trees from the theatre to the water. Butrint is a national park too, so listen for the birds."
+  ],
+  "facts": [
+    {
+      "k": "World Heritage",
+      "v": "The first UNESCO site in Albania"
+    },
+    {
+      "k": "Where",
+      "v": "In the south of Albania"
+    },
+    {
+      "k": "Also",
+      "v": "A national park"
+    },
+    {
+      "k": "Good for",
+      "v": "Ancient history, nature"
+    }
+  ],
+  "banner": {
+    "src": "burimi/img-dest/2019/07/Butrinti-Amphitheater-on-Archaeological-Park-of-Butrinti-Saranda-UNESCO-site.jpg",
+    "alt": "The ancient theatre of Butrint with water on its floor",
+    "hand": "Sit where they sat",
+    "text": "The old theatre still has its stone seats."
+  },
+  "tours_note": "We have no fixed tour to Butrint yet. Tell us your dates and we will build one around you.",
+  "tours_title": "Also in the south",
+  "tours": [
+    9114
+  ],
+  "cta": "Ask us about Butrint",
+  "card": [
+    "history",
+    "Butrint"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "_burimi": "Turet e vjetra 7896, 7918; tour-destination tirana; postet 7395, 9282",
+  "slug": "tirana",
+  "name": "Tirana",
+  "kicker": "Destination · Central Albania",
+  "title": "Feel Tirana",
+  "lead": "Painted facades, old bunkers and a coffee on every corner.",
+  "accent": "orange",
+  "seo": {
+    "title": "Tirana, Albania: Walking Tours and Things to See - Feel Albania",
+    "desc": "Feel Tirana on foot: Skanderbeg Square, the clock tower, Et’hem Bey Mosque, Bunk’Art and the New Bazaar, with walking tours from a local family."
+  },
+  "hero": {
+    "src": "burimi/img-dest/2019/10/Skanderbeg-Square.jpg",
+    "alt": "Skanderbeg Square in Tirana with the mosque, the clock tower and the Skanderbeg statue"
+  },
+  "why_title": "Why Tirana surprises people",
+  "why": [
+    "In one walk you pass an Ottoman mosque, Italian ministries, a communist bunker and a new tower. Nobody planned them to stand together, and they do.",
+    "Start at Skanderbeg Square, climb the clock tower, go down into Bunk’Art 2 and finish among the stalls of the New Bazaar."
+  ],
+  "facts": [
+    {
+      "k": "Capital since",
+      "v": "1920"
+    },
+    {
+      "k": "Best way to see it",
+      "v": "On foot"
+    },
+    {
+      "k": "Clock tower",
+      "v": "Built in 1822"
+    },
+    {
+      "k": "Good for",
+      "v": "History, food, city life"
+    }
+  ],
+  "feel_title": "What to feel in Tirana",
+  "feel": [
+    {
+      "t": "The painted buildings",
+      "c": "cyan",
+      "src": "burimi/img-dest/2020/12/Visit-Tirana.jpg",
+      "alt": "Colourful painted apartment buildings on a street in Tirana"
+    },
+    {
+      "t": "Inside the bunker",
+      "c": "orange",
+      "src": "burimi/img-7896/2019_10_BunkArt-2.jpg",
+      "alt": "The dome of Bunk’Art 2 and the clock tower in Tirana"
+    },
+    {
+      "t": "The clock tower",
+      "c": "yellow",
+      "src": "burimi/img-7896/2019_07_Clock-Towr-Tirana.jpg",
+      "alt": "The clock tower of Tirana and the red ministry building"
+    },
+    {
+      "t": "The New Bazaar",
+      "c": "lime",
+      "src": "burimi/img-7896/2019_07_shutterstock_1274917105.jpg",
+      "alt": "Fruit and vegetable stalls in a covered market"
+    },
+    {
+      "t": "The city at night",
+      "c": "orange",
+      "src": "burimi/img-7918/2019_10_Tirana-by-Night.jpg",
+      "alt": "The clock tower and the mosque of Tirana lit at night"
+    },
+    {
+      "t": "Beans in clay",
+      "c": "yellow",
+      "src": "burimi/img-7896/2019_07_shutterstock_752233582.jpg",
+      "alt": "Baked beans in a clay dish"
+    }
+  ],
+  "tours_title": "Tours that go to Tirana",
+  "tours": [
+    7896,
+    7918
+  ],
+  "cta": "Walk Tirana with us",
+  "card": [
+    "history",
+    "Tirana"
+  ]
+}
