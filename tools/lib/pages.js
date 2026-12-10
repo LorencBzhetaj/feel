@@ -105,6 +105,8 @@ async function home({ put, CSS, WA }) {
     ['korab', 'Korab · mountains', 'orange'],
   ]) places.push(await tile('tg-home__place', { href: `/destinations/${s}/`, src: src || dests[s].hero.src, alt: alt || dests[s].hero.alt, t, c, sizes: S6 }));
   const tcards = []; for (const id of [6457, 6478, 6517]) tcards.push(await card(id));
+  const fcards = []; for (const id of Object.keys(tours)) fcards.push(await card(id, { find: true }));
+  const byPlace = Object.values(dests).filter(d => !d.tours_note).map(d => [d.slug, d.card[1]]).sort((a, b) => a[1].localeCompare(b[1]));
   const taste = [];
   for (const [t, c, n, alt] of [
     ['Lamb on the spit', 'orange', 'lamb', 'A woman and a man turning a lamb on the spit on the grass'], ['Fresh cheese and cream', 'yellow', 'cheese', 'Fresh cream in a bowl on a red checked cloth'],
@@ -123,8 +125,16 @@ ${CSS('tg-home')}
     <header class="tg-home__top">
       ${await img('home', 'burimi/img-dest/2019/07/Valbone-Alps.jpg', { widths: BIG, sizes: FULL, alt: 'Autumn trees below the rocky peaks of Valbona', cls: 'tg-home__hero', high: true })}
       <div class="tg-home__card"><h1>Feel Albania <br>with every step.</h1><p class="tg-home__lead">Family-run tours across Albania: mountains, lakes, sea and old stone cities.</p>
-        <form class="tg-home__find" action="/tours/" method="get"><label>I want to feel<select name="feel"><option value="">Everything</option>${Object.keys(FEEL).map(k => `<option value="${k}">The ${k}</option>`).join('')}</select></label><label>I have<select name="days"><option value="">Any number of days</option><option value="1">1 day</option><option value="2-3">2 to 3 days</option><option value="4">4 days or more</option></select></label><button class="fa-btn fa-btn--yellow" type="submit">Find my tour</button></form></div>
+        <form class="tg-home__find" action="/tours/" method="get"><label>I want to feel<select name="feel"><option value="">Everything</option>${Object.keys(FEEL).map(k => `<option value="${k}">The ${k}</option>`).join('')}<optgroup label="A place">${byPlace.map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join('')}</optgroup></select></label><label>I have<select name="days"><option value="">Any number of days</option><option value="1">1 day</option><option value="2">2 days</option><option value="3">3 days</option><option value="4-7">4 to 7 days</option><option value="8-30">8 days or more</option></select></label><label>People<input type="number" name="people" min="1" max="30" value="2" inputmode="numeric"></label><label>Starting from<select name="start"><option value="">Anywhere</option><option value="tirana">Tirana</option><option value="shkodra">Shkodra</option></select></label><button class="fa-btn fa-btn--yellow" type="submit">Find my tour</button></form></div>
     </header>
+    <section class="tg-home__res" aria-labelledby="h-res" hidden>
+      <div class="tg-home__h"><div><h2 class="fa-h2" id="h-res" tabindex="-1">Tours for you</h2><p class="tg-home__res-s" role="status"></p></div><button class="tg-home__res-x" type="button">Clear search</button></div>
+      <div class="fa-tcards tg-home__res-a"></div>
+      <p class="tg-home__res-m"><button class="fa-btn fa-btn--line tg-home__res-more" type="button" hidden>Show all</button></p>
+      <div class="tg-home__res-near" hidden><h3>Close to what you want</h3><div class="fa-tcards"></div></div>
+      <p class="tg-home__res-ask">Not what you imagine? <a href="/contact/">Ask for your own tour</a> or <a data-wa href="${WA}" rel="noopener" target="_blank">write on WhatsApp</a>.</p>
+    </section>
+    <template id="tg-find-cards">${fcards.join('')}</template>
     <section class="tg-home__sec" aria-labelledby="h-feel"><h2 class="fa-h2 is-mid" id="h-feel">How do you want to feel Albania?</h2><div class="tg-home__feels">${feels.join('')}</div></section>
     <section class="tg-home__sec" aria-labelledby="h-places"><div class="tg-home__h"><h2 class="fa-h2" id="h-places">Places to feel</h2><a href="/destinations/">All destinations</a></div><div class="tg-home__six">${places.join('')}</div></section>
   </div>
@@ -143,6 +153,7 @@ ${CSS('tg-home')}
   <section class="tg-home__soft tg-home__follow"><div class="fa-wrap"><div><p class="tg-home__k">#FeelAlbania</p><h2 class="fa-h2">Follow the feeling</h2><p class="tg-home__p">Photos, videos and real moments from our guests. Tag your trip with #FeelAlbania.</p></div><p class="tg-home__soc">${soc.map(([t, u, c]) => `<a class="fa-pill fa-pill--${c}" href="${u}" rel="noopener" target="_blank">${t}</a>`).join('')}</p></div></section>
   <section class="tg-home__cta"><div class="fa-wrap"><h2 class="fa-h2">Your first step starts with a message</h2><a class="fa-btn fa-btn--dark" href="${WA}" rel="noopener" target="_blank">WhatsApp +355 68 338 8205</a><p><a href="mailto:info@feel-albania.com">info@feel-albania.com</a></p></div></section>
 </div>
+<script src="/wp-content/uploads/tg-blocks/tg-home.js" defer></script>
 `);
 }
 

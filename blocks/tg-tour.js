@@ -41,6 +41,11 @@
   }
   function syncWa() { wa.setAttribute('href', base + '?text=' + encodeURIComponent(waText())); }
   f.addEventListener('input', syncWa); f.addEventListener('change', syncWa); syncWa();
+  /* nga kërkimi te Home: /tour/<slug>/?people=2&start=tirana → formulari i plotësuar dhe çmimi i grupit */
+  var q0 = new URLSearchParams(location.search), qp = q0.get('people'), qs = (q0.get('start') || '').toLowerCase(), st = f.elements.start;
+  if (/^\d{1,2}$/.test(qp || '') && +qp >= 1 && +qp <= 30) { f.elements.people.value = +qp; touched = true; }
+  if (qs && st && st.options) [].some.call(st.options, function (o) { if (o.text.toLowerCase().indexOf(qs) === 0) { st.value = o.value; return true; } });
+  if (touched) { syncPrice(); syncWa(); }
   function say(text, ok) { msg.textContent = text; msg.className = 'tg-tour__msg ' + (ok ? 'is-ok' : 'is-bad'); }
   f.addEventListener('submit', function (e) {
     e.preventDefault();

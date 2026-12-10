@@ -37,9 +37,10 @@ Të matura nga pikselët e PDF-ve: bg #ffffff · kartat #f6f6f4 · vend-mbajtës
 - 2026-12-09 — Redaktimi i tureve: me JSON nga sesioni (përdoruesi s'kërkoi editim te wp-admin; shtohet më vonë nëse kërkohet).
 - 2026-12-10 — **Çmimi i turit**: faqja tregon "from €X"; sapo vizitori prek formularin, del totali sipas personave + për person (cfg/cmimet.json, totale grupi nga siti i vjetër). null ose mungesë = "We will send you the price". Çmimi i shfaqur shkon te kërkesa dhe te WhatsApp.
 - 2026-12-10 — **Thethi u miratua** si model për destinacionet. Në fund të punës, para lançimit: **audit i fotove** (disa s'janë të qarta).
+- 2026-12-10 — **Home u miratua**, me kusht që "Find my tour" të japë rezultatet te vetë Home (jo te /tours/): ndjesia ose vendi + ditët + personat + nisja, çmimi i grupit, turet e afërta me arsyen. Kodi: blocks/tg-home.js; etiketat shtesë: ALSO te tools/lib/card.js. Zgjedhjet kalojnë te formulari i turit me ?people=&start=.
 
 ## Gjendja
-Në staging (2026-12-10): 22 turet (ID 5, 7–27), /tours/ (28), /destinations/ (29) + 15 destinacione (30, 32–45), /contact/ (46), home (47, page_on_front). Presin miratimin: Home, Contact, /destinations/.
+Në staging (2026-12-10): 22 turet (ID 5, 7–27), /tours/ (28), /destinations/ (29) + 15 destinacione (30, 32–45), /contact/ (46), home (47, page_on_front). Presin miratimin: Contact, /destinations/.
 Mbeten: Feel Guide + postet, Feel Heritage, UNESCO, Our family, For creators, Services ×3, privacy/terms, 404, harta 301, pastaj auditi i fotove. Lidhjet e menusë/footer-it drejt tyre japin 404 deri atëherë.
 Te Home mungojnë me qëllim: review-t, Stories, harta "Draw your Feel Albania", Vjosa/Narta/Bunker beach, Media bank. Te Contact: "Changes and cancellation".
 Pyetjet për klientin: TURET-PER-KLIENTIN.md + PILOTI-1-TURI.md.
