@@ -154,3 +154,24 @@
 .tg-more .fa-hero__card h1{overflow-wrap:normal;hyphens:none}
 .tg-more .fa-hero__card h1.is-long{font-size:clamp(25px,3vw,38px)}
 @media (max-width:640px){.tg-more .fa-hero__card h1.is-long{font-size:min(6.5vw,28px)}}
+/* harta UNESCO */
+.tg-more__map{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:12px 40px;margin-top:28px;padding:24px 32px;border-radius:24px;background:var(--fa-line)}
+.tg-more__map svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto}
+.tg-more__map text{font:700 14px var(--tg-font-body);fill:var(--fa-ink)}
+.tg-more__map svg a:hover text,.tg-more__map svg a:focus text{text-decoration:underline}
+.tg-more__map ul{display:grid;gap:10px}
+.tg-more__map li a{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:12px;background:#fff;font-weight:700;text-decoration:none}
+.tg-more__map li i{flex:0 0 14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px var(--fa-ink)}
+.tg-more__map li span{margin-left:auto;font-size:13px;font-weight:500;color:var(--fa-ink-2)}
+@media (max-width:800px){.tg-more__map{grid-template-columns:minmax(0,1fr);padding:18px 16px}}
+/* Media bank */
+.tg-more__bank{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:20px}
+.tg-more__bank figure{position:relative;margin:0}
+.tg-more__bank img{display:block;width:100%;aspect-ratio:1.15;object-fit:cover;border-radius:16px}
+.tg-more__bank .fa-pill{position:absolute;left:8px;bottom:8px}
+.tg-more__pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.tg-more__pics img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px}
+.tg-more .fa-rev{margin-bottom:8px}
+@media (max-width:960px){.tg-more__bank{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:480px){.tg-more__bank{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tg-more__map text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}

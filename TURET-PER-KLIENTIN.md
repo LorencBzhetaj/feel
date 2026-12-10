@@ -87,5 +87,7 @@ Faktet vijnë nga turet dhe postet e vjetra. Kontrolloji:
 6. **For creators**: kush u përgjigjet gazetarëve, a ka Media bank (foto të lira për shtypin)?
 7. **Our family, "We tell you honestly / WhatsApp on the road"**: premtime nga template-i, a qëndrojnë?
 8. **UNESCO**: a bëni vizita te liqeni i Ohrit (Lin) dhe te pyjet e ahut (Gashi)? Tani butoni thotë vetëm "Ask about a visit".
-9. Nga udhëzuesit e vjetër u hoqën të dhënat e vjetruara: kursi i këmbimit, përqindjet e feve, adresa e terminalit të autobusëve, tarifat e trenit, "i vetmi aeroport".
-10. Foto që mungojnë: xhubleta dhe iso-polifonia (tani panel me ngjyrë).
+9. Udhëzuesit kanë tani kursin (dhjetor 2026), fetë (INSTAT 2023) dhe terminalet e Tiranës. Mungojnë ende: tarifat e trenit.
+10. Foto që mungojnë: një xhubletë e vërtetë dhe një grup iso-polifonie (tani ka foto nga Lepusha dhe Kelmendi).
+11. **Adresa**: faqja thotë "Rruga Lord Bajron, Tirana", por pin-i ynë i Google Maps është "Bulevardi Skënderbeu, Shkodër". Cila është zyra, apo janë dy?
+12. **Media bank**: cilat foto i keni vetë dhe mund t'i lironi për shtypin?

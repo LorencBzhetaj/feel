@@ -111,3 +111,15 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .fa-hero > img { height: 280px; border-radius: 20px; }
   .fa-hero__card { position: relative; left: auto; bottom: auto; width: calc(100% - 28px); margin: -56px auto 0; padding: 20px 22px 22px; }
 }
+
+/* Review-t (Home, Our family) */
+.fa-rev { margin-top: 56px; }
+.fa-rev__in { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 20px; }
+.fa-rev__box { display: flex; flex-direction: column; margin: 0; padding: 22px 24px 24px; border-top: 5px solid var(--c); border-radius: 18px; background: var(--fa-soft); color: var(--fa-ink); text-decoration: none; }
+.fa-rev__box strong { font-size: 36px; font-weight: 800; line-height: 1.15; }
+.fa-rev__box small { font-size: 16px; font-weight: 600; color: var(--fa-ink-2); }
+.fa-rev__box span, .fa-rev__box figcaption { color: var(--fa-ink-2); font-size: 14px; }
+.fa-rev__box b { margin-top: 14px; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }
+.fa-rev__box blockquote { margin: 0 0 12px; font-size: 19px; font-weight: 700; line-height: 1.4; }
+.fa-rev__n { margin: 10px 0 0; font-size: 12px; color: var(--fa-ink-2); }
+@media (max-width: 800px) { .fa-rev__in { grid-template-columns: minmax(0, 1fr); gap: 12px; } }

@@ -116,3 +116,16 @@
  .tg-home__coast.fa-hero>img{object-position:8% 50%}
  .tg-home__her::after{background:linear-gradient(0deg,rgba(0,0,0,.8),rgba(0,0,0,.55))}
 }
+
+/* PROVË GLASS (2026-12-10): vlen vetëm me klasën is-glass te .tg-home__top. Kthimi: GLASS=false te tools/lib/pages.js */
+.tg-home__top.is-glass{position:relative;margin-top:12px;padding:72px 24px 48px;border-radius:24px;overflow:hidden;background:var(--fa-ink)}
+.is-glass .tg-home__hero{position:absolute;inset:0;height:100%;border-radius:0}
+.is-glass .tg-home__card{margin:0 auto;width:min(700px,100%);background:rgba(22,32,32,.36);text-shadow:0 1px 10px rgba(0,0,0,.35);-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);border:1px solid rgba(255,255,255,.38);box-shadow:0 30px 60px -28px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.3);color:#fff}
+.is-glass .tg-home__lead{color:#fff;font-weight:500}
+.is-glass .tg-home__find select,.is-glass .tg-home__find input,.is-glass .fa-btn{text-shadow:none}
+.is-glass .tg-home__find select,.is-glass .tg-home__find input{border-color:rgba(255,255,255,.7);background:rgba(255,255,255,.88);color:var(--fa-ink)}
+@media (prefers-reduced-transparency:reduce){.is-glass .tg-home__card{background:#2e2e2e}}
+@media (max-width:640px){.tg-home__top.is-glass{padding:clamp(8px,calc(100svh - 440px),150px) 8px 8px;border-radius:20px}.is-glass .tg-home__card{border-radius:14px;padding:16px 9px 10px}}
+.tg-home__btns{display:flex;flex-wrap:wrap;gap:10px;margin:0!important}
+.tg-home__white{background:#fff;color:var(--fa-ink)}
+@media (max-width:640px) and (max-height:600px){.is-glass .tg-home__card{padding:10px 9px}.is-glass .tg-home__card h1{font-size:25px}.is-glass .tg-home__lead{margin:4px -4px 6px}.is-glass .tg-home__find{gap:6px}.is-glass .tg-home__find .fa-btn{min-height:46px}}
