@@ -20,7 +20,7 @@ Për t'u kontrolluar:
 | 6130 private-4wd-day-tour-to-thethi-national-park | €45 | €180 | €200 | 1 Person=180; 2 Persons=200; 3 Persons=240; 4 Persons=280; 5  Persons=325; 6  Persons=390 |
 | 6132 explore-shala-river-komani-lake-within-a-day | €40 | €50 | €100 | 1 Persons=50; 2 Persons=100; 3 Persons=150; 4 Persons=200; 5 Persons=250 |
 | 6133 exploring-best-thethis-attractions-in-two-da | €90 | €240 | €280 | 1 Persons=240; 2 persons=280; 3 Persons=360; 4 Persons=420; 5 Persons=500; 6 Persons=600; 7 Persons=700 |
-| 6138 2-days-tour-to-komani-lake-and-shala-river | €160 | €160 | €2 | 1 Persons=160; 2 Persons=2; 3 Persons=480; 4 Persons=640; 5 Persons=800 |
+| 6138 2-days-tour-to-komani-lake-and-shala-river | €160 | €160 | €320 | 1 Persons=160; 2 Persons=320 (shuma ishte te një fushë tjetër); 3 Persons=480; 4 Persons=640; 5 Persons=800 |
 | 6444 3-day-tour-to-komani-lake-valbona-valley-and | €130 | – | – | s'ka tabelë |
 | 6457 4-day-adventure-to-albania-alps-komani-lake- | €200 | €350 | €510 | 1 Persons=350; 2 persons=510; 3  Persons=710; 4 Persons=920; 5  Persons=1125; 6  Persons=1320; 7 persona=1540; 8 Persons=1760; 9 Persons=1980; 10 Persons=2200 |
 | 6478 one-day-tour-to-komani-lake-and-shala-river- | €55 | – | – | 3 Persons=297; 4 Persons=360; 5 Persons=400; 6 Persons=462; 7 Persons=525; 8 Persons=560 |
