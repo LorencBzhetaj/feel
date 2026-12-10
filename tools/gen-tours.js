@@ -5,6 +5,7 @@ const fs = require('fs'), path = require('path'), sharp = require('sharp');
 const ROOT = path.resolve(__dirname, '..');
 const IMG_URL = '/wp-content/uploads/tg-img/tours/';
 const WA = '355683388205';
+const PRICES = JSON.parse(fs.readFileSync(path.join(ROOT, 'cfg/cmimet.json'), 'utf8'));   // totali i grupit sipas personave
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 /* HTML i vjetër → HTML i pastër: vetëm p, br, ul, li, strong, em, a. Lidhjet e domenit të vjetër → shtigje relative nga rrënja. */
@@ -158,9 +159,10 @@ ${full}
       </div>
 
       <aside class="tg-tour__side" aria-label="Ask for this tour">
-        <form class="tg-tour__card" id="tg-ask" novalidate>
+        <form class="tg-tour__card" id="tg-ask" data-from="${t.price_from}" data-prices="${esc(JSON.stringify(PRICES[id] || {}))}" novalidate>
           <div class="fa-stripe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
           <p class="tg-tour__price"><small>from</small> <strong>€${t.price_from}</strong></p>
+          <p class="tg-tour__price-n" role="status" aria-live="polite"></p>
           ${t.price_note ? `<p class="tg-tour__promo">${esc(t.price_note)}</p>` : ''}
           <input type="hidden" name="tour" value="${esc(t.title)}">
           <label>Your date<input type="date" name="date"></label>

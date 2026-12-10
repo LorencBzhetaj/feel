@@ -122,6 +122,10 @@
 .tg-tour__card .fa-stripe{margin:0 -24px 8px}
 .tg-tour__price{margin:6px 0 0;font-size:13px;color:var(--fa-ink-2)}
 .tg-tour__price strong{font-size:38px;font-weight:800;color:var(--fa-ink);letter-spacing:-.02em}
+.tg-tour__price.is-total{display:flex;flex-direction:column-reverse;gap:2px}
+.tg-tour__price.is-total strong{line-height:1.1}
+.tg-tour__price-n{margin:-10px 0 0;font-size:13px;font-weight:600;color:var(--fa-ink)}
+.tg-tour__price-n:empty{display:none}
 .tg-tour__promo{justify-self:start;margin:-8px 0 2px;font-size:12px;font-weight:700;background:rgba(255,197,34,.22);color:var(--fa-ink);border-radius:999px;padding:4px 12px}
 .tg-tour__card label{display:grid;gap:6px;font-size:12px;font-weight:700}
 .tg-tour__card input,.tg-tour__card select,.tg-tour__card textarea{width:100%;min-height:48px;border:1px solid var(--fa-line);border-radius:12px;padding:10px 14px;font:500 15px var(--tg-font-body);color:var(--fa-ink);background:#fff;transition:border-color .2s,box-shadow .2s}
@@ -132,6 +136,7 @@
 .tg-tour__card .fa-btn{width:100%;min-height:52px;border-radius:12px;font-size:15px}
 .tg-tour__ask{transition:transform .15s,box-shadow .2s}
 .tg-tour__ask:hover{transform:translateY(-1px);box-shadow:0 10px 24px -8px rgba(255,197,34,.9)}
+.tg-tour__card [hidden]{display:none}
 .tg-tour__msg{margin:0;font-size:14px;font-weight:600}
 .tg-tour__msg:empty{display:none}
 .tg-tour__msg.is-ok{color:#1f6b2f}.tg-tour__msg.is-bad{color:#b42318}

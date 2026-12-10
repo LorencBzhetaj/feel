@@ -33,6 +33,7 @@ function tg_request_fields() {
 		'date'    => array( 'label' => 'Date', 'max' => 60 ),
 		'people'  => array( 'label' => 'People', 'max' => 20 ),
 		'start'   => array( 'label' => 'Start from', 'max' => 60 ),
+		'price'   => array( 'label' => 'Price shown on the page', 'max' => 60 ),
 		'message' => array( 'label' => 'Message', 'max' => 3000, 'area' => true ),
 		'page'    => array( 'label' => 'Sent from', 'max' => 300 ),
 	);
