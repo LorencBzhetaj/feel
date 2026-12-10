@@ -71,9 +71,21 @@ Faktet vijnë nga turet dhe postet e vjetra. Kontrolloji:
 - Komani: 2.5 orë deri te trageti (nga Tirana ose Shkodra), 1.5 orë me varkë deri te Shala. Korça: 3 orë nga Tirana. Korab: 3.5 orë. Deçani: gati 4 orë.
 - Apollonia: posti i vjetër thotë 12 km nga Fieri, turi thotë 13 milje. Faqja tregon 12 km.
 - Butrint dhe Gjipe s'kanë tur; faqja thotë "We have no fixed tour yet".
-- Home: shkruan "Four UNESCO sites" (template); siti i vjetër flet për 7. Cili numër mbetet?
+- ~~UNESCO: cili numër?~~ U verifikua te faqet zyrtare të UNESCO-s (2026-12-10): 4 vende + 5 tradita të gjalla.
 - Home: duhen review të vërteta (teksti, emri, vendi, turi, data).
 - Home: Vjosa, Narta lagoon dhe Bunker beach ishin te template-i, por s'ka tekst për to.
 - Home: harta "Draw your Feel Albania": e ndërtojmë? S'ka dizajn për faqen e saj.
 - Home: "See coast tours" u bë "Ask for a coast tour", sepse s'ka ture për bregdetin e jugut.
 - Contact: kushtet e ndryshimit dhe anulimit; si bëhet pagesa pas konfirmimit; orari i zyrës.
+
+## Faqet e reja (2026-12-10): për t'u konfirmuar
+1. **Our family**: kulla e vitit 1922 dhe 13 dhomat janë nga siti i vjetër. Janë ende të sakta? Emrat dhe rolet e familjes? Viti kur nisi Thethi Guide? (Nuk e kemi vënë shifrën e vjetër "rreth 2,000 mysafirë në një sezon".)
+2. **Privacy dhe Terms** janë draft: t'i lexojë klienti, mundësisht edhe një jurist. Emri ligjor i firmës / NIPT?
+3. **Anulimi**: disa ture thonë "rimbursim i plotë deri 24 orë para". A vlen për të gjitha?
+4. **Grupi minimal**: nëse s'plotësohet, ofrohet datë tjetër, tur tjetër ose rimbursim i plotë. E saktë?
+5. **Transfers / Guides / Accommodation**: çmime orientuese, gjuhët e guidave, a jeni ende anëtar i ATA?
+6. **For creators**: kush u përgjigjet gazetarëve, a ka Media bank (foto të lira për shtypin)?
+7. **Our family, "We tell you honestly / WhatsApp on the road"**: premtime nga template-i, a qëndrojnë?
+8. **UNESCO**: a bëni vizita te liqeni i Ohrit (Lin) dhe te pyjet e ahut (Gashi)? Tani butoni thotë vetëm "Ask about a visit".
+9. Nga udhëzuesit e vjetër u hoqën të dhënat e vjetruara: kursi i këmbimit, përqindjet e feve, adresa e terminalit të autobusëve, tarifat e trenit, "i vetmi aeroport".
+10. Foto që mungojnë: xhubleta dhe iso-polifonia (tani panel me ngjyrë).

@@ -17,5 +17,19 @@
   {"path":"/destinations/tirana/","title":"Tirana","block":"dest-tirana"},
   {"path":"/destinations/valbona/","title":"Valbona","block":"dest-valbona"},
   {"path":"/contact/","title":"Contact","block":"contact"},
-  {"path":"/home/","title":"Feel Albania","block":"home","front":true}
+  {"path":"/home/","title":"Feel Albania","block":"home","front":true},
+  {"path":"/feel-guide/","title":"Feel Guide","block":"feel-guide"},
+  {"path":"/feel-guide/plan-your-trip/","title":"Plan your trip","block":"guide-trip"},
+  {"path":"/feel-guide/food-and-drink/","title":"Food and drink","block":"guide-food"},
+  {"path":"/feel-guide/about-albania/","title":"About Albania","block":"guide-albania"},
+  {"path":"/feel-guide/heritage/","title":"Feel Heritage","block":"heritage"},
+  {"path":"/feel-guide/heritage/unesco/","title":"UNESCO in Albania","block":"unesco"},
+  {"path":"/our-family/","title":"Our family","block":"our-family"},
+  {"path":"/for-creators/","title":"For creators","block":"for-creators"},
+  {"path":"/services/","title":"Services","block":"services"},
+  {"path":"/services/transfers/","title":"Transfers","block":"service-transfers"},
+  {"path":"/services/guides/","title":"Guides","block":"service-guides"},
+  {"path":"/services/accommodation/","title":"Accommodation","block":"service-accommodation"},
+  {"path":"/privacy/","title":"Privacy","block":"privacy"},
+  {"path":"/terms/","title":"Terms","block":"terms"}
 ]

@@ -39,5 +39,20 @@
   "dest-valbona": "/destinations/valbona/",
   "destinations": "/destinations/",
   "contact": "/contact/",
-  "home": "/"
+  "home": "/",
+  "feel-guide": "/feel-guide/",
+  "guide-trip": "/feel-guide/plan-your-trip/",
+  "guide-food": "/feel-guide/food-and-drink/",
+  "guide-albania": "/feel-guide/about-albania/",
+  "heritage": "/feel-guide/heritage/",
+  "unesco": "/feel-guide/heritage/unesco/",
+  "our-family": "/our-family/",
+  "for-creators": "/for-creators/",
+  "services": "/services/",
+  "service-transfers": "/services/transfers/",
+  "service-guides": "/services/guides/",
+  "service-accommodation": "/services/accommodation/",
+  "privacy": "/privacy/",
+  "terms": "/terms/",
+  "page-404": "/404/"
 }

@@ -14,6 +14,8 @@ if ( have_posts() ) {
 			echo '</article>';
 		}
 	}
+} elseif ( is_404() && file_exists( wp_upload_dir()['basedir'] . '/tg-blocks/page-404.html' ) ) {
+	fa_global_block( 'page-404' );
 } else {
 	echo '<div class="fa-wrap fa-plain"><h1>Page not found</h1><p><a href="' . esc_url( home_url( '/' ) ) . '">Back to the home page</a></p></div>';
 }

@@ -38,11 +38,16 @@ Të matura nga pikselët e PDF-ve: bg #ffffff · kartat #f6f6f4 · vend-mbajtës
 - 2026-12-10 — **Çmimi i turit**: faqja tregon "from €X"; sapo vizitori prek formularin, del totali sipas personave + për person (cfg/cmimet.json, totale grupi nga siti i vjetër). null ose mungesë = "We will send you the price". Çmimi i shfaqur shkon te kërkesa dhe te WhatsApp.
 - 2026-12-10 — **Thethi u miratua** si model për destinacionet. Në fund të punës, para lançimit: **audit i fotove** (disa s'janë të qarta).
 - 2026-12-10 — **Home u miratua**, me kusht që "Find my tour" të japë rezultatet te vetë Home (jo te /tours/): ndjesia ose vendi + ditët + personat + nisja, çmimi i grupit, turet e afërta me arsyen. Kodi: blocks/tg-home.js; etiketat shtesë: ALSO te tools/lib/card.js. Zgjedhjet kalojnë te formulari i turit me ?people=&start=.
+- 2026-12-10 — **Postet e vjetra (60) NUK kalohen për momentin** (vendim i përdoruesit). Feel Guide nuk i lidh; te harta 301 janë të shënuara si të pazgjidhura. Duhen vendosur para lançimit (kalim ose 301), përndryshe japin 404.
+- 2026-12-10 — UNESCO e verifikuar te whc/ich.unesco.org: 4 vende + 5 tradita të gjalla (template-i thoshte ndryshe për traditat).
 
 ## Gjendja
-Në staging (2026-12-10): 22 turet (ID 5, 7–27), /tours/ (28), /destinations/ (29) + 15 destinacione (30, 32–45), /contact/ (46), home (47, page_on_front). Presin miratimin: Contact, /destinations/.
-Mbeten: Feel Guide + postet, Feel Heritage, UNESCO, Our family, For creators, Services ×3, privacy/terms, 404, harta 301, pastaj auditi i fotove. Lidhjet e menusë/footer-it drejt tyre japin 404 deri atëherë.
-Te Home mungojnë me qëllim: review-t, Stories, harta "Draw your Feel Albania", Vjosa/Narta/Bunker beach, Media bank. Te Contact: "Changes and cancellation".
+Në staging (2026-12-10): 22 turet (ID 5, 7–27), /tours/ (28), /destinations/ (29) + 15 destinacione (30, 32–45), /contact/ (46), home (47, page_on_front), Feel Guide (48) + 3 udhëzues (49–51), Heritage (52), UNESCO (53), Our family (54), For creators (55), Services (56) + 3 (57–59), Privacy (60), Terms (61), 404 (bllok page-404).
+Presin miratimin: Contact, /destinations/, të gjitha faqet 48–61 (Privacy/Terms = draft, t'i lexojë klienti).
+Mbeten: vendimi për postet, çmimet që mungojnë, auditi i fotove, kërkesë prove me email real, lançimi.
+Harta 301: plugin/tg-blocks/site-redirects.php (vepron vetëm kur faqja është 404); kontroll: tools/inv/redirects-check.php me inventari/urls-sitemap.tsv.
+Fotot nga template-i: pas tpl-crop.js → node tools/inv/tpl-clean.js (heq buzët/qoshet e bardha); pastaj fshi webp-të e vjetra te assets/tg-img, sepse img.js s'i rigjeneron.
+Te Home mungojnë me qëllim: review-t, Stories, harta "Draw your Feel Albania", Vjosa/Narta/Bunker beach, Media bank. Te UNESCO mungon harta.
 Pyetjet për klientin: TURET-PER-KLIENTIN.md + PILOTI-1-TURI.md.
-Faqet: cfg/dest/*.json, tools/lib/card.js, tools/lib/pages.js (hub, contact, home) → node tools/gen-pages.js; faqe e re WP: cfg/faqet.json + tools/inv/pages-create.php. Fotot nga template-i: tools/inv/tpl-crop.js. Përmbajtja e vjetër: burimi/posts-all.json.
+Faqet: cfg/dest/*.json, tools/lib/card.js, tools/lib/pages.js (hub, contact, home), tools/lib/more.js (faqet e tjera) → node tools/gen-pages.js; faqe e re WP: cfg/faqet.json + tools/inv/pages-create.php. Fotot nga template-i: tools/inv/tpl-crop.js. Përmbajtja e vjetër: burimi/posts-all.json.
 Rrjedha e tureve: tools/inv/tour-cfg.js (cfg nga burimi/tours-all.json; alt-et te cfg/foto-alt.json) → tools/gen-tours.js → tools/tours-check.js → bash tools/deploy-blocks.sh. QA lokale: bash tools/render-local.sh <url...> + preview-staging-render (një lidhje SSH; shumë lidhje radhazi bllokojnë portin 222).

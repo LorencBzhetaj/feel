@@ -35,7 +35,7 @@ ${CSS('tg-page')}
 
 async function contact({ put, CSS, WA }) {
   const opts = Object.values(tours).sort((a, b) => a.days - b.days || a.title.localeCompare(b.title)).map(t => `<option>${esc(t.title)}</option>`).join('');
-  put('contact', '/contact/', `<!-- GJENERUAR nga tools/gen-pages.js (tools/lib/pages.js). Burimi: template "Kontakti dhe kërkesa". "Changes and cancellation" pret tekstin nga klienti -->
+  put('contact', '/contact/', `<!-- GJENERUAR nga tools/gen-pages.js (tools/lib/pages.js). Burimi: template "Kontakti dhe kërkesa". "Changes and cancellation": nga kushtet te turet e vjetra, pret miratimin -->
 ${CSS('tg-page')}
 <div class="tg-page tg-contact" data-seo-title="Contact Feel Albania: Ask for Your Tour" data-seo-desc="Tell us your dates and what you want to feel. Write to Feel Albania by form, WhatsApp, phone or email. Sending a request is not a payment.">
   <div class="fa-wrap">
@@ -56,7 +56,7 @@ ${CSS('tg-page')}
           <label class="is-wide">Tell us what you want to feel<textarea name="message" rows="5" maxlength="3000"></textarea></label>
           <label class="fa-vh" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
         </div>
-        <div class="tg-contact__send"><button class="fa-btn fa-btn--dark" type="submit">Send my request</button><span>Sending a request is not a payment.</span></div>
+        <div class="tg-contact__send"><button class="fa-btn fa-btn--dark" type="submit">Send my request</button><span>Sending a request is not a payment. <a href="/privacy/">How we use your data</a>.</span></div>
         <p class="tg-contact__msg" role="status" aria-live="polite" tabindex="-1"></p>
       </form>
       <div class="tg-contact__side">
@@ -69,6 +69,7 @@ ${CSS('tg-page')}
   <section class="tg-contact__how"><div class="fa-wrap">
     <div><h2>How it works</h2><ol><li>You send a request.</li><li>We reply with a plan and price.</li><li>You confirm and we hold your dates.</li></ol></div>
     <div><h2>Weather</h2><p>Mountain tours depend on weather. We tell you early if the plan changes.</p></div>
+    <div><h2>Changes and cancellation</h2><p>If bad weather cancels a tour, we offer another date or a full refund. See <a href="/terms/">our terms</a>.</p></div>
   </div></section>
   <div class="fa-wrap"><section class="tg-contact__map">
     <div class="tg-contact__frame"><button class="fa-btn fa-btn--line" type="button" data-map="https://www.google.com/maps?q=Feel+Albania,+Rruga+Lord+Bajron,+Tirana&amp;output=embed">Show the map</button><small>The map loads from Google.</small></div>
@@ -115,7 +116,7 @@ async function home({ put, CSS, WA }) {
   ]) taste.push(await tile('tg-home__place', { src: `${TPL}taste-${n}.jpg`, alt, t, c, sizes: S6 }));
   const seasons = [];
   for (const [n, t, c, alt] of [['spring', 'flowers and rivers', 'lime', 'Pink flowers in front of the mountains'], ['summer', 'sea and Alps', 'cyan', 'A sandy beach and blue sea below a green hill'], ['autumn', 'yellow valleys', 'orange', 'The stone church of Theth beside yellow trees'], ['winter', 'snow and silence', 'yellow', 'Deep snow below a mountain wall']])
-    seasons.push(await tile('tg-home__season', { href: '/feel-guide/', src: `${TPL}season-${n}.jpg`, alt, t: `Feel it in ${n} · ${t}`, c, sizes: S4 }));
+    seasons.push(await tile('tg-home__season', { href: `/feel-guide/#${n}`, src: `${TPL}season-${n}.jpg`, alt, t: `Feel it in ${n} · ${t}`, c, sizes: S4 }));
   const soc = [['Instagram', 'https://www.instagram.com/feelalbania/', 'lime'], ['YouTube', 'https://www.youtube.com/user/iFeelAlbania', 'yellow'], ['Facebook', 'https://www.facebook.com/FeelAlbania', 'cyan'], ['X', 'https://twitter.com/feelalbania', 'orange'], ['TripAdvisor', TRIP, 'lime'], ['Google Maps', MAPS, 'cyan']];
   put('home', '/', `<!-- GJENERUAR nga tools/gen-pages.js (tools/lib/pages.js). Burimi: template "Faqja kryesore e re".
      Mungojnë me qëllim: review-t, "Stories" (pas Feel Guide), harta "Draw your Feel Albania", Vjosa/Narta/Bunker beach (s'ka faqe), Media bank -->

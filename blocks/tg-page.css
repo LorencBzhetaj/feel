@@ -32,7 +32,7 @@
 .tg-contact__info dd:last-child{margin-bottom:0}
 .tg-contact__info a{text-underline-offset:3px}
 .tg-contact__how{background:var(--fa-soft);margin-top:56px;padding:40px 0 44px}
-.tg-contact__how .fa-wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px}
+.tg-contact__how .fa-wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 48px}
 .tg-contact__how h2{font-size:18px}
 .tg-contact__how p,.tg-contact__how ol{margin:10px 0 0!important;line-height:1.7}
 .tg-contact__how ol{counter-reset:n}
@@ -47,7 +47,7 @@
 .tg-contact__find .tg-contact__btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .tg-contact__trip{background:var(--fa-lime);color:var(--fa-ink)}
 @media (min-width:641px){.fa-hero--right .fa-hero__card{left:auto;right:22px}}
-@media (max-width:900px){.tg-contact__grid,.tg-contact__map{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){.tg-contact__how .fa-wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.tg-contact__grid,.tg-contact__map{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){
  .tg-page__cta{margin-top:52px}
  .tg-contact__grid{margin-top:34px}
