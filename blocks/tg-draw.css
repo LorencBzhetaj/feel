@@ -36,6 +36,7 @@
 .tg-draw__btns .fa-btn{min-height:50px;padding:12px 22px}
 .tg-draw__btns [data-wa]{background:var(--fa-cyan);color:var(--fa-ink)}
 .tg-draw__btns .fa-btn--line{background:transparent;border-color:#fff;color:#fff}
+.tg-draw__msg{overflow-wrap:anywhere}
 .tg-draw__card a{text-underline-offset:4px}.tg-draw__mail a{font-weight:700}
 @media (max-width:800px){
  .tg-draw__top{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:18px;padding-top:18px}

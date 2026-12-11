@@ -88,6 +88,14 @@
     if (d === 'clear') { pick = []; draw(true); chips[0].focus({ preventScroll: true }); }
     if (d === 'more') { lim = 99; showTours(); }
     if (d === 'save') paint().then(file).then(function (f) { var a = document.createElement('a'), u = URL.createObjectURL(f); a.href = u; a.download = f.name; a.click(); setTimeout(function () { URL.revokeObjectURL(u); }, 4000); msg.textContent = 'Saved as my-feel-albania.png in the downloads of your device.'; }).catch(function () { msg.textContent = 'Sorry, the card could not be saved.'; });
+    if (d === 'copy') {
+      var u = link(), ok = function () { msg.textContent = 'Link copied. Open it any time to see your map again.'; }, no = function () {   // pa clipboard API (shfletues i vjetër, jo https)
+        var t = document.createElement('textarea'), y = false; t.value = u; t.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.appendChild(t); t.select();
+        try { y = document.execCommand('copy'); } catch (x) {}
+        document.body.removeChild(t); b.focus({ preventScroll: true }); if (y) ok(); else msg.textContent = 'Copy this link: ' + u;
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(ok, no); else no();
+    }
     if (d === 'share') paint().then(file).then(function (f) { return navigator.share({ files: [f], text: 'My Feel Albania: ' + route() + ' #FeelAlbania ' + link() }); }).catch(function (x) { if (!x || x.name !== 'AbortError') msg.textContent = 'Sharing did not work here. Save the card and share it from your photos.'; });
   });
   try { if (navigator.canShare && navigator.canShare({ files: [new File([''], 'a.png', { type: 'image/png' })] })) one('[data-do=share]').hidden = false; } catch (e) {}
