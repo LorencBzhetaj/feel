@@ -49,7 +49,8 @@ Të matura nga pikselët e PDF-ve: bg #ffffff · kartat #f6f6f4 · vend-mbajtës
 - 2026-12-11 — **Katër faqet "Feel the…" u miratuan.** Në celular (≤640px) kutitë vetëm me tekst që rrinë njëra nën tjetrën bëhen **pa kuti**: shenjë e vogël ngjyre + vijë e hollë (Why feel it, Good to know, UNESCO Living heritage, For creators, review-t te Our family; **te Home review-t mbeten karta**). Kompjuteri s'ndryshon. I njëjti rregull për faqet e reja; kuti mbeten vetëm për gjëra që klikohen/hapen ose kanë foto.
 - 2026-12-11 — Glass në celular: fotoja ka përmasën e versionit të bardhë (--h te .is-glass, tg-home.css) dhe poshtë kartës vazhdon si pasqyrim (::before). Zgjedhja white/glass ende e hapur.
 - 2026-12-11 — **Feel Stories** (PDF "Feel Albania – homepage dhe Feel Stories"): të 60 postet e vjetra KALOHEN me të njëjtat URL (zëvendëson vendimin e 2026-12-10). Pilot: /stories/ + 2 histori (9521, 8327); 58 të tjerat pas miratimit (tani karta "Coming soon" pa lidhje). Autorët: vetëm emri + inicialet (GG/FA), pa bio e foto. Teksti fjalë për fjalë. "Guest voices" si filtër del kur të ketë histori të ftuarish.
-- 2026-12-11 — **"Draw your Feel Albania"**: vetëm u shpjegua, pret vendimin e përdoruesit.
+- 2026-12-11 — **"Draw your Feel Albania" u ndërtua** me kërkesë të përdoruesit: /draw-your-feel-albania/ (69) + shiriti te Home + lidhja te fundi. 15 destinacionet, turet nga `places` te card.js, karta PNG 1080×1350 (canvas), WhatsApp, ?places=a,b. Kodi: tools/lib/draw.js, blocks/tg-draw.css + .js. Faqja është propozimi ynë (template-i ka vetëm shiritin), pret miratimin.
+- 2026-12-11 — **58 historitë e tjera: PRITEN**, përdoruesi do ta thotë vetë kur zhvillohen. Mos i fillo pa fjalën e tij/saj.
 
 ## Gjendja
 Feel Stories: /stories/ (66), /the-legends/the-legend-of-rozafa/ (67), /blog/authentic-albanian-cuisine/ (68). Permalink-u i staging-ut: /%category%/%postname%/. Kodi: tools/lib/stories.js, cfg/stories.js (tema/lloji/teksti i kartës), cfg/stories-extra.js (alt-et, BUILT = historitë e ndërtuara), blocks/tg-story.css + tg-stories.js; postet WP: tools/inv/stories-create.php (lista JSON). Fotot: burimi/img-stories/ (jo në git).
@@ -59,7 +60,7 @@ Presin miratimin: Contact, /destinations/, faqet 48–61 (Privacy/Terms = draft,
 Mbeten: 58 historitë, çmimet që mungojnë, auditi i fotove, kërkesë prove me email real, lançimi.
 Harta 301: plugin/tg-blocks/site-redirects.php (vepron vetëm kur faqja është 404); kontroll: tools/inv/redirects-check.php me inventari/urls-sitemap.tsv.
 Fotot nga template-i: pas tpl-crop.js → node tools/inv/tpl-clean.js (heq buzët/qoshet e bardha); pastaj fshi webp-të e vjetra te assets/tg-img, sepse img.js s'i rigjeneron.
-Te Home mungojnë me qëllim: harta "Draw your Feel Albania", Vjosa/Narta/Bunker beach. Media bank = me kërkesë (pa shkarkim), derisa klienti të thotë cilat foto lirohen. Kufiri i Shqipërisë: tools/data/albania.json.
+Te Home mungojnë me qëllim: Vjosa/Narta/Bunker beach. Media bank = me kërkesë (pa shkarkim), derisa klienti të thotë cilat foto lirohen. Kufiri i Shqipërisë: tools/data/albania.json.
 Pyetjet për klientin: TURET-PER-KLIENTIN.md + PILOTI-1-TURI.md.
 Faqet: cfg/dest/*.json, tools/lib/card.js, tools/lib/pages.js (hub, contact, home), tools/lib/more.js (faqet e tjera) → node tools/gen-pages.js; faqe e re WP: cfg/faqet.json + tools/inv/pages-create.php. Fotot nga template-i: tools/inv/tpl-crop.js. Përmbajtja e vjetër: burimi/posts-all.json.
 Rrjedha e tureve: tools/inv/tour-cfg.js (cfg nga burimi/tours-all.json; alt-et te cfg/foto-alt.json) → tools/gen-tours.js → tools/tours-check.js → bash tools/deploy-blocks.sh. QA lokale: bash tools/render-local.sh <url...> + preview-staging-render (një lidhje SSH; shumë lidhje radhazi bllokojnë portin 222).

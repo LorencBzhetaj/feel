@@ -120,7 +120,7 @@ async function home({ put, CSS, WA }) {
     seasons.push(await tile('tg-home__season', { href: `/feel-guide/#${n}`, src: `${TPL}season-${n}.jpg`, alt, t: `Feel it in ${n} · ${t}`, c, sizes: S4 }));
   const soc = [['Instagram', 'https://www.instagram.com/feelalbania/', 'lime'], ['YouTube', 'https://www.youtube.com/user/iFeelAlbania', 'yellow'], ['Facebook', 'https://www.facebook.com/FeelAlbania', 'cyan'], ['X', 'https://twitter.com/feelalbania', 'orange'], ['TripAdvisor', TRIP, 'lime'], ['Google Maps', MAPS, 'cyan']];
   put('home', '/', `<!-- GJENERUAR nga tools/gen-pages.js (tools/lib/pages.js). Burimi: template "Faqja kryesore e re".
-     Mungojnë me qëllim: harta "Draw your Feel Albania", Vjosa/Narta/Bunker beach (s'ka faqe) -->
+     Mungojnë me qëllim: Vjosa/Narta/Bunker beach (s'ka faqe) -->
 ${CSS('tg-home')}
 <div class="tg-home" data-seo-title="Feel Albania: Family-Run Tours in Albania" data-seo-desc="Feel Albania with every step. Family-run tours across Albania: mountains, lakes, sea and old stone cities, from one day to eight.">
   <div class="fa-wrap">
@@ -147,6 +147,7 @@ ${CSS('tg-home')}
     <section class="tg-home__sec tg-home__coast fa-hero" style="--fa-accent:var(--fa-cyan)">${await img('home', TPL + 'home-coast.jpg', { widths: BIG, sizes: FULL, alt: 'A beach with sunshades and a boat on green water, from above' })}<div class="fa-hero__card"><h2 class="fa-h2">Feel the coast</h2><p>Hidden coves, white pebble beaches and clear water, from Vlora to Saranda.</p><a href="/contact/">Ask for a coast tour</a></div></section>
   </div>
   <section class="tg-home__fam">${await img('home', 'burimi/img-dest/2019/08/villa-gjecaj-theth.jpg', { widths: [480, 800, 1200, 1600], sizes: '(max-width:800px) 100vw, 50vw', alt: 'A table with ham, cheese and vegetables facing the mountains of Theth' })}<div><h2>Come as a guest. <br>Feel Albanian.</h2><p>In the mountains a given word is binding, and the house belongs to God and the guest.</p><p>It all began with Villa GJEÇAJ in Theth, today GJEÇAJ Guesthouse. Guests asked us to show them the village, and that became Thethi Guide. Tourism became our life, and the wish to show the whole country became Feel Albania, online since 2019.</p><a href="/our-family/">Read our family story</a></div></section>
+  ${require('./draw').band}
   <div class="fa-wrap">
     <section class="tg-home__sec" aria-labelledby="h-guide"><div class="tg-home__h"><div><h2 class="fa-h2" id="h-guide">Feel Albania Guide</h2><p class="tg-home__p">Know before you feel. When to come, what to eat, how to get there, in short guides you can read in five minutes.</p></div><a href="/feel-guide/">Open the Feel Guide</a></div><div class="tg-home__four">${seasons.join('')}</div></section>
     <section class="tg-home__her">${await img('home', 'burimi/img-6572/2019_07_Berat-City-by-night.jpg', { widths: BIG, sizes: FULL, alt: 'The lit houses of Berat on the hillside at night' })}<div><span class="fa-pill fa-pill--yellow">FEEL HERITAGE</span><h2>Four UNESCO sites. Songs older than borders.</h2><p>Berat, Gjirokastra, Butrint, Ohrid, iso-polyphony and the xhubleta.</p><a class="fa-btn tg-home__lime" href="/feel-guide/heritage/">Feel the heritage</a></div></section>
@@ -161,4 +162,4 @@ ${CSS('tg-home')}
 `);
 }
 
-module.exports = async ctx => { await hub(ctx); await contact(ctx); await home(ctx); await require('./stories')(ctx, dests); };
+module.exports = async ctx => { await hub(ctx); await contact(ctx); await home(ctx); await require('./stories')(ctx, dests); await require('./draw').page(ctx, dests); };

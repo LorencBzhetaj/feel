@@ -1,0 +1,47 @@
+/* /draw-your-feel-albania/ */
+.tg-draw{color:var(--fa-ink);font-size:16px;padding-bottom:72px}
+.tg-draw [hidden]{display:none!important}
+.tg-draw__top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-rows:auto 1fr;gap:24px 48px;padding-top:28px}
+.tg-draw__top header{align-self:end}
+.tg-draw h1{font-size:clamp(32px,4.4vw,50px);font-weight:800;letter-spacing:-.03em;line-height:1.08}
+.tg-draw header p{margin:14px 0 0;font-size:17px;line-height:1.6;color:var(--fa-ink-2)}
+.tg-draw__map{grid-column:2;grid-row:1/3;padding:18px;border-radius:24px;background:color-mix(in srgb,var(--fa-cyan) 20%,#fff)}
+.tg-draw__map svg{display:block;width:100%;max-height:720px;height:auto;margin:0 auto;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.tg-draw__map .is-land{fill:#fff;stroke:var(--fa-ink);stroke-width:1.2;stroke-linejoin:round}
+.tg-draw__map polyline{fill:none;stroke:var(--fa-ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:.1 7;pointer-events:none}
+.tg-draw__map g{cursor:pointer}
+.tg-draw__map rect{fill:transparent}
+.tg-draw__map circle{fill:var(--c);stroke:var(--fa-ink);stroke-width:1.8;transition:r .2s}
+.tg-draw__map text{font:700 13.5px var(--tg-font-body);fill:var(--fa-ink);paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.tg-draw__map .is-n{font-size:11.5px;text-anchor:middle;fill:#fff;stroke:none}
+.tg-draw__map .is-on circle{r:11px;fill:var(--fa-ink)}
+@media (hover:hover){.tg-draw__map g:not(.is-on):hover circle{r:10.5px}}
+.tg-draw__route{margin:0;padding-left:16px;border-left:5px solid var(--fa-cyan);font-size:19px;font-weight:700;line-height:1.45}
+.tg-draw__act{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin:16px 0 0}
+.tg-draw__act button{min-height:44px;padding:0;border:0;background:none;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.tg-draw__chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tg-draw__chips button{min-height:44px;padding:8px 16px;border:2px solid var(--c);border-radius:999px;background:#fff;font-size:14px;font-weight:700;cursor:pointer}
+.tg-draw__chips button:hover{background:var(--fa-soft)}
+.tg-draw__chips button[aria-pressed=true]{background:var(--fa-ink);border-color:var(--fa-ink);color:#fff}
+.tg-draw__res{margin-top:64px;scroll-margin-top:100px}
+.tg-draw__note{max-width:62ch;margin:8px 0 24px;line-height:1.6;color:var(--fa-ink-2)}
+.tg-draw__why{align-self:flex-start;margin:0 0 10px!important;padding:4px 10px;border-radius:6px;background:var(--fa-soft);color:var(--fa-ink)!important;font-size:12px!important;font-weight:700}
+.tg-draw__all{margin:30px 0 0;text-align:center}
+.tg-draw__card{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);align-items:center;gap:28px 56px;margin-top:72px;padding:40px;border-radius:24px;background:var(--fa-ink);color:#fff;scroll-margin-top:100px}
+.tg-draw__card canvas{display:block;width:100%;height:auto;border-radius:14px;background:#fff}
+.tg-draw__card p{max-width:50ch;margin:12px 0 0;line-height:1.6}
+.tg-draw__card .tg-draw__btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.tg-draw__btns .fa-btn{min-height:50px;padding:12px 22px}
+.tg-draw__btns [data-wa]{background:var(--fa-cyan);color:var(--fa-ink)}
+.tg-draw__btns .fa-btn--line{background:transparent;border-color:#fff;color:#fff}
+.tg-draw__card a{text-underline-offset:4px}.tg-draw__mail a{font-weight:700}
+@media (max-width:800px){
+ .tg-draw__top{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:18px;padding-top:18px}
+ .tg-draw__map{grid-column:1;grid-row:auto;margin:0 -10px;padding:8px 4px}
+ .tg-draw__map svg{max-height:600px}
+ .tg-draw__card{grid-template-columns:minmax(0,1fr);margin-top:56px;padding:22px 20px 28px}
+ .tg-draw__card canvas{max-width:380px;margin:0 auto}
+ .tg-draw__res{margin-top:52px}
+}
+@media (max-width:640px){.tg-draw__btns .fa-btn{width:100%}}
+@media (prefers-reduced-motion:reduce){.tg-draw__map circle{transition:none}}

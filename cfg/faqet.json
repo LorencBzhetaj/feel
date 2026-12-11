@@ -36,5 +36,6 @@
   {"path":"/feel-the-history/","title":"Feel the history","block":"feel-history"},
   {"path":"/feel-the-nature/","title":"Feel the nature","block":"feel-nature"},
   {"path":"/feel-the-water/","title":"Feel the water","block":"feel-water"},
-  {"path":"/stories/","title":"Feel Stories","block":"stories"}
+  {"path":"/stories/","title":"Feel Stories","block":"stories"},
+  {"path":"/draw-your-feel-albania/","title":"Draw your Feel Albania","block":"draw"}
 ]

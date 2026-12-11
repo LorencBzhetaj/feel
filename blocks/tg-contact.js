@@ -22,7 +22,7 @@
       .catch(function () { fail('No connection. Please try again or write to us on WhatsApp.'); });
   });
   // nga faqet "Feel the …": ?wish= ose ?feel=&days=&like= → mesazhi i plotësuar, që vizitori e ndryshon si të dojë
-  var q = new URLSearchParams(location.search), g = function (k) { return (q.get(k) || '').slice(0, 80); }, b = f.elements.message;
+  var q = new URLSearchParams(location.search), g = function (k) { return (q.get(k) || '').slice(0, 160); }, b = f.elements.message;
   if (b && !b.value) {
     if (q.has('story')) b.value = 'I would like to write a story for Feel Stories.\nThe place I visited: \nWhen: \nMy blog or Instagram: ';
     else if (g('wish')) b.value = 'I would like to visit: ' + g('wish') + '.';

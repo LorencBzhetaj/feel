@@ -136,3 +136,12 @@
  .tg-home__top.is-glass::before{content:"";position:absolute;left:0;right:0;top:calc(var(--h) - 1px);height:var(--h);transform:scaleY(-1);background:url(/wp-content/uploads/tg-img/home/valbone-alps-480.webp) 50% 45%/cover}
  .is-glass .tg-home__card{background:rgba(22,32,32,.5)}
 }
+/* "Draw your Feel Albania" */
+.tg-home__draw{background:var(--fa-ink);color:#fff;padding:52px 0}
+.tg-home__draw .fa-wrap{display:flex;align-items:center;justify-content:space-between;gap:30px 40px}
+.tg-home__draw p{max-width:44ch;margin:10px 0 20px}
+.tg-home__draw .fa-btn{background:var(--fa-cyan);color:var(--fa-ink)}
+.tg-home__my{flex:0 1 430px;padding:0 24px 22px;border-radius:16px;background:linear-gradient(90deg,var(--fa-lime) 25%,var(--fa-cyan) 0 50%,var(--fa-orange) 0 75%,var(--fa-yellow) 0) 0 0/100% 6px no-repeat #fff;color:var(--fa-ink)}
+.tg-home__my b{display:block;padding-top:24px;font:400 26px/1.2 var(--tg-font-hand)}
+.tg-home__my strong{display:block;margin:4px 0;font-size:16px}.tg-home__my span{font-size:14px;color:var(--fa-ink-2)}
+@media (max-width:800px){.tg-home__draw .fa-wrap{flex-direction:column;align-items:stretch}.tg-home__my{flex:none}}
