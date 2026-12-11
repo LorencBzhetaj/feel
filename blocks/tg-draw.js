@@ -52,10 +52,11 @@
       c.fillStyle = '#5e5e5e'; c.font = '700 34px Montserrat, sans-serif'; c.fillText('#FeelAlbania', 60, H - 168);
       var lg = a[1]; if (lg) c.drawImage(lg, 60, H - 135, 75 * lg.naturalWidth / lg.naturalHeight, 75);
       // harta
-      var z = 1.5; c.save(); c.translate(680 - 120 * z, ph + 60 - 8 * z); c.scale(z, z);
-      var land = new Path2D(one('.is-land').getAttribute('d')); c.fillStyle = '#f0f1ed'; c.fill(land); c.lineWidth = 1.2; c.strokeStyle = ink; c.lineJoin = 'round'; c.stroke(land);
+      var z = 1.2; c.save(); c.translate(680 - 124 * z, ph + 66 + 80 * z); c.scale(z, z);
+      c.lineWidth = 1.4; c.strokeStyle = ink; c.lineJoin = 'round';
+      all('.is-land').forEach(function (l) { var d = new Path2D(l.getAttribute('d')); c.fillStyle = '#f0f1ed'; c.fill(d); c.stroke(d); });
       c.beginPath(); p.forEach(function (s, j) { c[j ? 'lineTo' : 'moveTo'](BY[s].x, BY[s].y); }); c.lineWidth = 3; c.lineCap = 'round'; c.setLineDash([.1, 6]); c.stroke(); c.setLineDash([]);
-      p.forEach(function (s, j) { c.beginPath(); c.arc(BY[s].x, BY[s].y, 9.5, 0, 7); c.fillStyle = col[j % 4]; c.fill(); c.lineWidth = 1.6; c.stroke(); c.fillStyle = ink; c.textAlign = 'center'; c.font = '800 11px Montserrat, sans-serif'; c.fillText(j + 1, BY[s].x, BY[s].y + 4); });
+      p.forEach(function (s, j) { c.beginPath(); c.arc(BY[s].x, BY[s].y, 11, 0, 7); c.fillStyle = col[j % 4]; c.fill(); c.lineWidth = 1.6; c.stroke(); c.fillStyle = ink; c.textAlign = 'center'; c.font = '800 13px Montserrat, sans-serif'; c.fillText(j + 1, BY[s].x, BY[s].y + 4.6); });
       c.restore();
     });
   }
@@ -86,7 +87,7 @@
     if (d === 'undo') { pick.pop(); lim = LIM; draw(true); if (!pick.length) chips[0].focus({ preventScroll: true }); }
     if (d === 'clear') { pick = []; draw(true); chips[0].focus({ preventScroll: true }); }
     if (d === 'more') { lim = 99; showTours(); }
-    if (d === 'save') paint().then(file).then(function (f) { var a = document.createElement('a'), u = URL.createObjectURL(f); a.href = u; a.download = f.name; a.click(); setTimeout(function () { URL.revokeObjectURL(u); }, 4000); msg.textContent = 'Your card is saved.'; }).catch(function () { msg.textContent = 'Sorry, the card could not be saved.'; });
+    if (d === 'save') paint().then(file).then(function (f) { var a = document.createElement('a'), u = URL.createObjectURL(f); a.href = u; a.download = f.name; a.click(); setTimeout(function () { URL.revokeObjectURL(u); }, 4000); msg.textContent = 'Saved as my-feel-albania.png in the downloads of your device.'; }).catch(function () { msg.textContent = 'Sorry, the card could not be saved.'; });
     if (d === 'share') paint().then(file).then(function (f) { return navigator.share({ files: [f], text: 'My Feel Albania: ' + route() + ' #FeelAlbania ' + link() }); }).catch(function (x) { if (!x || x.name !== 'AbortError') msg.textContent = 'Sharing did not work here. Save the card and share it from your photos.'; });
   });
   try { if (navigator.canShare && navigator.canShare({ files: [new File([''], 'a.png', { type: 'image/png' })] })) one('[data-do=share]').hidden = false; } catch (e) {}
