@@ -123,3 +123,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .fa-rev__box blockquote { margin: 0 0 12px; font-size: 19px; font-weight: 700; line-height: 1.4; }
 .fa-rev__n { margin: 10px 0 0; font-size: 12px; color: var(--fa-ink-2); }
 @media (max-width: 800px) { .fa-rev__in { grid-template-columns: minmax(0, 1fr); gap: 12px; } }
+/* review-t në celular: pa kuti */
+@media (max-width: 640px) {
+  .fa-rev__in { gap: 0; }
+  .fa-rev__box { padding: 22px 0; border: 0; border-radius: 0; background: none; }
+  .fa-rev__box + .fa-rev__box { border-top: 1px solid var(--fa-line); }
+  .fa-rev__box:first-child { padding-top: 4px; }
+  .fa-rev__box:last-child { padding-bottom: 0; }
+  .fa-rev__box::before { content: ""; width: 32px; height: 4px; margin-bottom: 10px; border-radius: 4px; background: var(--c); }
+  .fa-rev__box strong { font-size: 30px; }
+  .fa-rev__box b { margin-top: 8px; }
+}

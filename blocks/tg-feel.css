@@ -221,3 +221,16 @@
  .tg-feel--water .tg-feel__places>*{flex:0 0 80%;scroll-snap-align:start}
  .tg-feel--water .tg-feel__grp+.tg-feel__grp{margin-top:28px}
 }
+/* celular: arsyet dhe "Good to know" pa kuti (kërkuar 2026-12-11): shenjë e vogël ngjyre + vijë e hollë */
+@media (max-width:640px){
+ .tg-feel .tg-feel__why,.tg-feel .tg-feel__good,.tg-feel .tg-feel__why.is-4,.tg-feel .tg-feel__good.is-4{gap:0}
+ .tg-feel .tg-feel__why article,.tg-feel .tg-feel__good article{display:block;padding:24px 0;border:0;border-radius:0;background:none}
+ .tg-feel .tg-feel__why article+article,.tg-feel .tg-feel__good article+article{border-top:1px solid color-mix(in srgb,var(--d) 18%,transparent)}
+ .tg-feel .tg-feel__why article:first-child,.tg-feel .tg-feel__good article:first-child{padding-top:4px}
+ .tg-feel .tg-feel__why article:last-child,.tg-feel .tg-feel__good article:last-child{padding-bottom:0}
+ .tg-feel__why article::before{content:"";display:block;width:32px;height:4px;margin-bottom:12px;border-radius:4px;background:var(--a)}
+ .tg-feel .tg-feel__why strong{font-size:27px}
+ .tg-feel__why h3{margin:4px 0 6px}
+ .tg-feel__good h3{margin-bottom:6px}
+ .tg-feel__why p,.tg-feel__good p{font-size:16px}
+}

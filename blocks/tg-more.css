@@ -175,3 +175,16 @@
 @media (max-width:960px){.tg-more__bank{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:480px){.tg-more__bank{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .tg-more__map text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+/* celular: UNESCO "Living heritage" dhe For creators pa kuti (si te Feel the …) */
+@media (max-width:640px){
+ .tg-more .tg-more__living,.tg-more .tg-more__three{gap:0}
+ .tg-more .tg-more__living article,.tg-more .tg-more__three article{padding:24px 0;border:0;border-radius:0;background:none}
+ .tg-more .tg-more__living article+article,.tg-more .tg-more__three article+article{border-top:1px solid var(--fa-line)}
+ .tg-more .tg-more__living article:first-child,.tg-more .tg-more__three article:first-child{padding-top:4px}
+ .tg-more .tg-more__living article:last-child,.tg-more .tg-more__three article:last-child{padding-bottom:0}
+ .tg-more__living article::before,.tg-more__three article::before{content:"";display:block;width:32px;height:4px;margin-bottom:12px;border-radius:4px;background:var(--c,var(--fa-lime))}
+ .tg-more__three article:nth-child(2)::before{background:var(--fa-cyan)}.tg-more__three article:nth-child(3)::before{background:var(--fa-orange)}
+ .tg-more__living article:target{box-shadow:none}
+ .tg-more__living article:target::before{width:100%}
+ .tg-more__living p,.tg-more__three p{font-size:16px}
+}
