@@ -129,3 +129,10 @@
 .tg-home__btns{display:flex;flex-wrap:wrap;gap:10px;margin:0!important}
 .tg-home__white{background:#fff;color:var(--fa-ink)}
 @media (max-width:640px) and (max-height:600px){.is-glass .tg-home__card{padding:10px 9px}.is-glass .tg-home__card h1{font-size:25px}.is-glass .tg-home__lead{margin:4px -4px 6px}.is-glass .tg-home__find{gap:6px}.is-glass .tg-home__find .fa-btn{min-height:46px}}
+/* glass në celular: fotoja në përmasë afër të bardhës (duken majat dhe pylli); poshtë, nën kartë, e njëjta foto si pasqyrim, që xhami të ketë ngjyra */
+@media (max-width:640px){
+ .tg-home__top.is-glass{--top:clamp(90px,calc(100svh - 467px),240px);--h:max(calc(var(--top)*1.5),300px)}
+ .is-glass .tg-home__hero{inset:0 0 auto;height:var(--h)}
+ .tg-home__top.is-glass::before{content:"";position:absolute;left:0;right:0;top:calc(var(--h) - 1px);height:var(--h);transform:scaleY(-1);background:url(/wp-content/uploads/tg-img/home/valbone-alps-480.webp) 50% 45%/cover}
+ .is-glass .tg-home__card{background:rgba(22,32,32,.5)}
+}
