@@ -24,7 +24,8 @@
   // nga faqet "Feel the …": ?wish= ose ?feel=&days=&like= → mesazhi i plotësuar, që vizitori e ndryshon si të dojë
   var q = new URLSearchParams(location.search), g = function (k) { return (q.get(k) || '').slice(0, 80); }, b = f.elements.message;
   if (b && !b.value) {
-    if (g('wish')) b.value = 'I would like to visit: ' + g('wish') + '.';
+    if (q.has('story')) b.value = 'I would like to write a story for Feel Stories.\nThe place I visited: \nWhen: \nMy blog or Instagram: ';
+    else if (g('wish')) b.value = 'I would like to visit: ' + g('wish') + '.';
     else if (g('feel')) b.value = 'I want to feel the ' + g('feel') + '.' + (g('days') ? ' I have: ' + g('days') + '.' : '') + (g('like') ? ' I prefer: ' + g('like') + '.' : '');
   }
   var m = document.querySelector('[data-map]');

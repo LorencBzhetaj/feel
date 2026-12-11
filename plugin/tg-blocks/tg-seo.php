@@ -303,7 +303,7 @@ function tg_seo_head() {
 			'@type' => 'BlogPosting', 'headline' => $title,
 			'datePublished' => get_the_date( 'c', $post ), 'dateModified' => get_the_modified_date( 'c', $post ),
 			'mainEntityOfPage' => $url, 'inLanguage' => $lang,
-			'author' => array( '@type' => 'Organization', 'name' => $site, 'url' => home_url( '/' ) ), 'publisher' => $pub,
+			'author' => ( $an = (string) get_post_meta( $post->ID, 'tg_author', true ) ) !== '' ? array( '@type' => 'Person', 'name' => $an ) : array( '@type' => 'Organization', 'name' => $site, 'url' => home_url( '/' ) ), 'publisher' => $pub,
 		) + ( $desc !== '' ? array( 'description' => $desc ) : array() ) + ( $img !== '' ? array( 'image' => $img ) : array() );
 	}
 	if ( $graph ) {

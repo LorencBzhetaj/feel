@@ -1,5 +1,5 @@
 <?php
-/** 301 nga URL-të e sitit të vjetër (site-redirects.php). Vepron vetëm kur faqja s'ekziston (404), ndaj s'mbulon kurrë një faqe reale. Çaktivizim: TG_REDIRECTS_DISABLED. */
+/** 301 nga URL-të e sitit të vjetër (site-redirects.php). Vepron kur faqja s'ekziston (404) ose është arkiv i WP (kategori, tag, autor, datë: lista e vërtetë është /stories/), ndaj s'mbulon kurrë një faqe reale. Çaktivizim: TG_REDIRECTS_DISABLED. */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 function tg_redirect_target( $path ) {
 	static $m = null;
@@ -11,7 +11,7 @@ function tg_redirect_target( $path ) {
 	return '';
 }
 add_action( 'template_redirect', function () {
-	if ( ( defined( 'TG_REDIRECTS_DISABLED' ) && TG_REDIRECTS_DISABLED ) || ! is_404() ) { return; }
+	if ( ( defined( 'TG_REDIRECTS_DISABLED' ) && TG_REDIRECTS_DISABLED ) || ! ( is_404() || is_category() || is_tag() || is_author() || is_date() ) ) { return; }
 	$to = tg_redirect_target( (string) wp_parse_url( (string) ( $_SERVER['REQUEST_URI'] ?? '/' ), PHP_URL_PATH ) );
 	if ( $to !== '' ) { wp_safe_redirect( home_url( $to ), 301, 'TG Redirects' ); exit; }
 }, 1 );

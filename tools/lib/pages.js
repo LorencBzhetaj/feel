@@ -120,7 +120,7 @@ async function home({ put, CSS, WA }) {
     seasons.push(await tile('tg-home__season', { href: `/feel-guide/#${n}`, src: `${TPL}season-${n}.jpg`, alt, t: `Feel it in ${n} · ${t}`, c, sizes: S4 }));
   const soc = [['Instagram', 'https://www.instagram.com/feelalbania/', 'lime'], ['YouTube', 'https://www.youtube.com/user/iFeelAlbania', 'yellow'], ['Facebook', 'https://www.facebook.com/FeelAlbania', 'cyan'], ['X', 'https://twitter.com/feelalbania', 'orange'], ['TripAdvisor', TRIP, 'lime'], ['Google Maps', MAPS, 'cyan']];
   put('home', '/', `<!-- GJENERUAR nga tools/gen-pages.js (tools/lib/pages.js). Burimi: template "Faqja kryesore e re".
-     Mungojnë me qëllim: "Stories" (pas Feel Guide), harta "Draw your Feel Albania", Vjosa/Narta/Bunker beach (s'ka faqe) -->
+     Mungojnë me qëllim: harta "Draw your Feel Albania", Vjosa/Narta/Bunker beach (s'ka faqe) -->
 ${CSS('tg-home')}
 <div class="tg-home" data-seo-title="Feel Albania: Family-Run Tours in Albania" data-seo-desc="Feel Albania with every step. Family-run tours across Albania: mountains, lakes, sea and old stone cities, from one day to eight.">
   <div class="fa-wrap">
@@ -150,8 +150,9 @@ ${CSS('tg-home')}
   <div class="fa-wrap">
     <section class="tg-home__sec" aria-labelledby="h-guide"><div class="tg-home__h"><div><h2 class="fa-h2" id="h-guide">Feel Albania Guide</h2><p class="tg-home__p">Know before you feel. When to come, what to eat, how to get there, in short guides you can read in five minutes.</p></div><a href="/feel-guide/">Open the Feel Guide</a></div><div class="tg-home__four">${seasons.join('')}</div></section>
     <section class="tg-home__her">${await img('home', 'burimi/img-6572/2019_07_Berat-City-by-night.jpg', { widths: BIG, sizes: FULL, alt: 'The lit houses of Berat on the hillside at night' })}<div><span class="fa-pill fa-pill--yellow">FEEL HERITAGE</span><h2>Four UNESCO sites. Songs older than borders.</h2><p>Berat, Gjirokastra, Butrint, Ohrid, iso-polyphony and the xhubleta.</p><a class="fa-btn tg-home__lime" href="/feel-guide/heritage/">Feel the heritage</a></div></section>
+    ${await require('./stories').homeStories(CSS)}
     ${require('./reviews')}
-    <section class="tg-home__cre"><div><p class="tg-home__k">For creators</p><h2 class="fa-h2">Writing or filming about Albania?</h2><p>We share real places and real people. Tell us your story and we will help you feel it.</p><p class="tg-home__btns"><a class="fa-btn fa-btn--dark" href="/for-creators/">Work with us</a><a class="fa-btn tg-home__white" href="/for-creators/#media-bank">Media bank</a></p></div>${await img('home', TPL + 'home-creators.jpg', { widths: [480, 800, 1200], sizes: '(max-width:800px) 100vw, 530px', alt: 'A hiker with a red backpack looking at blue mountains' })}</section>
+    <section class="tg-home__cre"><div><p class="tg-home__k">For creators</p><h2 class="fa-h2">Writing or filming about Albania?</h2><p>We share real places and real people. Tell us your story and we will help you feel it.</p><p class="tg-home__btns"><a class="fa-btn fa-btn--dark" href="/for-creators/">Work with us</a><a class="fa-btn tg-home__white" href="/for-creators/#media-bank">Media bank</a><a class="fa-btn fa-btn--yellow" href="/stories/#write">Write a story</a></p></div>${await img('home', TPL + 'home-creators.jpg', { widths: [480, 800, 1200], sizes: '(max-width:800px) 100vw, 530px', alt: 'A hiker with a red backpack looking at blue mountains' })}</section>
   </div>
   <section class="tg-home__soft tg-home__follow"><div class="fa-wrap"><div><p class="tg-home__k">#FeelAlbania</p><h2 class="fa-h2">Follow the feeling</h2><p class="tg-home__p">Photos, videos and real moments from our guests. Tag your trip with #FeelAlbania.</p></div><p class="tg-home__soc">${soc.map(([t, u, c]) => `<a class="fa-pill fa-pill--${c}" href="${u}" rel="noopener" target="_blank">${t}</a>`).join('')}</p></div></section>
   <section class="tg-home__cta"><div class="fa-wrap"><h2 class="fa-h2">Your first step starts with a message</h2><a class="fa-btn fa-btn--dark" href="${WA}" rel="noopener" target="_blank">WhatsApp +355 68 338 8205</a><p><a href="mailto:info@feel-albania.com">info@feel-albania.com</a></p></div></section>
@@ -160,4 +161,4 @@ ${CSS('tg-home')}
 `);
 }
 
-module.exports = async ctx => { await hub(ctx); await contact(ctx); await home(ctx); };
+module.exports = async ctx => { await hub(ctx); await contact(ctx); await home(ctx); await require('./stories')(ctx, dests); };
