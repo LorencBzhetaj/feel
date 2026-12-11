@@ -91,3 +91,15 @@ Faktet vijnë nga turet dhe postet e vjetra. Kontrolloji:
 10. Foto që mungojnë: një xhubletë e vërtetë dhe një grup iso-polifonie (tani ka foto nga Lepusha dhe Kelmendi).
 11. ~~Adresa~~: vendosur (2026-12-11) Rruga Lord Bajron, Tirana. Mbetet: profili i Google Maps i biznesit tregon Bulevardi Skënderbeu, Shkodër; ta ndreqë pronari nëse s'është i saktë.
 12. **Media bank**: cilat foto i keni vetë dhe mund t'i lironi për shtypin?
+
+## Faqet "Feel the…" (2026-12-11): për t'u konfirmuar
+1. **Ture të reja te template-et, pa çmim dhe pa program** (s'shfaqen si ture; faqja thotë "On request: ask us"). Për secilin duhen çmimi, programi, çfarë përfshihet, grupi:
+   - Mountains: Dajti Mountain by Cable Car & Forest Walk; Winter in Theth: Snowshoes & Fireside (3 ditë).
+   - History: Butrint & Gjirokastër (2 ditë); UNESCO Albania (5 ditë); 2,500 Years in a Week (7 ditë).
+   - Nature: Vjosa & Bënjë (1 ditë); Osumi Rafting & Berat (2 ditë); Wild South (6 ditë).
+   - Water: Karaburun & Sazan (1 ditë); Lake Ohrid, Pogradec & Drilon (2 ditë); Slow Riviera (5 ditë); Lake Shkodra by Boat (propozim); Ohrid & Prespa (propozim).
+2. **Artikuj që s'ekzistojnë** (14 tituj te template-et, p.sh. "The Theth–Valbona pass: an honest guide"): në vend të tyre janë udhëzuesit tanë.
+3. **Ndryshuar nga template-i**: parqe kombëtare 12, jo 15 (11 + parku detar, pas rishikimit të 2022; burimi Wikipedia, listën zyrtare të AKZM-së s'e kemi parë); mosha e Ohrit "1.4 million"; Shkodra = rezervë e biosferës 2026, jo "transboundary"; "Every tour shows a level" u hoq, sepse turet s'kanë nivel. Duam të vendosim nivel (Easy / Moderate / Challenging) te çdo tur?
+4. **Premtime për t'u konfirmuar**: transporti i bagazheve në qafën Theth–Valbonë; varka për Maligrad; konfirmimi i orareve të varkave një natë më parë; "Group discounts up to 10%" s'u vendos.
+5. **Kalendarët e muajve** janë nga template-i: t'i lexojë dikush nga familja.
+6. **Foto që mungojnë**: Llogara, liqenet e Dumresë (tani pllakë me ngjyrë); Karaburun–Sazan (tani gjiri i Vlorës). Videot 10 s të hero-ve: nëse i keni, i vendosim.

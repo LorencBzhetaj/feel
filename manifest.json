@@ -54,5 +54,9 @@
   "service-accommodation": "/services/accommodation/",
   "privacy": "/privacy/",
   "terms": "/terms/",
-  "page-404": "/404/"
+  "page-404": "/404/",
+  "feel-mountains": "/feel-the-mountains/",
+  "feel-history": "/feel-the-history/",
+  "feel-nature": "/feel-the-nature/",
+  "feel-water": "/feel-the-water/"
 }

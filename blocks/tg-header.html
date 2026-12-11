@@ -1,4 +1,4 @@
-<!-- Header global (template: Tours · Destinations · Feel Guide · Services (kërkuar 2026-12-10) · Our family · For creators · WhatsApp us). URL absolute nga rrënja. -->
+<!-- Header global ("Feel" me 4 faqet: template-et e 2026-12-11; template: Tours · Destinations · Feel Guide · Services (kërkuar 2026-12-10) · Our family · For creators · WhatsApp us). URL absolute nga rrënja. -->
 <style>
 .tg-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);transition:box-shadow .25s}
 .tg-head.is-scrolled{box-shadow:0 1px 0 var(--fa-line),0 8px 30px -12px rgba(0,0,0,.12)}
@@ -14,14 +14,26 @@
 .tg-head__burger span,.tg-head__burger span::before,.tg-head__burger span::after{display:block;width:18px;height:2px;background:var(--fa-ink);position:relative;content:""}
 .tg-head__burger span::before{position:absolute;top:-6px}.tg-head__burger span::after{position:absolute;top:6px}
 .tg-head__panel{display:none}
-@media (max-width:1080px){.tg-head__nav{gap:20px}}
-@media (max-width:980px){
+.tg-head__feel{position:relative}
+.tg-head__feel>button{display:flex;align-items:center;gap:7px;padding:6px 0;border:0;border-bottom:2px solid transparent;background:none;font-size:14px;font-weight:600;cursor:pointer}
+.tg-head__feel>button::after{content:"";width:7px;height:7px;margin-top:-4px;border:solid;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.tg-head__feel>button:hover,.tg-head__feel.is-cur>button{border-bottom-color:var(--fa-yellow)}
+.tg-head__drop{position:absolute;left:-18px;top:100%;min-width:230px;padding:10px;border-radius:14px;background:#fff;box-shadow:0 18px 44px -10px rgba(0,0,0,.28);visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s}
+.tg-head__feel.is-open .tg-head__drop{visibility:visible;opacity:1}
+.tg-head__nav .tg-head__drop a{display:flex;align-items:center;gap:11px;padding:11px 12px;border:0;border-radius:9px}
+.tg-head__nav .tg-head__drop a:hover,.tg-head__nav .tg-head__drop a[aria-current="page"]{background:var(--fa-soft)}
+.tg-head__drop i{width:14px;height:14px;border-radius:4px;background:var(--c)}
+.tg-head__four{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 0 8px}
+@media (max-width:1180px){.tg-head__nav{gap:20px}}
+@media (max-width:1060px){
  .tg-head__logo img{width:120px}
  .tg-head__nav{display:none}
  .tg-head__burger{display:inline-flex}
  .tg-head__panel{position:absolute;left:0;right:0;top:100%;background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.12);padding:8px 24px 20px}
  .tg-head__panel.is-open{display:block}
  .tg-head__panel a{display:block;padding:13px 0;font-weight:600;font-size:16px;color:var(--fa-ink);text-decoration:none;border-bottom:1px solid var(--fa-line)}
+ .tg-head__panel .tg-head__four a{padding:13px 14px;border:0;border-radius:10px;background:var(--c);font-size:15px;font-weight:700}
+ .tg-head__panel{max-height:calc(100dvh - 72px);overflow-y:auto}
  .tg-head__panel .tg-head__wa{margin-top:14px;border:0;text-align:center;border-radius:10px;background:var(--fa-ink);color:#fff}
 }
 </style>
@@ -30,6 +42,7 @@
   <div class="tg-head__bar">
     <a class="tg-head__logo" href="/" aria-label="Feel Albania, home"><img src="/wp-content/uploads/tg-img/brand/logo.svg" width="150" height="44" alt="Feel Albania"></a>
     <nav class="tg-head__nav" aria-label="Main">
+      <div class="tg-head__feel"><button type="button" aria-expanded="false" aria-controls="tg-head-feel">Feel</button><div class="tg-head__drop" id="tg-head-feel"><a href="/feel-the-mountains/"><i style="--c:var(--fa-orange)"></i>Feel the mountains</a><a href="/feel-the-history/"><i style="--c:var(--fa-yellow)"></i>Feel the history</a><a href="/feel-the-nature/"><i style="--c:var(--fa-lime)"></i>Feel the nature</a><a href="/feel-the-water/"><i style="--c:var(--fa-cyan)"></i>Feel the water</a></div></div>
       <a href="/tours/">Tours</a>
       <a href="/destinations/">Destinations</a>
       <a href="/feel-guide/">Feel Guide</a>
@@ -41,6 +54,7 @@
     <button class="tg-head__burger" type="button" aria-expanded="false" aria-controls="tg-head-panel"><span></span><b class="fa-vh">Menu</b></button>
   </div>
   <template id="tg-head-links">
+    <div class="tg-head__four"><a href="/feel-the-mountains/" style="--c:var(--fa-orange)">Feel the mountains</a><a href="/feel-the-history/" style="--c:var(--fa-yellow)">Feel the history</a><a href="/feel-the-nature/" style="--c:var(--fa-lime)">Feel the nature</a><a href="/feel-the-water/" style="--c:var(--fa-cyan)">Feel the water</a></div>
     <a href="/tours/">Tours</a>
     <a href="/destinations/">Destinations</a>
     <a href="/feel-guide/">Feel Guide</a>
@@ -56,6 +70,9 @@
 (function(){var h=document.querySelector('.tg-head');if(!h)return;var b=h.querySelector('.tg-head__burger'),p=h.querySelector('.tg-head__panel'),t=h.querySelector('#tg-head-links');
 var path=location.pathname.replace(/\/+$/,'/');h.querySelectorAll('.tg-head__nav a').forEach(function(a){var u=a.getAttribute('href');if(u.charAt(0)==='/'&&u!=='/'&&path.indexOf(u)===0)a.setAttribute('aria-current','page')});
 if(path.indexOf('/tour/')===0){var x=h.querySelector('.tg-head__nav a[href="/tours/"]');if(x)x.setAttribute('aria-current','page')}
+var d=h.querySelector('.tg-head__feel'),k=d.querySelector('button'),hov=window.matchMedia('(hover:hover)').matches,op=function(o){d.classList.toggle('is-open',o);k.setAttribute('aria-expanded',o?'true':'false')};if(path.indexOf('/feel-the-')===0)d.classList.add('is-cur');
+k.addEventListener('click',function(e){op(hov&&e.detail?true:!d.classList.contains('is-open'))});if(hov){d.addEventListener('mouseenter',function(){op(true)});d.addEventListener('mouseleave',function(){op(false)})}
+d.addEventListener('focusout',function(e){if(!d.contains(e.relatedTarget)&&!d.matches(':hover'))op(false)});document.addEventListener('click',function(e){if(!d.contains(e.target))op(false)});d.addEventListener('keydown',function(e){if(e.key==='Escape'){op(false);k.focus()}});
 b.addEventListener('click',function(){if(!p.childElementCount)p.appendChild(t.content.cloneNode(true));var o=p.classList.toggle('is-open');b.setAttribute('aria-expanded',o?'true':'false')});
 var sc=function(){h.classList.toggle('is-scrolled',window.scrollY>8)};window.addEventListener('scroll',sc,{passive:true});sc();
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&p.classList.contains('is-open')){p.classList.remove('is-open');b.setAttribute('aria-expanded','false');b.focus()}});})();

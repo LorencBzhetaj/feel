@@ -90,7 +90,7 @@ async function home({ put, CSS, WA }) {
     ['water', 'Komani, Shala, the coast', TPL + 'home-water.jpg', 'Cliffs above a white beach and turquoise sea'],
     ['mountains', 'Theth, Valbona, Korab', 'burimi/img-8580/2016_06_Lock-In-Tower-theth.jpg', 'The stone Lock-in Tower of Theth'],
     ['history', 'Berat, Gjirokastra, Tirana', 'burimi/img-6517/2019_07_BeratCity-Unesco-Albania.jpg', 'White Ottoman houses with many windows in Berat'],
-  ]) feels.push(`<a class="tg-home__feel" style="--c:var(--fa-${COL(k)})" href="/tours/?feel=${k}">${await img('home', src, { widths: [480, 800], sizes: S4, alt })}<strong>Feel the ${k}</strong><span>${sub}</span></a>`);
+  ]) feels.push(`<a class="tg-home__feel" style="--c:var(--fa-${COL(k)})" href="/feel-the-${k}/">${await img('home', src, { widths: [480, 800], sizes: S4, alt })}<strong>Feel the ${k}</strong><span>${sub}</span></a>`);
   const places = [];
   for (const [s, t, c, src, alt] of [
     ['theth', 'Theth · mountains', 'orange', TPL + 'place-theth.jpg', 'The river of Theth below rocky peaks'],

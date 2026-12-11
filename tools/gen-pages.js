@@ -75,5 +75,6 @@ ${CSS('tg-tours')}
   await list();
   await require('./lib/pages')({ put, CSS, WA });
   await require('./lib/more')({ put, CSS, WA });
+  await require('./lib/feel')({ put, CSS, WA });
   fs.writeFileSync(path.join(ROOT, 'manifest.json'), JSON.stringify(man, null, 2) + '\n');
 })().catch(e => { console.error(e); process.exit(1); });

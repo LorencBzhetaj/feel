@@ -45,10 +45,12 @@ Të matura nga pikselët e PDF-ve: bg #ffffff · kartat #f6f6f4 · vend-mbajtës
 - 2026-12-10 — Review-t: vetëm notat publike me lidhje (tools/lib/reviews.js: Tripadvisor 4.7/37, Google 4.1/20), pa JSON-LD. Të përditësohen para lançimit. Review-ja "Gesi" te DB-ja e vjetër s'përdoret (pa rezervim).
 - 2026-12-11 — **Harta**: përdoret Rruga Lord Bajron, Tirana, me pikën e sitit të vjetër (41.3392337, 19.7939974). Lidhja goo.gl/maps/HCqQ… NUK përdoret për adresën (çon te profili në Shkodër), vetëm për review-t e Google.
 - 2026-12-11 — Krahasimi white/glass: /wp-content/uploads/tg-blocks/krahaso.html + ?look=white|glass (tg-home.js). Pas vendimit FSHI: blocks/krahaso.html (edhe te serveri) dhe rreshtin e look-ut.
+- 2026-12-11 — **Katër faqet "Feel the mountains / history / nature / water"** (template-et e 4dritaretelogos.zip) janë faqe të veçanta: /feel-the-<x>/. Gjeneruesi tools/lib/feel.js (ndryshimet ndaj template-it te koka e skedarit), blocks/tg-feel.css + .js, namespace .tg-feel. Menuja ka "Feel ▾"; pllakat e Home-it dhe Feel Guide çojnë atje; /tours/?feel= mbetet si filtër. Turet me [PRICE]/PROPOSAL s'shfaqen, janë "On request". Contact mbush mesazhin nga ?wish= ose ?feel=&days=&like=.
 
 ## Gjendja
 Në staging (2026-12-10): 22 turet (ID 5, 7–27), /tours/ (28), /destinations/ (29) + 15 destinacione (30, 32–45), /contact/ (46), home (47, page_on_front), Feel Guide (48) + 3 udhëzues (49–51), Heritage (52), UNESCO (53), Our family (54), For creators (55), Services (56) + 3 (57–59), Privacy (60), Terms (61), 404 (bllok page-404).
-Presin miratimin: Contact, /destinations/, të gjitha faqet 48–61 (Privacy/Terms = draft, t'i lexojë klienti).
+Edhe Feel the mountains/history/nature/water (62–65, 2026-12-11).
+Presin miratimin: Contact, /destinations/, të gjitha faqet 48–65 (Privacy/Terms = draft, t'i lexojë klienti).
 Mbeten: vendimi për postet, çmimet që mungojnë, auditi i fotove, kërkesë prove me email real, lançimi.
 Harta 301: plugin/tg-blocks/site-redirects.php (vepron vetëm kur faqja është 404); kontroll: tools/inv/redirects-check.php me inventari/urls-sitemap.tsv.
 Fotot nga template-i: pas tpl-crop.js → node tools/inv/tpl-clean.js (heq buzët/qoshet e bardha); pastaj fshi webp-të e vjetra te assets/tg-img, sepse img.js s'i rigjeneron.
