@@ -2,7 +2,7 @@
 // Seksionet e template-it me [REAL GUEST REVIEW], [NEWS TITLE], [TERMS TO CONFIRM] s'shfaqen derisa të vijë teksti.
 const fs = require('fs'), path = require('path');
 const { ROOT, esc, img } = require('./img'), { tours, card, FEEL } = require('./card');
-const TPL = 'burimi/img-tpl/', MAPS = 'https://goo.gl/maps/HCqQsmKN9o5Hv6fU9';
+const TPL = 'burimi/img-tpl/', MAPS = 'https://www.google.com/maps/search/?api=1&amp;query=41.3392337%2C19.7939974';   // Rruga Lord Bajron, pika nga Contact i vjetër. Lidhja e shkurtër goo.gl tani çon te profili në Shkodër
 const TRIP = 'https://www.tripadvisor.com/Attraction_Review-g294446-d17431293-Reviews-Feel_Albania-Tirana_Tirana_County.html';
 const COL = k => FEEL[k][1];
 const FULL = '(max-width:1180px) 100vw, 1132px', BIG = [480, 800, 1200, 1600, 2400];
@@ -72,8 +72,8 @@ ${CSS('tg-page')}
     <div><h2>Changes and cancellation</h2><p>If bad weather cancels a tour, we offer another date or a full refund. See <a href="/terms/">our terms</a>.</p></div>
   </div></section>
   <div class="fa-wrap"><section class="tg-contact__map">
-    <div class="tg-contact__frame"><button class="fa-btn fa-btn--line" type="button" data-map="https://www.google.com/maps?q=Feel+Albania,+Rruga+Lord+Bajron,+Tirana&amp;output=embed">Show the map</button><small>The map loads from Google.</small></div>
-    <div class="tg-contact__find"><h2>Find us on Google Maps</h2><p>Rruga Lord Bajron, Tirana 1025. Open the pin for directions and guest reviews.</p><p class="tg-contact__btns"><a class="fa-btn fa-btn--dark" href="${MAPS}" rel="noopener" target="_blank">Get directions</a><a class="fa-btn tg-contact__trip" href="${TRIP}" rel="noopener" target="_blank">Review us on TripAdvisor</a></p></div>
+    <div class="tg-contact__frame"><button class="fa-btn fa-btn--line" type="button" data-map="https://www.google.com/maps?q=41.3392337,19.7939974&amp;z=16&amp;hl=en&amp;output=embed">Show the map</button><small>The map loads from Google.</small></div>
+    <div class="tg-contact__find"><h2>Find us on Google Maps</h2><p>Rruga Lord Bajron, Tirana 1025. Open the pin for directions.</p><p class="tg-contact__btns"><a class="fa-btn fa-btn--dark" href="${MAPS}" rel="noopener" target="_blank">Get directions</a><a class="fa-btn tg-contact__trip" href="${TRIP}" rel="noopener" target="_blank">Review us on TripAdvisor</a></p></div>
   </section></div>
 </div>
 <script src="/wp-content/uploads/tg-blocks/tg-contact.js" defer></script>

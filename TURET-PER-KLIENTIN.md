@@ -89,5 +89,5 @@ Faktet vijnë nga turet dhe postet e vjetra. Kontrolloji:
 8. **UNESCO**: a bëni vizita te liqeni i Ohrit (Lin) dhe te pyjet e ahut (Gashi)? Tani butoni thotë vetëm "Ask about a visit".
 9. Udhëzuesit kanë tani kursin (dhjetor 2026), fetë (INSTAT 2023) dhe terminalet e Tiranës. Mungojnë ende: tarifat e trenit.
 10. Foto që mungojnë: një xhubletë e vërtetë dhe një grup iso-polifonie (tani ka foto nga Lepusha dhe Kelmendi).
-11. **Adresa**: faqja thotë "Rruga Lord Bajron, Tirana", por pin-i ynë i Google Maps është "Bulevardi Skënderbeu, Shkodër". Cila është zyra, apo janë dy?
+11. ~~Adresa~~: vendosur (2026-12-11) Rruga Lord Bajron, Tirana. Mbetet: profili i Google Maps i biznesit tregon Bulevardi Skënderbeu, Shkodër; ta ndreqë pronari nëse s'është i saktë.
 12. **Media bank**: cilat foto i keni vetë dhe mund t'i lironi për shtypin?

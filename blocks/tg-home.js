@@ -1,3 +1,5 @@
+/* PROVË: ?look=white ose ?look=glass për krahasimin (hiqet pas vendimit) */
+(function(){var m=/[?&]look=(white|glass)/.exec(location.search),t=document.querySelector('.tg-home__top');if(m&&t)t.classList.toggle('is-glass',m[1]==='glass')})();
 /* Home, "Find my tour": rezultatet dalin te vetë faqja (kartat janë te <template id="tg-find-cards">, nga gjeneratori).
    Përputhje e saktë = ndjesia ose vendi + ditët + nisja + grupi. Nëse janë pak, dalin edhe turet e afërta, me arsyen e shkruar.
    Ndjesia/vendi s'lirohet kurrë. Zgjedhja ruhet te URL-ja që "back" nga turi t'i kthejë rezultatet. Pa JS formulari hap /tours/. */
